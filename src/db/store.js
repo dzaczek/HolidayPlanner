@@ -80,6 +80,11 @@ export async function getHolidaysForYear(year) {
   return db.getAllFromIndex('holidays', 'by-year', year);
 }
 
+export async function hasSavedHolidays() {
+  const db = await getDB();
+  return (await db.count('holidays')) > 0;
+}
+
 export async function addHoliday(holiday) {
   const db = await getDB();
   return db.add('holidays', holiday);

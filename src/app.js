@@ -5,7 +5,7 @@ import { buildHolidayMap } from './holidays/holiday-source.js';
 import { showHolidayPicker } from './holidays/holiday-picker.js';
 import { renderLeavesPanel, showLeaveModal, buildLeaveMap } from './leaves/leave-manager.js';
 import { seedDatabase, ensureYearLoaded } from './db/seed/loader.js';
-import { getAllPersons, carryOverPersons, getTemplatesForPerson, addHolidaysBatch, getHolidaysForPerson, clearAllStores, clearUserStores, setSeedVersion } from './db/store.js';
+import { getAllPersons, carryOverPersons, getTemplatesForPerson, addHolidaysBatch, getHolidaysForPerson, hasSavedHolidays, clearAllStores, clearUserStores, setSeedVersion } from './db/store.js';
 import { generateShareURL, importFromURL, applySharedData } from './share/share.js';
 import { showBackupModal, exportBackup } from './share/backup.js';
 import { initTasksManager, renderTaskLists } from './tasks/task-manager.js';
@@ -47,6 +47,7 @@ export async function initApp() {
   // version bump) races with ensureYearLoaded and may delete freshly-built templates,
   // causing missing holidays for newly-added countries (e.g. FR).
   await seedDatabase(showLoadingProgress);
+  const hadHolidays = await hasSavedHolidays();
 
 
   calendarContainer = document.getElementById('calendar-container');
@@ -107,6 +108,28 @@ export async function initApp() {
   // Skip if a sync join already called refreshAll (avoids concurrent autoAssignHolidays race)
   if (!skipInitialRefresh) await refreshAll();
   updateSyncStatusBar();
+  if (!shared && !syncCode) showCalendarUpdateNotice(hadHolidays);
+}
+
+/**
+ * Shown once to people who saved holidays before the calendars were corrected (v1.8):
+ * an update never rewrites saved holidays. New users only get the marker.
+ */
+function showCalendarUpdateNotice(hadHolidays) {
+  const key = 'hcp-notice-calendars-v1.8';
+  if (localStorage.getItem(key)) return;
+  localStorage.setItem(key, '1');
+  if (!hadHolidays) return;
+
+  showModal(`
+    <h3>${t('notice.calendars.title')}</h3>
+    <p>${t('notice.calendars.text')}</p>
+    <p style="margin-top:8px">${t('notice.calendars.howto')}</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="notice-close">${t('btn.close')}</button>
+    </div>
+  `);
+  document.getElementById('notice-close').addEventListener('click', hideModal);
 }
 
 function bindControls() {
