@@ -3,6 +3,8 @@ import { addHolidaysBatch, getHolidaysForPerson, deleteHoliday, deleteManualHoli
 import { getAvailableTemplates, expandTemplateToDates } from './holiday-source.js';
 import { showModal, hideModal } from '../app.js';
 import { startPlacementMode } from '../calendar/drag-drop.js';
+import { expandDates } from '../utils.js';
+import { markPersonManuallyCleared, unmarkPersonManuallyCleared } from '../sync/tombstone.js';
 
 function formatDateNice(dateStr) {
   const d = new Date(dateStr + 'T00:00:00');
@@ -30,11 +32,15 @@ export async function showHolidayPicker(person, year, onDone, { autoChecked = tr
     if (h.source === 'menu') existingMenuDates.add(h.date);
   }
 
-  // Check which templates are already assigned (by checking if any date of template is in existing)
+  // Check which templates are already assigned. A date that several templates cover (Christmas Day
+  // in the Christmas break) does not tell which one was picked, so look at the other dates first.
+  const coverCount = new Map();
+  for (const date of templates.flatMap(expandTemplateToDates)) coverCount.set(date, (coverCount.get(date) || 0) + 1);
   const templateChecked = templates.map(tmpl => {
     if (autoChecked && existingHolidays.length === 0) return true; // new person: all checked
     const dates = expandTemplateToDates(tmpl);
-    return dates.some(d => existingMenuDates.has(d));
+    const own = dates.filter(d => coverCount.get(d) === 1);
+    return own.length > 0 ? own.some(d => existingMenuDates.has(d)) : dates.every(d => existingMenuDates.has(d));
   });
 
   // Existing manual holidays (grouped by label+style+portion)
@@ -71,7 +77,7 @@ export async function showHolidayPicker(person, year, onDone, { autoChecked = tr
       <span class="template-icon">${typeIcon}</span>
       <div class="template-info">
         <span class="template-name">${escapeHtml(name)}</span>
-        <span class="template-range">${from} — ${to}<span class="template-days">${days} ${t('holidays.days')}</span></span>
+        <span class="template-range">${from} — ${to}<span class="template-days">${days} ${t('holidays.days')}</span>${tmpl.provisional ? `<span class="template-days">≈ ${t('holidays.provisional')}</span>` : ''}</span>
       </div>
     </label>`;
   }).join('');
@@ -275,26 +281,37 @@ export async function showHolidayPicker(person, year, onDone, { autoChecked = tr
         if (cb.checked) checkedNow.add(parseInt(cb.dataset.index));
       });
 
-      // Delete holidays for templates that were checked before but unchecked now
+      // Otherwise the next refresh would auto-assign everything again
+      if (checkedNow.size > 0) unmarkPersonManuallyCleared(person.id);
+      else if (templates.length > 0) markPersonManuallyCleared(person.id);
+
+      // Delete holidays for templates that were checked before but unchecked now,
+      // except dates that a still-checked template also covers
+      const kept = new Set([...checkedNow].flatMap(i => expandTemplateToDates(templates[i])));
       for (let i = 0; i < templates.length; i++) {
         if (templateChecked[i] && !checkedNow.has(i)) {
           // Was checked, now unchecked — remove these dates
           const dates = new Set(expandTemplateToDates(templates[i]));
           for (const h of existingHolidays) {
-            if (h.source === 'menu' && dates.has(h.date)) {
+            if (h.source === 'menu' && dates.has(h.date) && !kept.has(h.date)) {
               await deleteHoliday(h.id);
             }
           }
         }
       }
 
-      // Add holidays for templates that were unchecked before but checked now
+      // Add holidays for templates that were unchecked before but checked now.
+      // A new person has nothing saved yet, although everything is pre-checked.
+      const isNew = existingHolidays.length === 0;
+      const added = new Set(existingMenuDates);
       const newHolidays = [];
       for (let i = 0; i < templates.length; i++) {
-        if (checkedNow.has(i) && !templateChecked[i]) {
+        if (checkedNow.has(i) && (isNew || !templateChecked[i])) {
           const tmpl = templates[i];
           const dates = expandTemplateToDates(tmpl);
           for (const date of dates) {
+            if (added.has(date)) continue;
+            added.add(date);
             newHolidays.push({
               personId: person.id,
               date,
@@ -320,20 +337,15 @@ export async function showHolidayPicker(person, year, onDone, { autoChecked = tr
       const portion = parseInt(document.querySelector('input[name="manual-portion"]:checked')?.value || '100');
 
       if (from && to) {
-        const holidays = [];
-        const start = new Date(from);
-        const end = new Date(to);
-        for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
-          holidays.push({
-            personId: person.id,
-            date: formatDate(new Date(d)),
-            source: 'manual',
-            label: labelVal,
-            style,
-            portion,
-            year,
-          });
-        }
+        const holidays = expandDates(from, to).map(date => ({
+          personId: person.id,
+          date,
+          source: 'manual',
+          label: labelVal,
+          style,
+          portion,
+          year,
+        }));
         if (holidays.length > 0) await addHolidaysBatch(holidays);
       }
       hideModal();
@@ -348,13 +360,6 @@ export async function showHolidayPicker(person, year, onDone, { autoChecked = tr
       startPlacementMode({ person, dayCount: dayCountVal, label: labelVal, style, portion, year, onDone });
     }
   });
-}
-
-function formatDate(date) {
-  const y = date.getFullYear();
-  const m = String(date.getMonth() + 1).padStart(2, '0');
-  const d = String(date.getDate()).padStart(2, '0');
-  return `${y}-${m}-${d}`;
 }
 
 function escapeHtml(str) {

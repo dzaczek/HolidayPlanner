@@ -517,26 +517,8 @@
           "de": "Weihnachtsferien",
           "en": "Christmas holidays"
         },
-        "start": "2026-12-19",
-        "end": "2027-01-02",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Weihnachtsferien",
-          "en": "Christmas holidays"
-        },
         "start": "2026-12-21",
         "end": "2027-01-02",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Winterferien",
-          "en": "Winter holidays"
-        },
-        "start": "2027-02-08",
-        "end": "2027-02-13",
         "type": "vacation"
       },
       {
@@ -553,26 +535,8 @@
           "de": "Osterferien",
           "en": "Easter holidays"
         },
-        "start": "2027-03-22",
-        "end": "2027-04-02",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Osterferien",
-          "en": "Easter holidays"
-        },
         "start": "2027-03-24",
         "end": "2027-04-02",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Zusätzlicher Ferientag",
-          "en": "Additional holiday"
-        },
-        "start": "2027-05-07",
-        "end": "2027-05-07",
         "type": "vacation"
       },
       {
@@ -604,28 +568,10 @@
       },
       {
         "name": {
-          "de": "Sommerferien",
-          "en": "Summer holidays"
-        },
-        "start": "2027-07-12",
-        "end": "2027-08-28",
-        "type": "vacation"
-      },
-      {
-        "name": {
           "de": "Herbstferien",
           "en": "Autumn holidays"
         },
         "start": "2027-10-14",
-        "end": "2027-10-23",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Herbstferien",
-          "en": "Autumn holidays"
-        },
-        "start": "2027-10-16",
         "end": "2027-10-23",
         "type": "vacation"
       },
@@ -654,15 +600,6 @@
         },
         "start": "2027-12-22",
         "end": "2028-01-04",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Weihnachtsferien",
-          "en": "Christmas holidays"
-        },
-        "start": "2027-12-22",
-        "end": "2027-12-31",
         "type": "vacation"
       }
     ]
@@ -898,24 +835,6 @@
         },
         "start": "2027-07-03",
         "end": "2027-08-14",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Sommerferien",
-          "en": "Summer holidays"
-        },
-        "start": "2027-07-03",
-        "end": "2027-08-07",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Herbstferien",
-          "en": "Autumn holidays"
-        },
-        "start": "2027-10-04",
-        "end": "2027-10-23",
         "type": "vacation"
       },
       {

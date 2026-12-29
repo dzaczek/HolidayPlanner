@@ -1,0 +1,218 @@
+[
+  {
+    "canton": "AC",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "pt": "Interrupção do Natal",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2025-12-20",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção do Carnaval",
+          "en": "Carnival holidays",
+          "de": "Karnevalsferien",
+          "fr": "Vacances de Carnaval",
+          "it": "Vacanze di Carnevale",
+          "pl": "Ferie karnawałowe"
+        },
+        "start": "2026-02-14",
+        "end": "2026-02-18",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção da Páscoa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2026-03-28",
+        "end": "2026-04-12",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Férias de verão",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2026-06-27",
+        "end": "2026-09-09",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção do Natal",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "MA",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "pt": "Interrupção do Natal",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2025-12-17",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção do Carnaval",
+          "en": "Carnival holidays",
+          "de": "Karnevalsferien",
+          "fr": "Vacances de Carnaval",
+          "it": "Vacanze di Carnevale",
+          "pl": "Ferie karnawałowe"
+        },
+        "start": "2026-02-14",
+        "end": "2026-02-18",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção da Páscoa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2026-03-28",
+        "end": "2026-04-12",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Férias de verão",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2026-07-01",
+        "end": "2026-09-09",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção do Natal",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-17",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "PT",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "pt": "Interrupção do Natal",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2025-12-17",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção do Carnaval",
+          "en": "Carnival holidays",
+          "de": "Karnevalsferien",
+          "fr": "Vacances de Carnaval",
+          "it": "Vacanze di Carnevale",
+          "pl": "Ferie karnawałowe"
+        },
+        "start": "2026-02-14",
+        "end": "2026-02-18",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção da Páscoa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2026-03-28",
+        "end": "2026-04-12",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Férias de verão",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2026-07-01",
+        "end": "2026-09-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção do Natal",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-16",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  }
+]

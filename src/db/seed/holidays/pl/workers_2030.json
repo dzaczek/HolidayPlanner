@@ -127,6 +127,17 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
           "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
@@ -273,6 +284,17 @@
         },
         "start": "2030-11-11",
         "end": "2030-11-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
         "type": "public_holiday"
       },
       {
@@ -427,6 +449,17 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
           "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
@@ -573,6 +606,17 @@
         },
         "start": "2030-11-11",
         "end": "2030-11-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
         "type": "public_holiday"
       },
       {
@@ -727,6 +771,17 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
           "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
@@ -873,6 +928,17 @@
         },
         "start": "2030-11-11",
         "end": "2030-11-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
         "type": "public_holiday"
       },
       {
@@ -1027,6 +1093,17 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
           "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
@@ -1173,6 +1250,17 @@
         },
         "start": "2030-11-11",
         "end": "2030-11-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
         "type": "public_holiday"
       },
       {
@@ -1327,6 +1415,17 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
           "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
@@ -1473,6 +1572,17 @@
         },
         "start": "2030-11-11",
         "end": "2030-11-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
         "type": "public_holiday"
       },
       {
@@ -1627,6 +1737,17 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
           "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
@@ -1773,6 +1894,17 @@
         },
         "start": "2030-11-11",
         "end": "2030-11-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
         "type": "public_holiday"
       },
       {
@@ -1927,6 +2059,17 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
           "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
@@ -2073,6 +2216,17 @@
         },
         "start": "2030-11-11",
         "end": "2030-11-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
         "type": "public_holiday"
       },
       {
@@ -2227,6 +2381,17 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
           "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
@@ -2373,6 +2538,17 @@
         },
         "start": "2030-11-11",
         "end": "2030-11-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "de": "Heiligabend",
+          "en": "Christmas Eve",
+          "fr": "Veille de Noël"
+        },
+        "start": "2030-12-24",
+        "end": "2030-12-24",
         "type": "public_holiday"
       },
       {

@@ -1,0 +1,191 @@
+[
+  {
+    "canton": "HR",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "hr": "Nova godina",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Bogojavljenje ili Sveta tri kralja",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Uskrs",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
+        "start": "2027-03-28",
+        "end": "2027-03-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Uskrsni ponedjeljak",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Praznik rada",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Tijelovo",
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini",
+          "pl": "Boże Ciało"
+        },
+        "start": "2027-05-27",
+        "end": "2027-05-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Dan državnosti",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Giornata dello Stato",
+          "pl": "Dzień Państwowości"
+        },
+        "start": "2027-05-30",
+        "end": "2027-05-30",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Dan antifašističke borbe",
+          "en": "Anti-Fascist Struggle Day",
+          "de": "Tag des antifaschistischen Kampfes",
+          "fr": "Journée de la lutte antifasciste",
+          "it": "Giornata della lotta antifascista",
+          "pl": "Dzień Walki Antyfaszystowskiej"
+        },
+        "start": "2027-06-22",
+        "end": "2027-06-22",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Dan pobjede i domovinske zahvalnosti i Dan hrvatskih branitelja",
+          "en": "Victory and Homeland Thanksgiving Day and Day of Croatian Defenders",
+          "de": "Tag des Sieges und der heimatlichen Dankbarkeit und Tag der kroatischen Verteidiger",
+          "fr": "Jour de la Victoire et de la Gratitude envers la patrie et Jour des défenseurs croates",
+          "it": "Giorno della Vittoria e del Ringraziamento alla Patria e Giornata dei difensori croati",
+          "pl": "Dzień Zwycięstwa i Wdzięczności Ojczyźnie oraz Dzień Chorwackich Obrońców"
+        },
+        "start": "2027-08-05",
+        "end": "2027-08-05",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Velika Gospa",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione (Ferragosto)",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2027-08-15",
+        "end": "2027-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Svi sveti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Dan sjećanja na žrtve Domovinskog rata i Dan sjećanja na žrtvu Vukovara i Škabrnje",
+          "en": "Remembrance Day for the Victims of the Homeland War and for Vukovar and Škabrnja",
+          "de": "Gedenktag für die Opfer des Heimatkrieges und für Vukovar und Škabrnja",
+          "fr": "Jour du Souvenir des victimes de la guerre de la Patrie, de Vukovar et de Škabrnja",
+          "it": "Giornata della memoria delle vittime della Guerra patriottica, di Vukovar e Škabrnja",
+          "pl": "Dzień Pamięci Ofiar Wojny Ojczyźnianej oraz Vukovaru i Škabrnji"
+        },
+        "start": "2027-11-18",
+        "end": "2027-11-18",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Božić",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "hr": "Sveti Stjepan (prvi dan po Božiću)",
+          "en": "St Stephen's Day",
+          "de": "Stephanstag",
+          "fr": "Saint-Étienne",
+          "it": "Santo Stefano",
+          "pl": "Drugi dzień Bożego Narodzenia"
+        },
+        "start": "2027-12-26",
+        "end": "2027-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  }
+]

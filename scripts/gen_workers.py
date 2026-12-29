@@ -9,7 +9,9 @@ Output format matches src/db/seed/holidays/_schema.json
 import holidays
 import json
 import os
-from datetime import date
+from datetime import date, timedelta
+
+from dateutil.easter import easter
 
 YEARS = range(2025, 2036)
 
@@ -21,6 +23,52 @@ DE_STATES  = ['BB','BE','BW','BY','HB','HE','HH','MV',
                'NI','NW','RP','SH','SL','SN','ST','TH']
 
 OUT_DIR = os.path.join(os.path.dirname(__file__), '..', 'src', 'db', 'seed', 'holidays')
+
+
+# Cantonal holidays equated with Sundays (Art. 20a ArG, SECO annex, 2024-12-12) that the
+# `holidays` library files under other categories. FR and SO: the rule for most municipalities.
+_CATHOLIC = [
+    (60, {"de": "Fronleichnam", "fr": "Fête-Dieu", "it": "Corpus Domini", "en": "Corpus Christi"}),
+    ((8, 15), {"de": "Mariä Himmelfahrt", "fr": "Assomption", "it": "Assunzione", "en": "Assumption Day"}),
+    ((11, 1), {"de": "Allerheiligen", "fr": "Toussaint", "it": "Ognissanti", "en": "All Saints' Day"}),
+]
+
+
+def second_sunday_of_september(year):
+    first = date(year, 9, 1)
+    return first + timedelta(days=(6 - first.weekday()) + 7)
+
+
+CH_EXTRA = {
+    # Not statutory, but customary days off in Zurich
+    "ZH": [
+        ((1, 2), {"de": "Berchtoldstag", "fr": "Saint-Berchtold", "it": "Giorno di Bertoldo", "en": "Saint Berchtold's Day"}),
+        (lambda y: second_sunday_of_september(y) - timedelta(days=1), {"de": "Knabenschiessen", "fr": "Knabenschiessen", "it": "Knabenschiessen", "en": "Knabenschiessen"}),
+        (second_sunday_of_september, {"de": "Knabenschiessen", "fr": "Knabenschiessen", "it": "Knabenschiessen", "en": "Knabenschiessen"}),
+    ],
+    "FR": _CATHOLIC + [((12, 8), {"de": "Mariä Empfängnis", "fr": "Immaculée Conception", "it": "Immacolata Concezione", "en": "Immaculate Conception"})],
+    "SO": _CATHOLIC,
+    "GR": [(-2, {"de": "Karfreitag", "fr": "Vendredi saint", "it": "Venerdì santo", "en": "Good Friday"})],
+}
+# Alsace-Moselle (departments 57, 67, 68) has two holidays more than the rest of France
+FR_ALSACE_MOSELLE = [
+    (-2, {"fr": "Vendredi saint", "de": "Karfreitag", "en": "Good Friday"}),
+    ((12, 26), {"fr": "Saint-Étienne", "de": "Stephanstag", "en": "St. Stephen's Day"}),
+]
+
+
+def with_extra(holidays_list, extra, year):
+    """Add missing holidays; `when` is (month, day), days from Easter Sunday, or a function of the year."""
+    result = list(holidays_list)
+    have = {h['start'] for h in result}
+    for when, name in extra:
+        if callable(when):
+            day = when(year)
+        else:
+            day = date(year, *when) if isinstance(when, tuple) else easter(year) + timedelta(days=when)
+        if day.isoformat() not in have:
+            result.append({'name': name, 'start': day.isoformat(), 'end': day.isoformat(), 'type': 'public_holiday'})
+    return sorted(result, key=lambda h: h['start'])
 
 
 def get_names(country, year, subdivision=None):
@@ -74,6 +122,8 @@ def build_entry(canton, year, country):
         elif country == 'FR':
             entry['name'] = {k: v for k, v in entry['name'].items() if k in ('fr', 'de', 'en')}
         holidays_list.append(entry)
+    if country == 'CH':
+        holidays_list = with_extra(holidays_list, CH_EXTRA.get(canton, []), year)
 
     return {
         'canton':   canton,
@@ -81,6 +131,15 @@ def build_entry(canton, year, country):
         'category': 'worker',
         'holidays': holidays_list,
     }
+
+
+def build_liechtenstein(year):
+    """FL is stored with the Swiss cantons, like in the EDK school calendars."""
+    days = [holidays.country_holidays('LI', years=year, language=lang) for lang in ('de', 'en_US')]
+    return {'canton': 'FL', 'year': year, 'category': 'worker', 'holidays': [
+        {'name': {'de': name, 'en': days[1][d]}, 'start': d.isoformat(), 'end': d.isoformat(), 'type': 'public_holiday'}
+        for d, name in sorted(days[0].items())
+    ]}
 
 
 def generate_country(country, subdivisions, years):
@@ -91,6 +150,8 @@ def generate_country(country, subdivisions, years):
             entry = build_entry(sub, year, country)
             if entry:
                 entries.append(entry)
+        if country == 'CH':
+            entries.append(build_liechtenstein(year))
 
         if entries:
             with open(out_path, 'w', encoding='utf-8') as f:
@@ -164,6 +225,8 @@ def generate_fr(years):
         # Same holidays for all zones (French public holidays are national)
         entries = [{'canton': z, 'year': year, 'category': 'worker',
                     'holidays': holidays_list} for z in zones]
+        entries.append({'canton': 'Zone-B-AM', 'year': year, 'category': 'worker',
+                        'holidays': with_extra(holidays_list, FR_ALSACE_MOSELLE, year)})
 
         with open(out_path, 'w', encoding='utf-8') as f:
             json.dump(entries, f, ensure_ascii=False, indent=2)

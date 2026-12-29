@@ -166,10 +166,11 @@ class TestWorkers:
             pytest.skip(f"No workers_{year}.json for {country}")
         return load_holiday_file(path)
 
-    def test_ch_workers_2026_has_26_cantons(self):
-        data = self._load_workers("ch", 2026)
-        cantons = {e["canton"] for e in data}
-        assert len(cantons) == 26, f"Expected 26 cantons, got {len(cantons)}: {cantons}"
+    @pytest.mark.parametrize("year", [2026, 2027, 2028])
+    def test_ch_workers_have_26_cantons_and_liechtenstein(self, year):
+        # Liechtenstein (FL) is stored with the cantons, like in the EDK school calendars
+        cantons = [e["canton"] for e in self._load_workers("ch", year)]
+        assert sorted(cantons) == sorted(CH_CANTONS | {"FL"})
 
     def test_de_workers_2026_has_16_bundeslaender(self):
         data = self._load_workers("de", 2026)

@@ -1,0 +1,227 @@
+[
+  {
+    "canton": "AC",
+    "year": 2028,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "pt": "Interrupção do Natal",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-18",
+        "end": "2028-01-02",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção do Carnaval",
+          "en": "Carnival holidays",
+          "de": "Karnevalsferien",
+          "fr": "Vacances de Carnaval",
+          "it": "Vacanze di Carnevale",
+          "pl": "Ferie karnawałowe"
+        },
+        "start": "2028-02-26",
+        "end": "2028-03-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção da Páscoa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2028-04-01",
+        "end": "2028-04-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Férias de verão",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2028-06-24",
+        "end": "2028-09-11",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "pt": "Interrupção do Natal",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2028-12-16",
+        "end": "2029-01-02",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "MA",
+    "year": 2028,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "pt": "Interrupção do Natal",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-18",
+        "end": "2028-01-02",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "pt": "Interrupção do Carnaval",
+          "en": "Carnival holidays",
+          "de": "Karnevalsferien",
+          "fr": "Vacances de Carnaval",
+          "it": "Vacanze di Carnevale",
+          "pl": "Ferie karnawałowe"
+        },
+        "start": "2028-02-26",
+        "end": "2028-03-01",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "pt": "Interrupção da Páscoa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2028-04-01",
+        "end": "2028-04-17",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "pt": "Férias de verão",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2028-07-01",
+        "end": "2028-09-06",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "pt": "Interrupção do Natal",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2028-12-16",
+        "end": "2029-01-02",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "PT",
+    "year": 2028,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "pt": "Interrupção do Natal",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-18",
+        "end": "2028-01-02",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção do Carnaval",
+          "en": "Carnival holidays",
+          "de": "Karnevalsferien",
+          "fr": "Vacances de Carnaval",
+          "it": "Vacanze di Carnevale",
+          "pl": "Ferie karnawałowe"
+        },
+        "start": "2028-02-26",
+        "end": "2028-03-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Interrupção da Páscoa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2028-04-01",
+        "end": "2028-04-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "pt": "Férias de verão",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2028-07-01",
+        "end": "2028-09-11",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "pt": "Interrupção do Natal",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2028-12-16",
+        "end": "2029-01-02",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  }
+]

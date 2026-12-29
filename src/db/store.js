@@ -1,5 +1,6 @@
 import { getDB } from './schema.js';
 import { logger } from '../utils.js';
+import { templateKeysFor } from './region-key.js';
 
 // === Persons ===
 
@@ -125,6 +126,20 @@ export async function getTemplates(category, gemeinde, year) {
   return db.getAllFromIndex('holidayTemplates', 'by-cat-gem-year', [category, gemeinde, year]);
 }
 
+/**
+ * Templates for a person: own category plus, for pupils and students, public holidays.
+ */
+export async function getTemplatesForPerson(person, year) {
+  const db = await getDB();
+  const keys = templateKeysFor(person, await db.get('gemeinden', person.gemeinde));
+  let own = [];
+  for (const key of keys.own) {
+    own = await getTemplates(person.category, key, year);
+    if (own.length > 0) break;
+  }
+  return [...own, ...await getTemplates('worker', keys.worker, year)];
+}
+
 export async function getAllTemplatesForYear(year) {
   const db = await getDB();
   return db.getAllFromIndex('holidayTemplates', 'by-year', year);
@@ -212,7 +227,7 @@ export async function deleteLeave(id) {
 
 // === Seed check ===
 
-export const SEED_VERSION = 22; // per-canton template storage (100x fewer DB entries)
+export const SEED_VERSION = 23; // template keys include the country, 2027/2028 calendars, ES/PT/IT/HR/RS
 
 export async function getSeedVersion() {
   try {

@@ -1,7 +1,7 @@
 {
   "name": "Holiday Calendar Planner",
   "short_name": "HCP",
-  "description": "Swiss cantonal family holiday planner — find the best overlapping days off across cantons.",
+  "description": "Family holiday planner — find the best overlapping days off across regions and countries.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

@@ -178,7 +178,7 @@ const VALID_CATEGORIES = ['worker', 'student', 'school'];
 const COLOR_RE = /^#[0-9a-fA-F]{6}$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const VALID_SOURCES = ['menu', 'manual'];
-const VALID_LANGS = ['de', 'fr', 'it', 'en'];
+const VALID_LANGS = ['de', 'fr', 'it', 'en', 'pl'];
 
 function validatePayload(p) {
   if (typeof p.y !== 'number' || p.y < 2000 || p.y > 2100) throw new Error('Invalid year');

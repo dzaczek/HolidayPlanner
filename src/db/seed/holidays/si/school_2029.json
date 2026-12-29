@@ -2,432 +2,1001 @@
   {
     "canton": "OS",
     "year": 2029,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
-        "start": "2029-02-18",
-        "end": "2029-02-22",
-        "type": "school"
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2029-02-25",
+        "end": "2029-03-01",
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Prvomajske počitnice",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
         "start": "2029-04-28",
         "end": "2029-05-02",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Poletne počitnice",
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
         "start": "2029-06-28",
         "end": "2029-08-31",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Jesenske počitnice",
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
         "start": "2029-10-28",
         "end": "2029-11-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Novoletne počitnice",
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
         "start": "2029-12-23",
         "end": "2030-01-03",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       }
     ]
   },
   {
     "canton": "GO",
     "year": 2029,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
-        "start": "2029-02-18",
-        "end": "2029-02-22",
-        "type": "school"
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2029-02-25",
+        "end": "2029-03-01",
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Prvomajske počitnice",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
         "start": "2029-04-28",
         "end": "2029-05-02",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Poletne počitnice",
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
         "start": "2029-06-28",
         "end": "2029-08-31",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Jesenske počitnice",
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
         "start": "2029-10-28",
         "end": "2029-11-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Novoletne počitnice",
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
         "start": "2029-12-23",
         "end": "2030-01-03",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       }
     ]
   },
   {
     "canton": "PD",
     "year": 2029,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
-        "start": "2029-02-25",
-        "end": "2029-03-01",
-        "type": "school"
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2029-02-18",
+        "end": "2029-02-22",
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Prvomajske počitnice",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
         "start": "2029-04-28",
         "end": "2029-05-02",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Poletne počitnice",
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
         "start": "2029-06-28",
         "end": "2029-08-31",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Jesenske počitnice",
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
         "start": "2029-10-28",
         "end": "2029-11-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Novoletne počitnice",
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
         "start": "2029-12-23",
         "end": "2030-01-03",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       }
     ]
   },
   {
     "canton": "SA",
     "year": 2029,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
-        "start": "2029-02-25",
-        "end": "2029-03-01",
-        "type": "school"
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2029-02-18",
+        "end": "2029-02-22",
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Prvomajske počitnice",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
         "start": "2029-04-28",
         "end": "2029-05-02",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Poletne počitnice",
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
         "start": "2029-06-28",
         "end": "2029-08-31",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Jesenske počitnice",
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
         "start": "2029-10-28",
         "end": "2029-11-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Novoletne počitnice",
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
         "start": "2029-12-23",
         "end": "2030-01-03",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       }
     ]
   },
   {
     "canton": "KO",
     "year": 2029,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
         "start": "2029-02-18",
         "end": "2029-02-22",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Prvomajske počitnice",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
         "start": "2029-04-28",
         "end": "2029-05-02",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Poletne počitnice",
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
         "start": "2029-06-28",
         "end": "2029-08-31",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Jesenske počitnice",
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
         "start": "2029-10-28",
         "end": "2029-11-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Novoletne počitnice",
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
         "start": "2029-12-23",
         "end": "2030-01-03",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       }
     ]
   },
   {
     "canton": "PO",
     "year": 2029,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
-        "start": "2029-02-25",
-        "end": "2029-03-01",
-        "type": "school"
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2029-02-18",
+        "end": "2029-02-22",
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Prvomajske počitnice",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
         "start": "2029-04-28",
         "end": "2029-05-02",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Poletne počitnice",
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
         "start": "2029-06-28",
         "end": "2029-08-31",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Jesenske počitnice",
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
         "start": "2029-10-28",
         "end": "2029-11-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Novoletne počitnice",
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
         "start": "2029-12-23",
         "end": "2030-01-03",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       }
     ]
   },
   {
     "canton": "ZA",
     "year": 2029,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
         "start": "2029-02-25",
         "end": "2029-03-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Prvomajske počitnice",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
         "start": "2029-04-28",
         "end": "2029-05-02",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Poletne počitnice",
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
         "start": "2029-06-28",
         "end": "2029-08-31",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Jesenske počitnice",
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
         "start": "2029-10-28",
         "end": "2029-11-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Novoletne počitnice",
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
         "start": "2029-12-23",
         "end": "2030-01-03",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       }
     ]
   },
   {
     "canton": "PS",
     "year": 2029,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
-        "start": "2029-02-25",
-        "end": "2029-03-01",
-        "type": "school"
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2029-02-18",
+        "end": "2029-02-22",
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Prvomajske počitnice",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
         "start": "2029-04-28",
         "end": "2029-05-02",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Poletne počitnice",
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
         "start": "2029-06-28",
         "end": "2029-08-31",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Jesenske počitnice",
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
         "start": "2029-10-28",
         "end": "2029-11-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Novoletne počitnice",
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
         "start": "2029-12-23",
         "end": "2030-01-03",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       }
     ]
   },
   {
     "canton": "JV",
     "year": 2029,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
-        "start": "2029-02-25",
-        "end": "2029-03-01",
-        "type": "school"
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2029-02-18",
+        "end": "2029-02-22",
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Prvomajske počitnice",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
         "start": "2029-04-28",
         "end": "2029-05-02",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Poletne počitnice",
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
         "start": "2029-06-28",
         "end": "2029-08-31",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Jesenske počitnice",
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
         "start": "2029-10-28",
         "end": "2029-11-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Novoletne počitnice",
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
         "start": "2029-12-23",
         "end": "2030-01-03",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "JV-W",
+    "year": 2029,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2029-02-25",
+        "end": "2029-03-01",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
+        "start": "2029-04-28",
+        "end": "2029-05-02",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2029-06-28",
+        "end": "2029-08-31",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
+        "start": "2029-10-28",
+        "end": "2029-11-01",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
+        "start": "2029-12-23",
+        "end": "2030-01-03",
+        "type": "vacation",
+        "provisional": true
       }
     ]
   },
   {
     "canton": "GR",
     "year": 2029,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
         "start": "2029-02-25",
         "end": "2029-03-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Prvomajske počitnice",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
         "start": "2029-04-28",
         "end": "2029-05-02",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Poletne počitnice",
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
         "start": "2029-06-28",
         "end": "2029-08-31",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Jesenske počitnice",
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
         "start": "2029-10-28",
         "end": "2029-11-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Novoletne počitnice",
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
         "start": "2029-12-23",
         "end": "2030-01-03",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       }
     ]
   },
   {
     "canton": "OK",
     "year": 2029,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
         "start": "2029-02-25",
         "end": "2029-03-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Prvomajske počitnice",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
         "start": "2029-04-28",
         "end": "2029-05-02",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Poletne počitnice",
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
         "start": "2029-06-28",
         "end": "2029-08-31",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Jesenske počitnice",
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
         "start": "2029-10-28",
         "end": "2029-11-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Novoletne počitnice",
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
         "start": "2029-12-23",
         "end": "2030-01-03",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       }
     ]
   },
   {
     "canton": "PN",
     "year": 2029,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
-        "start": "2029-02-18",
-        "end": "2029-02-22",
-        "type": "school"
+        "name": {
+          "sl": "Zimske počitnice",
+          "de": "Winterferien",
+          "en": "Winter holidays",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2029-02-25",
+        "end": "2029-03-01",
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Prvomajske počitnice",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "de": "Maiferien",
+          "en": "May Day holidays",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio",
+          "pl": "Ferie majowe"
+        },
         "start": "2029-04-28",
         "end": "2029-05-02",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Poletne počitnice",
+        "name": {
+          "sl": "Poletne počitnice",
+          "de": "Sommerferien",
+          "en": "Summer holidays",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
         "start": "2029-06-28",
         "end": "2029-08-31",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Jesenske počitnice",
+        "name": {
+          "sl": "Jesenske počitnice",
+          "de": "Herbstferien",
+          "en": "Autumn holidays",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
         "start": "2029-10-28",
         "end": "2029-11-01",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       },
       {
-        "name": "Novoletne počitnice",
+        "name": {
+          "sl": "Novoletne počitnice",
+          "de": "Weihnachtsferien",
+          "en": "Christmas holidays",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie świąteczne"
+        },
         "start": "2029-12-23",
         "end": "2030-01-03",
-        "type": "school"
+        "type": "vacation",
+        "provisional": true
       }
     ]
   }

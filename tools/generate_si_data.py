@@ -8,14 +8,45 @@ from datetime import date, timedelta
 OUTPUT_BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../src/db/seed/holidays/si")
 os.makedirs(OUTPUT_BASE, exist_ok=True)
 
-# 12 statistical regions used as "cantons"
-REGIONS = ["OS", "GO", "PD", "SA", "KO", "PO", "ZA", "PS", "JV", "GR", "OK", "PN"]
+# 12 statistical regions used as "cantons", JV split by winter-break week
+REGIONS = ["OS", "GO", "PD", "SA", "KO", "PO", "ZA", "PS", "JV", "JV-W", "GR", "OK", "PN"]
 
-# Winter-break groups (Ministry of Education split)
-# Group A: central/western: Ljubljana, Gorenjska, Koroška, Primorsko-notranjska
-# Group B: eastern/coastal: Maribor, Celje, Pomurska, Zasavska, Posavska, JV, Goriška, Obalno
-GROUP_A = {"OS", "GO", "KO", "PN"}
-GROUP_B = {"PD", "SA", "PO", "ZA", "PS", "JV", "GR", "OK"}
+# Winter-break groups (Pravilnik o šolskem koledarju, art. 8). JV-W: Kočevje and Ribnica, which
+# belong to the JV region but follow the western week.
+WEST = {"OS", "GO", "GR", "OK", "PN", "ZA", "JV-W"}
+
+
+def winter_week(region, year):
+    """West goes first in even calendar years, East in odd ones."""
+    return "winterA" if (region in WEST) == (year % 2 == 0) else "winterB"
+
+
+# Seed format wants translated names
+NAMES = {
+    "Novo leto":                      ("Neujahr", "New Year's Day", "Nouvel An", "Capodanno", "Nowy Rok"),
+    "Prešernov dan":                  ("Prešeren-Tag", "Prešeren Day", "Journée Prešeren", "Giornata di Prešeren", "Dzień Prešerena"),
+    "Velika noč":                     ("Ostersonntag", "Easter Sunday", "Pâques", "Pasqua", "Wielkanoc"),
+    "Velikonočni ponedeljek":         ("Ostermontag", "Easter Monday", "Lundi de Pâques", "Lunedì dell'Angelo", "Poniedziałek Wielkanocny"),
+    "Dan upora proti okupatorju":     ("Tag des Widerstands", "Resistance Day", "Jour de la Résistance", "Giornata della Resistenza", "Dzień Oporu"),
+    "Praznik dela":                   ("Tag der Arbeit", "Labour Day", "Fête du Travail", "Festa del Lavoro", "Święto Pracy"),
+    "Binkošti":                       ("Pfingstsonntag", "Whit Sunday", "Pentecôte", "Pentecoste", "Zielone Świątki"),
+    "Dan državnosti":                 ("Tag der Staatlichkeit", "Statehood Day", "Fête nationale", "Festa della Statualità", "Dzień Państwowości"),
+    "Marijino vnebovzetje":           ("Mariä Himmelfahrt", "Assumption Day", "Assomption", "Assunzione", "Wniebowzięcie NMP"),
+    "Dan reformacije":                ("Reformationstag", "Reformation Day", "Jour de la Réforme", "Festa della Riforma", "Dzień Reformacji"),
+    "Dan spomina na mrtve":           ("Allerheiligen", "All Saints' Day", "Toussaint", "Ognissanti", "Wszystkich Świętych"),
+    "Božič":                          ("Weihnachtstag", "Christmas Day", "Noël", "Natale", "Boże Narodzenie"),
+    "Dan samostojnosti in enotnosti": ("Tag der Unabhängigkeit und Einheit", "Independence and Unity Day", "Jour de l'indépendance et de l'unité", "Giornata dell'indipendenza e dell'unità", "Dzień Niepodległości i Jedności"),
+    "Zimske počitnice":               ("Winterferien", "Winter holidays", "Vacances d'hiver", "Vacanze invernali", "Ferie zimowe"),
+    "Prvomajske počitnice":           ("Maiferien", "May Day holidays", "Vacances du 1er mai", "Vacanze di maggio", "Ferie majowe"),
+    "Poletne počitnice":              ("Sommerferien", "Summer holidays", "Vacances d'été", "Vacanze estive", "Wakacje letnie"),
+    "Jesenske počitnice":             ("Herbstferien", "Autumn holidays", "Vacances d'automne", "Vacanze autunnali", "Ferie jesienne"),
+    "Novoletne počitnice":            ("Weihnachtsferien", "Christmas holidays", "Vacances de Noël", "Vacanze di Natale", "Ferie świąteczne"),
+}
+
+
+def period(name, start, end, kind, **extra):
+    de, en, fr, it, pl = NAMES[name]
+    return {"name": {"sl": name, "de": de, "en": en, "fr": fr, "it": it, "pl": pl}, "start": start, "end": end, "type": kind, **extra}
 
 
 # ─── Easter algorithm (Anonymous Gregorian) ───────────────────────────────────
@@ -45,26 +76,26 @@ def fmt(d):
 def national_holidays(year):
     e = easter(year)
     return [
-        ("Novo leto",                        date(year, 1, 1),        date(year, 1, 1),        "public"),
-        ("Novo leto",                        date(year, 1, 2),        date(year, 1, 2),        "public"),
-        ("Prešernov dan",                    date(year, 2, 8),        date(year, 2, 8),        "public"),
-        ("Velika noč",                       e,                       e,                       "public"),
-        ("Velikonočni ponedeljek",           e + timedelta(1),        e + timedelta(1),        "public"),
-        ("Dan upora proti okupatorju",       date(year, 4, 27),       date(year, 4, 27),       "public"),
-        ("Praznik dela",                     date(year, 5, 1),        date(year, 5, 1),        "public"),
-        ("Praznik dela",                     date(year, 5, 2),        date(year, 5, 2),        "public"),
-        ("Binkošti",                         e + timedelta(49),       e + timedelta(49),       "public"),
-        ("Dan državnosti",                   date(year, 6, 25),       date(year, 6, 25),       "public"),
-        ("Marijino vnebovzetje",             date(year, 8, 15),       date(year, 8, 15),       "public"),
-        ("Dan reformacije",                  date(year, 10, 31),      date(year, 10, 31),      "public"),
-        ("Dan spomina na mrtve",             date(year, 11, 1),       date(year, 11, 1),       "public"),
-        ("Božič",                            date(year, 12, 25),      date(year, 12, 25),      "public"),
-        ("Dan samostojnosti in enotnosti",   date(year, 12, 26),      date(year, 12, 26),      "public"),
+        ("Novo leto",                        date(year, 1, 1),        date(year, 1, 1)),
+        ("Novo leto",                        date(year, 1, 2),        date(year, 1, 2)),
+        ("Prešernov dan",                    date(year, 2, 8),        date(year, 2, 8)),
+        ("Velika noč",                       e,                       e),
+        ("Velikonočni ponedeljek",           e + timedelta(1),        e + timedelta(1)),
+        ("Dan upora proti okupatorju",       date(year, 4, 27),       date(year, 4, 27)),
+        ("Praznik dela",                     date(year, 5, 1),        date(year, 5, 1)),
+        ("Praznik dela",                     date(year, 5, 2),        date(year, 5, 2)),
+        ("Binkošti",                         e + timedelta(49),       e + timedelta(49)),
+        ("Dan državnosti",                   date(year, 6, 25),       date(year, 6, 25)),
+        ("Marijino vnebovzetje",             date(year, 8, 15),       date(year, 8, 15)),
+        ("Dan reformacije",                  date(year, 10, 31),      date(year, 10, 31)),
+        ("Dan spomina na mrtve",             date(year, 11, 1),       date(year, 11, 1)),
+        ("Božič",                            date(year, 12, 25),      date(year, 12, 25)),
+        ("Dan samostojnosti in enotnosti",   date(year, 12, 26),      date(year, 12, 26)),
     ]
 
 
 # ─── School holiday calendar ─────────────────────────────────────────────────
-# Source: Ministrstvo za izobraževanje, known 2025-2028; estimated beyond.
+# 2026-2028 are in tools/calendars/si.json (build_calendars.py). 2025 was published, 2029+ is estimated.
 # Each entry: (autumn_start, autumn_end, xmas_start, xmas_end,
 #              winter_A_start, winter_A_end, winter_B_start, winter_B_end,
 #              spring_start, spring_end, summer_start, summer_end)
@@ -77,30 +108,6 @@ SCHOOL = {
         "winterB":  (date(2025,  2, 24), date(2025,  2, 28)),
         "spring":   (date(2025,  4, 28), date(2025,  5,  2)),
         "summer":   (date(2025,  6, 27), date(2025,  8, 31)),
-    },
-    2026: {
-        "autumn":   (date(2026, 10, 26), date(2026, 10, 30)),
-        "xmas":     (date(2026, 12, 21), date(2027,  1,  1)),
-        "winterA":  (date(2026,  2, 16), date(2026,  2, 20)),
-        "winterB":  (date(2026,  2, 23), date(2026,  2, 27)),
-        "spring":   (date(2026,  4, 27), date(2026,  5,  1)),
-        "summer":   (date(2026,  6, 26), date(2026,  8, 31)),
-    },
-    2027: {
-        "autumn":   (date(2027, 10, 25), date(2027, 10, 29)),
-        "xmas":     (date(2027, 12, 27), date(2028,  1,  7)),
-        "winterA":  (date(2027,  2, 15), date(2027,  2, 19)),
-        "winterB":  (date(2027,  2, 22), date(2027,  2, 26)),
-        "spring":   (date(2027,  4, 26), date(2027,  4, 30)),
-        "summer":   (date(2027,  6, 25), date(2027,  8, 31)),
-    },
-    2028: {
-        "autumn":   (date(2028, 10, 30), date(2028, 11,  3)),
-        "xmas":     (date(2028, 12, 25), date(2029,  1,  4)),
-        "winterA":  (date(2028,  2, 14), date(2028,  2, 18)),
-        "winterB":  (date(2028,  2, 21), date(2028,  2, 25)),
-        "spring":   (date(2028,  4, 24), date(2028,  4, 28)),
-        "summer":   (date(2028,  6, 23), date(2028,  8, 31)),
     },
     # Estimated from here on (last Monday of October etc.)
     2029: {
@@ -163,16 +170,19 @@ SCHOOL = {
 
 
 # ─── Generate workers files ───────────────────────────────────────────────────
-for year in range(2025, 2036):
+YEARS = [2025, *range(2029, 2036)]  # 2026-2028: tools/build_calendars.py
+
+for year in YEARS:
     holidays_raw = national_holidays(year)
     entries = []
     for region in REGIONS:
         entries.append({
             "canton": region,
             "year": year,
+            "category": "worker",
             "holidays": [
-                {"name": n, "start": fmt(s), "end": fmt(e), "type": t}
-                for n, s, e, t in holidays_raw
+                period(n, fmt(s), fmt(e), "public_holiday")
+                for n, s, e in holidays_raw
             ],
         })
     path = os.path.join(OUTPUT_BASE, f"workers_{year}.json")
@@ -182,19 +192,20 @@ for year in range(2025, 2036):
 
 
 # ─── Generate school files ────────────────────────────────────────────────────
-for year in range(2025, 2036):
+for year in YEARS:
     sc = SCHOOL[year]
+    extra = {"provisional": True} if year > 2025 else {}
     entries = []
     for region in REGIONS:
-        wk = "winterA" if region in GROUP_A else "winterB"
+        wk = winter_week(region, year)
         holidays = [
-            {"name": "Zimske počitnice",      "start": fmt(sc[wk][0]),       "end": fmt(sc[wk][1]),       "type": "school"},
-            {"name": "Prvomajske počitnice",   "start": fmt(sc["spring"][0]), "end": fmt(sc["spring"][1]), "type": "school"},
-            {"name": "Poletne počitnice",      "start": fmt(sc["summer"][0]), "end": fmt(sc["summer"][1]), "type": "school"},
-            {"name": "Jesenske počitnice",     "start": fmt(sc["autumn"][0]), "end": fmt(sc["autumn"][1]), "type": "school"},
-            {"name": "Novoletne počitnice",    "start": fmt(sc["xmas"][0]),   "end": fmt(sc["xmas"][1]),   "type": "school"},
+            period("Zimske počitnice", fmt(sc[wk][0]), fmt(sc[wk][1]), "vacation", **extra),
+            period("Prvomajske počitnice", fmt(sc["spring"][0]), fmt(sc["spring"][1]), "vacation", **extra),
+            period("Poletne počitnice", fmt(sc["summer"][0]), fmt(sc["summer"][1]), "vacation", **extra),
+            period("Jesenske počitnice", fmt(sc["autumn"][0]), fmt(sc["autumn"][1]), "vacation", **extra),
+            period("Novoletne počitnice", fmt(sc["xmas"][0]), fmt(sc["xmas"][1]), "vacation", **extra),
         ]
-        entries.append({"canton": region, "year": year, "holidays": holidays})
+        entries.append({"canton": region, "year": year, "category": "school", "holidays": holidays})
     path = os.path.join(OUTPUT_BASE, f"school_{year}.json")
     with open(path, "w", encoding="utf-8") as f:
         json.dump(entries, f, ensure_ascii=False, indent=2)
@@ -219,19 +230,9 @@ for year in range(2025, 2036):
             "year": year,
             "holidays": [
                 # Winter/Christmas university break (roughly Dec 20 – Jan 10)
-                {
-                    "name": "Zimske počitnice",
-                    "start": f"{year}-12-20",
-                    "end":   f"{year+1}-01-10",
-                    "type":  "holiday",
-                },
+                period("Zimske počitnice", f"{year}-12-20", f"{year+1}-01-10", "vacation"),
                 # Summer university break (Jul 1 – Aug 31)
-                {
-                    "name": "Poletne počitnice",
-                    "start": f"{year}-07-01",
-                    "end":   f"{year}-08-31",
-                    "type":  "holiday",
-                },
+                period("Poletne počitnice", f"{year}-07-01", f"{year}-08-31", "vacation"),
             ],
         })
 
@@ -253,7 +254,7 @@ GEMEINDEN = [
     ("si-os-litija",          "Litija",                 "OS", ["1270"]),
     ("si-os-menges",          "Mengeš",                 "OS", ["1234"]),
     ("si-os-medvode",         "Medvode",                "OS", ["1215"]),
-    ("si-os-trebnje",         "Trebnje",                "OS", ["8210"]),
+    ("si-os-trebnje",         "Trebnje",                "JV", ["8210"]),
     # GO – Gorenjska
     ("si-go-kranj",           "Kranj",                  "GO", ["4000"]),
     ("si-go-jesenice",        "Jesenice",               "GO", ["4270"]),
@@ -278,7 +279,7 @@ GEMEINDEN = [
     ("si-sa-lasko",           "Laško",                  "SA", ["3270"]),
     ("si-sa-mozirje",         "Mozirje",                "SA", ["3330"]),
     ("si-sa-smarje",          "Šmarje pri Jelšah",      "SA", ["3240"]),
-    ("si-sa-sempeter",        "Šempeter pri Gorici",    "SA", ["5290"]),
+    ("si-sa-sempeter",        "Šempeter pri Gorici",    "GR", ["5290"]),
     # KO – Koroška
     ("si-ko-slovenj-gradec",  "Slovenj Gradec",         "KO", ["2380"]),
     ("si-ko-ravne",           "Ravne na Koroškem",      "KO", ["2390"]),
@@ -301,10 +302,10 @@ GEMEINDEN = [
     ("si-ps-kostanjevica",    "Kostanjevica na Krki",   "PS", ["8311"]),
     # JV – Jugovzhodna Slovenija
     ("si-jv-novo-mesto",      "Novo Mesto",             "JV", ["8000"]),
-    ("si-jv-kocevje",         "Kočevje",                "JV", ["1330"]),
+    ("si-jv-kocevje",         "Kočevje",                "JV-W", ["1330"]),
     ("si-jv-crnomelj",        "Črnomelj",               "JV", ["8340"]),
     ("si-jv-metlika",         "Metlika",                "JV", ["8330"]),
-    ("si-jv-ribnica",         "Ribnica",                "JV", ["1310"]),
+    ("si-jv-ribnica",         "Ribnica",                "JV-W", ["1310"]),
     # GR – Goriška
     ("si-gr-nova-gorica",     "Nova Gorica",            "GR", ["5000"]),
     ("si-gr-ajdovscina",      "Ajdovščina",             "GR", ["5270"]),

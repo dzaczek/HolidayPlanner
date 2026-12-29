@@ -1,0 +1,3099 @@
+[
+  {
+    "canton": "AN",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de Andalucía",
+          "en": "Andalusia Day",
+          "de": "Tag Andalusiens",
+          "fr": "Jour de l'Andalousie",
+          "it": "Giorno dell'Andalusia",
+          "pl": "Dzień Andaluzji"
+        },
+        "start": "2026-02-28",
+        "end": "2026-02-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a Todos los Santos",
+          "en": "Monday after All Saints' Day",
+          "de": "Montag nach Allerheiligen",
+          "fr": "Lundi suivant la Toussaint",
+          "it": "Lunedì dopo Ognissanti",
+          "pl": "Poniedziałek po Wszystkich Świętych"
+        },
+        "start": "2026-11-02",
+        "end": "2026-11-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente al Día de la Constitución",
+          "en": "Monday after Constitution Day",
+          "de": "Montag nach dem Verfassungstag",
+          "fr": "Lundi suivant le Jour de la Constitution",
+          "it": "Lunedì dopo il Giorno della Costituzione",
+          "pl": "Poniedziałek po Dniu Konstytucji"
+        },
+        "start": "2026-12-07",
+        "end": "2026-12-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "AR",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San Jorge / Día de Aragón",
+          "en": "Aragon Day (Saint George)",
+          "de": "Tag Aragoniens (St. Georg)",
+          "fr": "Jour de l'Aragon (Saint-Georges)",
+          "it": "Giorno dell'Aragona (San Giorgio)",
+          "pl": "Dzień Aragonii (św. Jerzego)"
+        },
+        "start": "2026-04-23",
+        "end": "2026-04-23",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a Todos los Santos",
+          "en": "Monday after All Saints' Day",
+          "de": "Montag nach Allerheiligen",
+          "fr": "Lundi suivant la Toussaint",
+          "it": "Lunedì dopo Ognissanti",
+          "pl": "Poniedziałek po Wszystkich Świętych"
+        },
+        "start": "2026-11-02",
+        "end": "2026-11-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente al Día de la Constitución",
+          "en": "Monday after Constitution Day",
+          "de": "Montag nach dem Verfassungstag",
+          "fr": "Lundi suivant le Jour de la Constitution",
+          "it": "Lunedì dopo il Giorno della Costituzione",
+          "pl": "Poniedziałek po Dniu Konstytucji"
+        },
+        "start": "2026-12-07",
+        "end": "2026-12-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "AS",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de Asturias",
+          "en": "Asturias Day",
+          "de": "Tag Asturiens",
+          "fr": "Jour des Asturies",
+          "it": "Giorno delle Asturie",
+          "pl": "Dzień Asturii"
+        },
+        "start": "2026-09-08",
+        "end": "2026-09-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a Todos los Santos",
+          "en": "Monday after All Saints' Day",
+          "de": "Montag nach Allerheiligen",
+          "fr": "Lundi suivant la Toussaint",
+          "it": "Lunedì dopo Ognissanti",
+          "pl": "Poniedziałek po Wszystkich Świętych"
+        },
+        "start": "2026-11-02",
+        "end": "2026-11-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente al Día de la Constitución",
+          "en": "Monday after Constitution Day",
+          "de": "Montag nach dem Verfassungstag",
+          "fr": "Lundi suivant le Jour de la Constitution",
+          "it": "Lunedì dopo il Giorno della Costituzione",
+          "pl": "Poniedziałek po Dniu Konstytucji"
+        },
+        "start": "2026-12-07",
+        "end": "2026-12-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CB",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de las Instituciones de Cantabria",
+          "en": "Institutions of Cantabria Day",
+          "de": "Tag der Institutionen Kantabriens",
+          "fr": "Jour des institutions de Cantabrie",
+          "it": "Giorno delle istituzioni della Cantabria",
+          "pl": "Dzień Instytucji Kantabrii"
+        },
+        "start": "2026-07-28",
+        "end": "2026-07-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "La Bien Aparecida",
+          "en": "Our Lady of Bien Aparecida",
+          "de": "Unsere Liebe Frau von Bien Aparecida",
+          "fr": "Notre-Dame de la Bien Aparecida",
+          "it": "Nostra Signora della Bien Aparecida",
+          "pl": "Matki Bożej Bien Aparecida"
+        },
+        "start": "2026-09-15",
+        "end": "2026-09-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente al Día de la Constitución",
+          "en": "Monday after Constitution Day",
+          "de": "Montag nach dem Verfassungstag",
+          "fr": "Lundi suivant le Jour de la Constitution",
+          "it": "Lunedì dopo il Giorno della Costituzione",
+          "pl": "Poniedziałek po Dniu Konstytucji"
+        },
+        "start": "2026-12-07",
+        "end": "2026-12-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CE",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Sacrificio (Eid al-Adha)",
+          "en": "Eid al-Adha",
+          "de": "Islamisches Opferfest",
+          "fr": "Aïd al-Adha",
+          "it": "Festa del Sacrificio (Eid al-Adha)",
+          "pl": "Święto Ofiarowania (Id al-Adha)"
+        },
+        "start": "2026-05-27",
+        "end": "2026-05-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Nuestra Señora de África",
+          "en": "Our Lady of Africa",
+          "de": "Unsere Liebe Frau von Afrika",
+          "fr": "Notre-Dame d'Afrique",
+          "it": "Nostra Signora d'Africa",
+          "pl": "Matki Bożej Afrykańskiej"
+        },
+        "start": "2026-08-05",
+        "end": "2026-08-05",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de Ceuta",
+          "en": "Ceuta Day",
+          "de": "Tag von Ceuta",
+          "fr": "Jour de Ceuta",
+          "it": "Giorno di Ceuta",
+          "pl": "Dzień Ceuty"
+        },
+        "start": "2026-09-02",
+        "end": "2026-09-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CL",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta de Castilla y León",
+          "en": "Castile and León Day",
+          "de": "Tag von Kastilien und León",
+          "fr": "Fête de Castille-et-León",
+          "it": "Festa di Castiglia e León",
+          "pl": "Święto Kastylii i León"
+        },
+        "start": "2026-04-23",
+        "end": "2026-04-23",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a Todos los Santos",
+          "en": "Monday after All Saints' Day",
+          "de": "Montag nach Allerheiligen",
+          "fr": "Lundi suivant la Toussaint",
+          "it": "Lunedì dopo Ognissanti",
+          "pl": "Poniedziałek po Wszystkich Świętych"
+        },
+        "start": "2026-11-02",
+        "end": "2026-11-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente al Día de la Constitución",
+          "en": "Monday after Constitution Day",
+          "de": "Montag nach dem Verfassungstag",
+          "fr": "Lundi suivant le Jour de la Constitution",
+          "it": "Lunedì dopo il Giorno della Costituzione",
+          "pl": "Poniedziałek po Dniu Konstytucji"
+        },
+        "start": "2026-12-07",
+        "end": "2026-12-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CM",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2026-04-06",
+        "end": "2026-04-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Corpus Christi",
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini",
+          "pl": "Boże Ciało"
+        },
+        "start": "2026-06-04",
+        "end": "2026-06-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a Todos los Santos",
+          "en": "Monday after All Saints' Day",
+          "de": "Montag nach Allerheiligen",
+          "fr": "Lundi suivant la Toussaint",
+          "it": "Lunedì dopo Ognissanti",
+          "pl": "Poniedziałek po Wszystkich Świętych"
+        },
+        "start": "2026-11-02",
+        "end": "2026-11-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CN",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de Canarias",
+          "en": "Canary Islands Day",
+          "de": "Tag der Kanarischen Inseln",
+          "fr": "Jour des îles Canaries",
+          "it": "Giorno delle Canarie",
+          "pl": "Dzień Wysp Kanaryjskich"
+        },
+        "start": "2026-05-30",
+        "end": "2026-05-30",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a Todos los Santos",
+          "en": "Monday after All Saints' Day",
+          "de": "Montag nach Allerheiligen",
+          "fr": "Lundi suivant la Toussaint",
+          "it": "Lunedì dopo Ognissanti",
+          "pl": "Poniedziałek po Wszystkich Świętych"
+        },
+        "start": "2026-11-02",
+        "end": "2026-11-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CT",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2026-04-06",
+        "end": "2026-04-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San Juan",
+          "en": "Saint John's Day",
+          "de": "Johannistag",
+          "fr": "Saint-Jean",
+          "it": "San Giovanni",
+          "pl": "Dzień Świętego Jana"
+        },
+        "start": "2026-06-24",
+        "end": "2026-06-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de Cataluña (Diada)",
+          "en": "National Day of Catalonia",
+          "de": "Nationalfeiertag Kataloniens",
+          "fr": "Fête nationale de la Catalogne",
+          "it": "Festa nazionale della Catalogna",
+          "pl": "Święto Narodowe Katalonii"
+        },
+        "start": "2026-09-11",
+        "end": "2026-09-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San Esteban",
+          "en": "Saint Stephen's Day",
+          "de": "Stephanstag",
+          "fr": "Saint-Étienne",
+          "it": "Santo Stefano",
+          "pl": "Dzień Świętego Szczepana"
+        },
+        "start": "2026-12-26",
+        "end": "2026-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "EX",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de Extremadura",
+          "en": "Extremadura Day",
+          "de": "Tag der Extremadura",
+          "fr": "Jour de l'Estrémadure",
+          "it": "Giorno dell'Estremadura",
+          "pl": "Dzień Estremadury"
+        },
+        "start": "2026-09-08",
+        "end": "2026-09-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a Todos los Santos",
+          "en": "Monday after All Saints' Day",
+          "de": "Montag nach Allerheiligen",
+          "fr": "Lundi suivant la Toussaint",
+          "it": "Lunedì dopo Ognissanti",
+          "pl": "Poniedziałek po Wszystkich Świętych"
+        },
+        "start": "2026-11-02",
+        "end": "2026-11-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente al Día de la Constitución",
+          "en": "Monday after Constitution Day",
+          "de": "Montag nach dem Verfassungstag",
+          "fr": "Lundi suivant le Jour de la Constitution",
+          "it": "Lunedì dopo il Giorno della Costituzione",
+          "pl": "Poniedziałek po Dniu Konstytucji"
+        },
+        "start": "2026-12-07",
+        "end": "2026-12-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "GA",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San José",
+          "en": "Saint Joseph's Day",
+          "de": "Josefstag",
+          "fr": "Saint-Joseph",
+          "it": "San Giuseppe",
+          "pl": "Dzień Świętego Józefa"
+        },
+        "start": "2026-03-19",
+        "end": "2026-03-19",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San Juan",
+          "en": "Saint John's Day",
+          "de": "Johannistag",
+          "fr": "Saint-Jean",
+          "it": "San Giovanni",
+          "pl": "Dzień Świętego Jana"
+        },
+        "start": "2026-06-24",
+        "end": "2026-06-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Santiago Apóstol",
+          "en": "Saint James's Day",
+          "de": "Jakobstag",
+          "fr": "Saint-Jacques",
+          "it": "San Giacomo",
+          "pl": "Dzień Świętego Jakuba"
+        },
+        "start": "2026-07-25",
+        "end": "2026-07-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "IB",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de las Illes Balears",
+          "en": "Balearic Islands Day",
+          "de": "Tag der Balearen",
+          "fr": "Jour des îles Baléares",
+          "it": "Giorno delle Isole Baleari",
+          "pl": "Dzień Balearów"
+        },
+        "start": "2026-03-02",
+        "end": "2026-03-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2026-04-06",
+        "end": "2026-04-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San Esteban",
+          "en": "Saint Stephen's Day",
+          "de": "Stephanstag",
+          "fr": "Saint-Étienne",
+          "it": "Santo Stefano",
+          "pl": "Dzień Świętego Szczepana"
+        },
+        "start": "2026-12-26",
+        "end": "2026-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "MC",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San José",
+          "en": "Saint Joseph's Day",
+          "de": "Josefstag",
+          "fr": "Saint-Joseph",
+          "it": "San Giuseppe",
+          "pl": "Dzień Świętego Józefa"
+        },
+        "start": "2026-03-19",
+        "end": "2026-03-19",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Región de Murcia",
+          "en": "Region of Murcia Day",
+          "de": "Tag der Region Murcia",
+          "fr": "Jour de la Région de Murcie",
+          "it": "Giorno della Regione di Murcia",
+          "pl": "Dzień Regionu Murcji"
+        },
+        "start": "2026-06-09",
+        "end": "2026-06-09",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente al Día de la Constitución",
+          "en": "Monday after Constitution Day",
+          "de": "Montag nach dem Verfassungstag",
+          "fr": "Lundi suivant le Jour de la Constitution",
+          "it": "Lunedì dopo il Giorno della Costituzione",
+          "pl": "Poniedziałek po Dniu Konstytucji"
+        },
+        "start": "2026-12-07",
+        "end": "2026-12-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "MD",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta de la Comunidad de Madrid",
+          "en": "Community of Madrid Day",
+          "de": "Tag der Autonomen Gemeinschaft Madrid",
+          "fr": "Fête de la Communauté de Madrid",
+          "it": "Festa della Comunità di Madrid",
+          "pl": "Święto Wspólnoty Madrytu"
+        },
+        "start": "2026-05-02",
+        "end": "2026-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a Todos los Santos",
+          "en": "Monday after All Saints' Day",
+          "de": "Montag nach Allerheiligen",
+          "fr": "Lundi suivant la Toussaint",
+          "it": "Lunedì dopo Ognissanti",
+          "pl": "Poniedziałek po Wszystkich Świętych"
+        },
+        "start": "2026-11-02",
+        "end": "2026-11-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente al Día de la Constitución",
+          "en": "Monday after Constitution Day",
+          "de": "Montag nach dem Verfassungstag",
+          "fr": "Lundi suivant le Jour de la Constitution",
+          "it": "Lunedì dopo il Giorno della Costituzione",
+          "pl": "Poniedziałek po Dniu Konstytucji"
+        },
+        "start": "2026-12-07",
+        "end": "2026-12-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "ML",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Eid al-Fitr (fin del Ramadán)",
+          "en": "Eid al-Fitr",
+          "de": "Fest des Fastenbrechens",
+          "fr": "Aïd el-Fitr",
+          "it": "Eid al-Fitr",
+          "pl": "Święto Id al-Fitr"
+        },
+        "start": "2026-03-20",
+        "end": "2026-03-20",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Sacrificio (Eid al-Adha)",
+          "en": "Eid al-Adha",
+          "de": "Islamisches Opferfest",
+          "fr": "Aïd al-Adha",
+          "it": "Festa del Sacrificio (Eid al-Adha)",
+          "pl": "Święto Ofiarowania (Id al-Adha)"
+        },
+        "start": "2026-05-27",
+        "end": "2026-05-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente al Día de la Constitución",
+          "en": "Monday after Constitution Day",
+          "de": "Montag nach dem Verfassungstag",
+          "fr": "Lundi suivant le Jour de la Constitution",
+          "it": "Lunedì dopo il Giorno della Costituzione",
+          "pl": "Poniedziałek po Dniu Konstytucji"
+        },
+        "start": "2026-12-07",
+        "end": "2026-12-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "NC",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San José",
+          "en": "Saint Joseph's Day",
+          "de": "Josefstag",
+          "fr": "Saint-Joseph",
+          "it": "San Giuseppe",
+          "pl": "Dzień Świętego Józefa"
+        },
+        "start": "2026-03-19",
+        "end": "2026-03-19",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2026-04-06",
+        "end": "2026-04-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a Todos los Santos",
+          "en": "Monday after All Saints' Day",
+          "de": "Montag nach Allerheiligen",
+          "fr": "Lundi suivant la Toussaint",
+          "it": "Lunedì dopo Ognissanti",
+          "pl": "Poniedziałek po Wszystkich Świętych"
+        },
+        "start": "2026-11-02",
+        "end": "2026-11-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San Francisco Javier / Día de Navarra",
+          "en": "Navarre Day (Saint Francis Xavier)",
+          "de": "Tag Navarras (Franz Xaver)",
+          "fr": "Jour de la Navarre (Saint-François-Xavier)",
+          "it": "Giorno della Navarra (San Francesco Saverio)",
+          "pl": "Dzień Nawarry (św. Franciszka Ksawerego)"
+        },
+        "start": "2026-12-03",
+        "end": "2026-12-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "PV",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San José",
+          "en": "Saint Joseph's Day",
+          "de": "Josefstag",
+          "fr": "Saint-Joseph",
+          "it": "San Giuseppe",
+          "pl": "Dzień Świętego Józefa"
+        },
+        "start": "2026-03-19",
+        "end": "2026-03-19",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2026-04-06",
+        "end": "2026-04-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Santiago Apóstol",
+          "en": "Saint James's Day",
+          "de": "Jakobstag",
+          "fr": "Saint-Jacques",
+          "it": "San Giacomo",
+          "pl": "Dzień Świętego Jakuba"
+        },
+        "start": "2026-07-25",
+        "end": "2026-07-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "RI",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2026-04-02",
+        "end": "2026-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2026-04-06",
+        "end": "2026-04-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de La Rioja",
+          "en": "La Rioja Day",
+          "de": "Tag von La Rioja",
+          "fr": "Jour de La Rioja",
+          "it": "Giorno de La Rioja",
+          "pl": "Dzień La Rioja"
+        },
+        "start": "2026-06-09",
+        "end": "2026-06-09",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente al Día de la Constitución",
+          "en": "Monday after Constitution Day",
+          "de": "Montag nach dem Verfassungstag",
+          "fr": "Lundi suivant le Jour de la Constitution",
+          "it": "Lunedì dopo il Giorno della Costituzione",
+          "pl": "Poniedziałek po Dniu Konstytucji"
+        },
+        "start": "2026-12-07",
+        "end": "2026-12-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "VC",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San José",
+          "en": "Saint Joseph's Day",
+          "de": "Josefstag",
+          "fr": "Saint-Joseph",
+          "it": "San Giuseppe",
+          "pl": "Dzień Świętego Józefa"
+        },
+        "start": "2026-03-19",
+        "end": "2026-03-19",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2026-04-06",
+        "end": "2026-04-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San Juan",
+          "en": "Saint John's Day",
+          "de": "Johannistag",
+          "fr": "Saint-Jean",
+          "it": "San Giovanni",
+          "pl": "Dzień Świętego Jana"
+        },
+        "start": "2026-06-24",
+        "end": "2026-06-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Asunción de la Virgen",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Comunitat Valenciana",
+          "en": "Valencian Community Day",
+          "de": "Tag der Valencianischen Gemeinschaft",
+          "fr": "Jour de la Communauté valencienne",
+          "it": "Giorno della Comunità Valenciana",
+          "pl": "Dzień Wspólnoty Walenckiej"
+        },
+        "start": "2026-10-09",
+        "end": "2026-10-09",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2026-12-08",
+        "end": "2026-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  }
+]

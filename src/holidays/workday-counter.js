@@ -1,28 +1,13 @@
-import { getTemplates, getHolidaysForPerson, getAllLeaves } from '../db/store.js';
+import { getHolidaysForPerson, getAllLeaves } from '../db/store.js';
 
 /**
  * Build a map of all free dates for a person: date -> portion weight (1.0 or 0.5).
- * Includes templates (cantonal/school) and personally assigned holidays.
+ * Based on the holidays assigned to the person (picked from templates or added manually).
  */
 export async function getPersonFreeDates(person, year) {
   const freeDates = new Map(); // date -> weight (1.0 full, 0.5 half)
 
-  // 1. Templates (always full day = 1.0)
-  const templates = await getTemplates(person.category, person.gemeinde, year);
-  let extraTemplates = [];
-  if (person.category === 'school' || person.category === 'student') {
-    extraTemplates = await getTemplates('worker', person.gemeinde, year);
-  }
-
-  for (const tmpl of [...templates, ...extraTemplates]) {
-    const start = new Date(tmpl.startDate + 'T00:00:00');
-    const end = new Date(tmpl.endDate + 'T00:00:00');
-    for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
-      freeDates.set(formatDate(d), 1.0);
-    }
-  }
-
-  // 2. Personally assigned holidays (may be 50% = 0.5)
+  // May be 50% = 0.5
   const holidays = await getHolidaysForPerson(person.id, year);
   for (const h of holidays) {
     const weight = (h.portion === 50) ? 0.5 : 1.0;
@@ -62,6 +47,7 @@ export async function countTotalDaysOff(person, year) {
   // Count working days that are holidays (respecting portion)
   let holidayWorkdays = 0;
   for (const [dateStr, weight] of freeDates) {
+    if (!dateStr.startsWith(`${year}-`)) continue; // Christmas breaks reach into the neighbouring years
     const d = new Date(dateStr + 'T00:00:00');
     const dow = d.getDay();
     if (dow !== 0 && dow !== 6) holidayWorkdays += weight;

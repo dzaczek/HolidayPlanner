@@ -1,0 +1,3099 @@
+[
+  {
+    "canton": "AN",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de Andalucía",
+          "en": "Andalusia Day",
+          "de": "Tag Andalusiens",
+          "fr": "Jour de l'Andalousie",
+          "it": "Giorno dell'Andalusia",
+          "pl": "Dzień Andaluzji"
+        },
+        "start": "2027-03-01",
+        "end": "2027-03-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a la Asunción de la Virgen",
+          "en": "Monday after Assumption Day",
+          "de": "Montag nach Mariä Himmelfahrt",
+          "fr": "Lundi suivant l'Assomption",
+          "it": "Lunedì dopo l'Assunzione",
+          "pl": "Poniedziałek po Wniebowzięciu NMP"
+        },
+        "start": "2027-08-16",
+        "end": "2027-08-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "AR",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San Jorge / Día de Aragón",
+          "en": "Aragon Day (Saint George)",
+          "de": "Tag Aragoniens (St. Georg)",
+          "fr": "Jour de l'Aragon (Saint-Georges)",
+          "it": "Giorno dell'Aragona (San Giorgio)",
+          "pl": "Dzień Aragonii (św. Jerzego)"
+        },
+        "start": "2027-04-23",
+        "end": "2027-04-23",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a la Asunción de la Virgen",
+          "en": "Monday after Assumption Day",
+          "de": "Montag nach Mariä Himmelfahrt",
+          "fr": "Lundi suivant l'Assomption",
+          "it": "Lunedì dopo l'Assunzione",
+          "pl": "Poniedziałek po Wniebowzięciu NMP"
+        },
+        "start": "2027-08-16",
+        "end": "2027-08-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "AS",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a la Asunción de la Virgen",
+          "en": "Monday after Assumption Day",
+          "de": "Montag nach Mariä Himmelfahrt",
+          "fr": "Lundi suivant l'Assomption",
+          "it": "Lunedì dopo l'Assunzione",
+          "pl": "Poniedziałek po Wniebowzięciu NMP"
+        },
+        "start": "2027-08-16",
+        "end": "2027-08-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de Asturias",
+          "en": "Asturias Day",
+          "de": "Tag Asturiens",
+          "fr": "Jour des Asturies",
+          "it": "Giorno delle Asturie",
+          "pl": "Dzień Asturii"
+        },
+        "start": "2027-09-08",
+        "end": "2027-09-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CB",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de las Instituciones de Cantabria",
+          "en": "Institutions of Cantabria Day",
+          "de": "Tag der Institutionen Kantabriens",
+          "fr": "Jour des institutions de Cantabrie",
+          "it": "Giorno delle istituzioni della Cantabria",
+          "pl": "Dzień Instytucji Kantabrii"
+        },
+        "start": "2027-07-28",
+        "end": "2027-07-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "La Bien Aparecida",
+          "en": "Our Lady of Bien Aparecida",
+          "de": "Unsere Liebe Frau von Bien Aparecida",
+          "fr": "Notre-Dame de la Bien Aparecida",
+          "it": "Nostra Signora della Bien Aparecida",
+          "pl": "Matki Bożej Bien Aparecida"
+        },
+        "start": "2027-09-15",
+        "end": "2027-09-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CE",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Sacrificio (Eid al-Adha)",
+          "en": "Eid al-Adha",
+          "de": "Islamisches Opferfest",
+          "fr": "Aïd al-Adha",
+          "it": "Festa del Sacrificio (Eid al-Adha)",
+          "pl": "Święto Ofiarowania (Id al-Adha)"
+        },
+        "start": "2027-05-17",
+        "end": "2027-05-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Nuestra Señora de África",
+          "en": "Our Lady of Africa",
+          "de": "Unsere Liebe Frau von Afrika",
+          "fr": "Notre-Dame d'Afrique",
+          "it": "Nostra Signora d'Africa",
+          "pl": "Matki Bożej Afrykańskiej"
+        },
+        "start": "2027-08-05",
+        "end": "2027-08-05",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CL",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta de Castilla y León",
+          "en": "Castile and León Day",
+          "de": "Tag von Kastilien und León",
+          "fr": "Fête de Castille-et-León",
+          "it": "Festa di Castiglia e León",
+          "pl": "Święto Kastylii i León"
+        },
+        "start": "2027-04-23",
+        "end": "2027-04-23",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a la Asunción de la Virgen",
+          "en": "Monday after Assumption Day",
+          "de": "Montag nach Mariä Himmelfahrt",
+          "fr": "Lundi suivant l'Assomption",
+          "it": "Lunedì dopo l'Assunzione",
+          "pl": "Poniedziałek po Wniebowzięciu NMP"
+        },
+        "start": "2027-08-16",
+        "end": "2027-08-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CM",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Corpus Christi",
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini",
+          "pl": "Boże Ciało"
+        },
+        "start": "2027-05-27",
+        "end": "2027-05-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de Castilla-La Mancha",
+          "en": "Castile-La Mancha Day",
+          "de": "Tag von Kastilien-La Mancha",
+          "fr": "Jour de Castille-La Manche",
+          "it": "Giorno di Castiglia-La Mancia",
+          "pl": "Dzień Kastylii-La Manchy"
+        },
+        "start": "2027-05-31",
+        "end": "2027-05-31",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CN",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a la Asunción de la Virgen",
+          "en": "Monday after Assumption Day",
+          "de": "Montag nach Mariä Himmelfahrt",
+          "fr": "Lundi suivant l'Assomption",
+          "it": "Lunedì dopo l'Assunzione",
+          "pl": "Poniedziałek po Wniebowzięciu NMP"
+        },
+        "start": "2027-08-16",
+        "end": "2027-08-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CT",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San Juan",
+          "en": "Saint John's Day",
+          "de": "Johannistag",
+          "fr": "Saint-Jean",
+          "it": "San Giovanni",
+          "pl": "Dzień Świętego Jana"
+        },
+        "start": "2027-06-24",
+        "end": "2027-06-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de Cataluña (Diada)",
+          "en": "National Day of Catalonia",
+          "de": "Nationalfeiertag Kataloniens",
+          "fr": "Fête nationale de la Catalogne",
+          "it": "Festa nazionale della Catalogna",
+          "pl": "Święto Narodowe Katalonii"
+        },
+        "start": "2027-09-11",
+        "end": "2027-09-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "EX",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de Extremadura",
+          "en": "Extremadura Day",
+          "de": "Tag der Extremadura",
+          "fr": "Jour de l'Estrémadure",
+          "it": "Giorno dell'Estremadura",
+          "pl": "Dzień Estremadury"
+        },
+        "start": "2027-09-08",
+        "end": "2027-09-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Festivo sustitutorio del 15 de agosto",
+          "en": "Substitute holiday for 15 August",
+          "de": "Ersatzfeiertag für den 15. August",
+          "fr": "Jour férié de substitution du 15 août",
+          "it": "Festività sostitutiva del 15 agosto",
+          "pl": "Dzień wolny w zamian za 15 sierpnia"
+        },
+        "start": "2027-10-11",
+        "end": "2027-10-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "GA",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San José",
+          "en": "Saint Joseph's Day",
+          "de": "Josefstag",
+          "fr": "Saint-Joseph",
+          "it": "San Giuseppe",
+          "pl": "Dzień Świętego Józefa"
+        },
+        "start": "2027-03-19",
+        "end": "2027-03-19",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de las Letras Gallegas",
+          "en": "Galician Literature Day",
+          "de": "Tag der galicischen Literatur",
+          "fr": "Journée des lettres galiciennes",
+          "it": "Giorno delle lettere galiziane",
+          "pl": "Dzień Literatury Galicyjskiej"
+        },
+        "start": "2027-05-17",
+        "end": "2027-05-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "IB",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de las Illes Balears",
+          "en": "Balearic Islands Day",
+          "de": "Tag der Balearen",
+          "fr": "Jour des îles Baléares",
+          "it": "Giorno delle Isole Baleari",
+          "pl": "Dzień Balearów"
+        },
+        "start": "2027-03-01",
+        "end": "2027-03-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "MC",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San José",
+          "en": "Saint Joseph's Day",
+          "de": "Josefstag",
+          "fr": "Saint-Joseph",
+          "it": "San Giuseppe",
+          "pl": "Dzień Świętego Józefa"
+        },
+        "start": "2027-03-19",
+        "end": "2027-03-19",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Región de Murcia",
+          "en": "Region of Murcia Day",
+          "de": "Tag der Region Murcia",
+          "fr": "Jour de la Région de Murcie",
+          "it": "Giorno della Regione di Murcia",
+          "pl": "Dzień Regionu Murcji"
+        },
+        "start": "2027-06-09",
+        "end": "2027-06-09",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "MD",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San José",
+          "en": "Saint Joseph's Day",
+          "de": "Josefstag",
+          "fr": "Saint-Joseph",
+          "it": "San Giuseppe",
+          "pl": "Dzień Świętego Józefa"
+        },
+        "start": "2027-03-19",
+        "end": "2027-03-19",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes siguiente a la Asunción de la Virgen",
+          "en": "Monday after Assumption Day",
+          "de": "Montag nach Mariä Himmelfahrt",
+          "fr": "Lundi suivant l'Assomption",
+          "it": "Lunedì dopo l'Assunzione",
+          "pl": "Poniedziałek po Wniebowzięciu NMP"
+        },
+        "start": "2027-08-16",
+        "end": "2027-08-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "ML",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Eid al-Fitr (fin del Ramadán)",
+          "en": "Eid al-Fitr",
+          "de": "Fest des Fastenbrechens",
+          "fr": "Aïd el-Fitr",
+          "it": "Eid al-Fitr",
+          "pl": "Święto Id al-Fitr"
+        },
+        "start": "2027-03-10",
+        "end": "2027-03-10",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Sacrificio (Eid al-Adha)",
+          "en": "Eid al-Adha",
+          "de": "Islamisches Opferfest",
+          "fr": "Aïd al-Adha",
+          "it": "Festa del Sacrificio (Eid al-Adha)",
+          "pl": "Święto Ofiarowania (Id al-Adha)"
+        },
+        "start": "2027-05-17",
+        "end": "2027-05-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "NC",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San José",
+          "en": "Saint Joseph's Day",
+          "de": "Josefstag",
+          "fr": "Saint-Joseph",
+          "it": "San Giuseppe",
+          "pl": "Dzień Świętego Józefa"
+        },
+        "start": "2027-03-19",
+        "end": "2027-03-19",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San Francisco Javier / Día de Navarra",
+          "en": "Navarre Day (Saint Francis Xavier)",
+          "de": "Tag Navarras (Franz Xaver)",
+          "fr": "Jour de la Navarre (Saint-François-Xavier)",
+          "it": "Giorno della Navarra (San Francesco Saverio)",
+          "pl": "Dzień Nawarry (św. Franciszka Ksawerego)"
+        },
+        "start": "2027-12-03",
+        "end": "2027-12-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "PV",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Aniversario del primer Gobierno Vasco",
+          "en": "Anniversary of the first Basque Government",
+          "de": "Jahrestag der ersten baskischen Regierung",
+          "fr": "Anniversaire du premier gouvernement basque",
+          "it": "Anniversario del primo governo basco",
+          "pl": "Rocznica pierwszego rządu baskijskiego"
+        },
+        "start": "2027-10-07",
+        "end": "2027-10-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "RI",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Jueves Santo",
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fr": "Jeudi saint",
+          "it": "Giovedì santo",
+          "pl": "Wielki Czwartek"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de La Rioja",
+          "en": "La Rioja Day",
+          "de": "Tag von La Rioja",
+          "fr": "Jour de La Rioja",
+          "it": "Giorno de La Rioja",
+          "pl": "Dzień La Rioja"
+        },
+        "start": "2027-06-09",
+        "end": "2027-06-09",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "VC",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "es": "Año Nuevo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Epifanía del Señor (Reyes)",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania",
+          "pl": "Święto Trzech Króli"
+        },
+        "start": "2027-01-06",
+        "end": "2027-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "San José",
+          "en": "Saint Joseph's Day",
+          "de": "Josefstag",
+          "fr": "Saint-Joseph",
+          "it": "San Giuseppe",
+          "pl": "Dzień Świętego Józefa"
+        },
+        "start": "2027-03-19",
+        "end": "2027-03-19",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Viernes Santo",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Lunes de Pascua",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta del Trabajo",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Comunitat Valenciana",
+          "en": "Valencian Community Day",
+          "de": "Tag der Valencianischen Gemeinschaft",
+          "fr": "Jour de la Communauté valencienne",
+          "it": "Giorno della Comunità Valenciana",
+          "pl": "Dzień Wspólnoty Walenckiej"
+        },
+        "start": "2027-10-09",
+        "end": "2027-10-09",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Fiesta Nacional de España",
+          "en": "National Day of Spain",
+          "de": "Spanischer Nationalfeiertag",
+          "fr": "Fête nationale de l'Espagne",
+          "it": "Festa nazionale della Spagna",
+          "pl": "Święto Narodowe Hiszpanii"
+        },
+        "start": "2027-10-12",
+        "end": "2027-10-12",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Todos los Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Día de la Constitución Española",
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fr": "Jour de la Constitution",
+          "it": "Giorno della Costituzione",
+          "pl": "Dzień Konstytucji"
+        },
+        "start": "2027-12-06",
+        "end": "2027-12-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Inmaculada Concepción",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2027-12-08",
+        "end": "2027-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "es": "Natividad del Señor (Navidad)",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  }
+]

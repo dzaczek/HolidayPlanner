@@ -1,10 +1,97 @@
 [
   {
+    "canton": "AG",
+    "school_type": "Alle Schulen, kant. Daten",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "de": "Sportferien",
+          "fr": "Vacances de sport",
+          "it": "Vacanze sportive",
+          "en": "Sport holidays"
+        },
+        "start": "2027-01-30",
+        "end": "2027-02-14",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "de": "Frühlingsferien",
+          "fr": "Vacances de printemps",
+          "it": "Vacanze di primavera",
+          "en": "Spring holidays"
+        },
+        "start": "2027-04-10",
+        "end": "2027-04-25",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "en": "Summer holidays"
+        },
+        "start": "2027-07-03",
+        "end": "2027-08-08",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2027-12-24",
+        "end": "2028-01-09",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
     "canton": "AI",
     "school_type": "Alle Schulen",
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -40,13 +127,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-17",
+        "start": "2027-12-18",
+        "end": "2028-01-02",
         "type": "vacation"
       }
     ]
@@ -57,6 +155,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Frühlingsferien",
@@ -81,13 +190,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-09",
+        "end": "2027-10-24",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-09",
-        "end": "2027-10-24",
+        "start": "2027-12-18",
+        "end": "2028-01-02",
         "type": "vacation"
       }
     ]
@@ -98,6 +218,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Frühlingsferien",
@@ -122,13 +253,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-09-25",
+        "end": "2027-10-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-09-25",
-        "end": "2027-10-17",
+        "start": "2027-12-24",
+        "end": "2028-01-09",
         "type": "vacation"
       }
     ]
@@ -139,6 +281,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Frühlingsferien",
@@ -163,16 +316,28 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-17",
+        "start": "2027-12-25",
+        "end": "2028-01-09",
         "type": "vacation"
       }
-    ]
+    ],
+    "language": "fr"
   },
   {
     "canton": "BL",
@@ -180,6 +345,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -215,13 +391,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-17",
+        "start": "2027-12-18",
+        "end": "2028-01-02",
         "type": "vacation"
       }
     ]
@@ -234,6 +421,17 @@
     "holidays": [
       {
         "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Sportferien",
           "fr": "Vacances de sport",
           "it": "Vacanze sportive",
@@ -267,13 +465,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-17",
+        "start": "2027-12-18",
+        "end": "2028-01-02",
         "type": "vacation"
       }
     ]
@@ -284,6 +493,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-06",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -319,13 +539,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-17",
+        "start": "2027-12-24",
+        "end": "2028-01-09",
         "type": "vacation"
       }
     ]
@@ -336,6 +567,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -371,13 +613,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-16",
+        "end": "2027-11-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-16",
-        "end": "2027-11-01",
+        "start": "2027-12-18",
+        "end": "2028-01-02",
         "type": "vacation"
       }
     ]
@@ -388,6 +641,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -423,13 +687,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-23",
+        "end": "2027-10-31",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-23",
-        "end": "2027-10-31",
+        "start": "2027-12-24",
+        "end": "2028-01-09",
         "type": "vacation"
       }
     ]
@@ -440,6 +715,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -475,13 +761,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-09",
+        "end": "2027-10-24",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-09",
-        "end": "2027-10-24",
+        "start": "2027-12-24",
+        "end": "2028-01-09",
         "type": "vacation"
       }
     ]
@@ -494,13 +791,24 @@
     "holidays": [
       {
         "name": {
-          "de": "Sportferien",
-          "fr": "Vacances de sport",
-          "it": "Vacanze sportive",
-          "en": "Sport holidays"
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
         },
-        "start": "2027-08-15",
-        "end": "2027-08-15",
+        "start": "2026-12-23",
+        "end": "2027-01-05",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-09",
+        "end": "2027-10-24",
         "type": "vacation"
       },
       {
@@ -510,8 +818,8 @@
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-09",
-        "end": "2027-10-24",
+        "start": "2027-12-23",
+        "end": "2028-01-05",
         "type": "vacation"
       }
     ]
@@ -522,6 +830,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -557,13 +876,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-17",
+        "start": "2027-12-23",
+        "end": "2028-01-09",
         "type": "vacation"
       }
     ]
@@ -574,6 +904,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -609,13 +950,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-09-25",
+        "end": "2027-10-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-09-25",
-        "end": "2027-10-10",
+        "start": "2027-12-18",
+        "end": "2028-01-02",
         "type": "vacation"
       }
     ]
@@ -626,6 +978,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -661,13 +1024,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-17",
+        "start": "2027-12-23",
+        "end": "2028-01-09",
         "type": "vacation"
       }
     ]
@@ -680,6 +1054,17 @@
     "holidays": [
       {
         "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Sportferien",
           "fr": "Vacances de sport",
           "it": "Vacanze sportive",
@@ -713,13 +1098,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-09-25",
+        "end": "2027-10-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-09-25",
-        "end": "2027-10-10",
+        "start": "2027-12-18",
+        "end": "2028-01-02",
         "type": "vacation"
       }
     ]
@@ -732,6 +1128,17 @@
     "holidays": [
       {
         "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-06",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Sportferien",
           "fr": "Vacances de sport",
           "it": "Vacanze sportive",
@@ -765,13 +1172,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-09-25",
+        "end": "2027-10-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-09-25",
-        "end": "2027-10-10",
+        "start": "2027-12-24",
+        "end": "2028-01-06",
         "type": "vacation"
       }
     ]
@@ -782,6 +1200,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Frühlingsferien",
@@ -806,13 +1235,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-24",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-24",
+        "start": "2027-12-18",
+        "end": "2028-01-02",
         "type": "vacation"
       }
     ]
@@ -823,6 +1263,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -858,13 +1309,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-24",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-24",
+        "start": "2027-12-24",
+        "end": "2028-01-02",
         "type": "vacation"
       }
     ]
@@ -875,6 +1337,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -910,13 +1383,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-24",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-24",
+        "start": "2027-12-25",
+        "end": "2028-01-09",
         "type": "vacation"
       }
     ]
@@ -927,6 +1411,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-06",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -962,13 +1457,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-17",
+        "start": "2027-12-25",
+        "end": "2028-01-06",
         "type": "vacation"
       }
     ]
@@ -979,6 +1485,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -1003,6 +1520,17 @@
       },
       {
         "name": {
+          "de": "Pfingstferien",
+          "fr": "Vacances de Pentecôte",
+          "it": "Vacanze di Pentecoste",
+          "en": "Whitsun holidays"
+        },
+        "start": "2027-05-06",
+        "end": "2027-05-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Sommerferien",
           "fr": "Vacances d'été",
           "it": "Vacanze estive",
@@ -1014,13 +1542,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-09",
+        "end": "2027-10-24",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-09",
-        "end": "2027-10-24",
+        "start": "2027-12-18",
+        "end": "2028-01-02",
         "type": "vacation"
       }
     ]
@@ -1031,6 +1570,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-06",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -1061,7 +1611,29 @@
           "en": "Summer holidays"
         },
         "start": "2027-06-17",
-        "end": "2027-06-17",
+        "end": "2027-08-29",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-30",
+        "end": "2027-11-07",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2027-12-24",
+        "end": "2028-01-09",
         "type": "vacation"
       }
     ]
@@ -1072,6 +1644,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -1107,13 +1690,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-17",
+        "start": "2027-12-24",
+        "end": "2028-01-09",
         "type": "vacation"
       }
     ]
@@ -1124,6 +1718,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -1159,13 +1764,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-09",
+        "end": "2027-10-24",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-09",
-        "end": "2027-10-24",
+        "start": "2027-12-24",
+        "end": "2028-01-09",
         "type": "vacation"
       }
     ]
@@ -1176,6 +1792,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -1211,23 +1838,45 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-09",
+        "end": "2027-10-24",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-09",
-        "end": "2027-10-24",
+        "start": "2027-12-24",
+        "end": "2028-01-09",
         "type": "vacation"
       }
     ]
   },
   {
     "canton": "VS",
-    "school_type": "Oberwallis Tourismusgemeinden",
+    "school_type": "Toutes les écoles",
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -1235,8 +1884,8 @@
           "it": "Vacanze sportive",
           "en": "Sport holidays"
         },
-        "start": "2027-02-27",
-        "end": "2027-03-07",
+        "start": "2027-02-06",
+        "end": "2027-02-14",
         "type": "vacation"
       },
       {
@@ -1246,8 +1895,8 @@
           "it": "Vacanze di primavera",
           "en": "Spring holidays"
         },
-        "start": "2027-04-24",
-        "end": "2027-05-09",
+        "start": "2027-03-26",
+        "end": "2027-04-04",
         "type": "vacation"
       },
       {
@@ -1257,8 +1906,19 @@
           "it": "Vacanze estive",
           "en": "Summer holidays"
         },
-        "start": "2027-06-30",
-        "end": "2027-08-15",
+        "start": "2027-06-26",
+        "end": "2027-08-18",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-14",
+        "end": "2027-10-24",
         "type": "vacation"
       },
       {
@@ -1268,11 +1928,12 @@
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-09",
-        "end": "2027-10-24",
+        "start": "2027-12-23",
+        "end": "2028-01-09",
         "type": "vacation"
       }
-    ]
+    ],
+    "language": "fr"
   },
   {
     "canton": "ZG",
@@ -1280,6 +1941,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Sportferien",
@@ -1315,13 +1987,24 @@
       },
       {
         "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2027-10-02",
+        "end": "2027-10-17",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Weihnachtsferien",
           "fr": "Vacances de Noël",
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-17",
+        "start": "2027-12-23",
+        "end": "2028-01-05",
         "type": "vacation"
       }
     ]
@@ -1332,6 +2015,17 @@
     "year": 2027,
     "category": "school",
     "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      },
       {
         "name": {
           "de": "Frühlingsferien",
@@ -1356,65 +2050,13 @@
       },
       {
         "name": {
-          "de": "Weihnachtsferien",
-          "fr": "Vacances de Noël",
-          "it": "Vacanze di Natale",
-          "en": "Christmas holidays"
-        },
-        "start": "2027-10-09",
-        "end": "2027-10-24",
-        "type": "vacation"
-      }
-    ]
-  },
-  {
-    "canton": "AG",
-    "school_type": "Alle Schulen, kant. Daten",
-    "year": 2027,
-    "category": "school",
-    "holidays": [
-      {
-        "name": {
-          "de": "Sportferien",
-          "fr": "Vacances de sport",
-          "it": "Vacanze sportive",
-          "en": "Sport holidays"
-        },
-        "start": "2027-01-30",
-        "end": "2027-02-14",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Frühlingsferien",
-          "fr": "Vacances de printemps",
-          "it": "Vacanze di primavera",
-          "en": "Spring holidays"
-        },
-        "start": "2027-04-10",
-        "end": "2027-04-25",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Sommerferien",
-          "fr": "Vacances d'été",
-          "it": "Vacanze estive",
-          "en": "Summer holidays"
-        },
-        "start": "2027-07-03",
-        "end": "2027-08-08",
-        "type": "vacation"
-      },
-      {
-        "name": {
           "de": "Herbstferien",
           "fr": "Vacances d'automne",
           "it": "Vacanze autunnali",
           "en": "Autumn holidays"
         },
-        "start": "2027-10-02",
-        "end": "2027-10-17",
+        "start": "2027-10-09",
+        "end": "2027-10-24",
         "type": "vacation"
       },
       {
@@ -1424,8 +2066,8 @@
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2027-12-24",
-        "end": "2028-01-09",
+        "start": "2027-12-18",
+        "end": "2028-01-02",
         "type": "vacation"
       }
     ]

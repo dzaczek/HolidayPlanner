@@ -1,0 +1,276 @@
+[
+  {
+    "canton": "CS",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "sr": "Nova godina",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Nova godina (prenet neradni dan)",
+          "en": "New Year (substitute day off)",
+          "de": "Neujahr (Ersatzruhetag)",
+          "fr": "Nouvel An (jour férié reporté)",
+          "it": "Capodanno (giorno festivo sostitutivo)",
+          "pl": "Nowy Rok (dzień wolny w zamian)"
+        },
+        "start": "2028-01-03",
+        "end": "2028-01-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Božić (pravoslavni)",
+          "en": "Orthodox Christmas Day",
+          "de": "Orthodoxes Weihnachtsfest",
+          "fr": "Noël orthodoxe",
+          "it": "Natale ortodosso",
+          "pl": "Prawosławne Boże Narodzenie"
+        },
+        "start": "2028-01-07",
+        "end": "2028-01-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Sretenje - Dan državnosti Srbije",
+          "en": "Sretenje - Statehood Day of Serbia",
+          "de": "Sretenje - Tag der Staatlichkeit Serbiens",
+          "fr": "Sretenje - Fête nationale de Serbie",
+          "it": "Sretenje - Giornata dello Stato serbo",
+          "pl": "Sretenje - Dzień Państwowości Serbii"
+        },
+        "start": "2028-02-15",
+        "end": "2028-02-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Veliki petak (pravoslavni)",
+          "en": "Orthodox Good Friday",
+          "de": "Orthodoxer Karfreitag",
+          "fr": "Vendredi saint orthodoxe",
+          "it": "Venerdì santo ortodosso",
+          "pl": "Prawosławny Wielki Piątek"
+        },
+        "start": "2028-04-14",
+        "end": "2028-04-14",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Velika subota (pravoslavna)",
+          "en": "Orthodox Holy Saturday",
+          "de": "Orthodoxer Karsamstag",
+          "fr": "Samedi saint orthodoxe",
+          "it": "Sabato santo ortodosso",
+          "pl": "Prawosławna Wielka Sobota"
+        },
+        "start": "2028-04-15",
+        "end": "2028-04-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Vaskrs",
+          "en": "Orthodox Easter Sunday",
+          "de": "Orthodoxer Ostersonntag",
+          "fr": "Pâques orthodoxe",
+          "it": "Pasqua ortodossa",
+          "pl": "Prawosławna Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Vaskršnji ponedeljak",
+          "en": "Orthodox Easter Monday",
+          "de": "Orthodoxer Ostermontag",
+          "fr": "Lundi de Pâques orthodoxe",
+          "it": "Lunedì di Pasqua ortodosso",
+          "pl": "Prawosławny Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Praznik rada",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Dan primirja u Prvom svetskom ratu",
+          "en": "Armistice Day",
+          "de": "Tag des Waffenstillstands",
+          "fr": "Jour de l'Armistice",
+          "it": "Giorno dell'Armistizio",
+          "pl": "Dzień Zawieszenia Broni"
+        },
+        "start": "2028-11-11",
+        "end": "2028-11-11",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "VO",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "sr": "Nova godina",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Nova godina (prenet neradni dan)",
+          "en": "New Year (substitute day off)",
+          "de": "Neujahr (Ersatzruhetag)",
+          "fr": "Nouvel An (jour férié reporté)",
+          "it": "Capodanno (giorno festivo sostitutivo)",
+          "pl": "Nowy Rok (dzień wolny w zamian)"
+        },
+        "start": "2028-01-03",
+        "end": "2028-01-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Božić (pravoslavni)",
+          "en": "Orthodox Christmas Day",
+          "de": "Orthodoxes Weihnachtsfest",
+          "fr": "Noël orthodoxe",
+          "it": "Natale ortodosso",
+          "pl": "Prawosławne Boże Narodzenie"
+        },
+        "start": "2028-01-07",
+        "end": "2028-01-07",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Sretenje - Dan državnosti Srbije",
+          "en": "Sretenje - Statehood Day of Serbia",
+          "de": "Sretenje - Tag der Staatlichkeit Serbiens",
+          "fr": "Sretenje - Fête nationale de Serbie",
+          "it": "Sretenje - Giornata dello Stato serbo",
+          "pl": "Sretenje - Dzień Państwowości Serbii"
+        },
+        "start": "2028-02-15",
+        "end": "2028-02-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Veliki petak (pravoslavni)",
+          "en": "Orthodox Good Friday",
+          "de": "Orthodoxer Karfreitag",
+          "fr": "Vendredi saint orthodoxe",
+          "it": "Venerdì santo ortodosso",
+          "pl": "Prawosławny Wielki Piątek"
+        },
+        "start": "2028-04-14",
+        "end": "2028-04-14",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Velika subota (pravoslavna)",
+          "en": "Orthodox Holy Saturday",
+          "de": "Orthodoxer Karsamstag",
+          "fr": "Samedi saint orthodoxe",
+          "it": "Sabato santo ortodosso",
+          "pl": "Prawosławna Wielka Sobota"
+        },
+        "start": "2028-04-15",
+        "end": "2028-04-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Vaskrs",
+          "en": "Orthodox Easter Sunday",
+          "de": "Orthodoxer Ostersonntag",
+          "fr": "Pâques orthodoxe",
+          "it": "Pasqua ortodossa",
+          "pl": "Prawosławna Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Vaskršnji ponedeljak",
+          "en": "Orthodox Easter Monday",
+          "de": "Orthodoxer Ostermontag",
+          "fr": "Lundi de Pâques orthodoxe",
+          "it": "Lunedì di Pasqua ortodosso",
+          "pl": "Prawosławny Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Praznik rada",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sr": "Dan primirja u Prvom svetskom ratu",
+          "en": "Armistice Day",
+          "de": "Tag des Waffenstillstands",
+          "fr": "Jour de l'Armistice",
+          "it": "Giorno dell'Armistizio",
+          "pl": "Dzień Zawieszenia Broni"
+        },
+        "start": "2028-11-11",
+        "end": "2028-11-11",
+        "type": "public_holiday"
+      }
+    ]
+  }
+]

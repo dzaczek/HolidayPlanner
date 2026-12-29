@@ -8,6 +8,8 @@
  *   node scripts/fetch-fr-school.js 2028     # academic year 2028-2029 → school_2028.json
  *   node scripts/fetch-fr-school.js 2028 2029
  *
+ * Breaks the ministry has not published yet are estimated and marked "provisional".
+ *
  * NOTE: The API provides data for the academic year YEAR/YEAR+1.
  *       The output file is named school_YEAR.json and covers the CALENDAR year YEAR
  *       (Christmas ending in Jan YEAR through Christmas starting in Dec YEAR).
@@ -40,66 +42,69 @@ const VACATION_NAMES = {
   "Début des Vacances d'Été": { fr: "Vacances d'Été",           de: 'Sommerferien',       en: 'Summer holidays' },
 };
 
-// Paris is UTC+1 (CET) in winter, UTC+2 (CEST) in summer
-// API dates like "2026-02-06T23:00:00+00:00" = 2026-02-07 00:00 CET
-function apiDateToLocal(isoString) {
-  const d = new Date(isoString);
-  // Convert UTC to Paris local midnight
-  // Approximate: add 1h in winter, 2h in summer
-  const month = d.getUTCMonth(); // 0-indexed
-  const offset = (month >= 2 && month <= 9) ? 2 : 1; // CEST Apr-Oct, CET Nov-Mar (approx)
-  const local = new Date(d.getTime() + offset * 3600 * 1000);
-  return local.toISOString().slice(0, 10);
-}
+// The API returns Paris midnight as UTC, e.g. "2026-02-06T23:00:00+00:00" = 2026-02-07
+const parisDate = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Paris' });
 
-async function fetchZone(academicYear, zone, limit = 50) {
+function addDays(isoDate, n) {
+  const d = new Date(`${isoDate}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+const dayBefore = isoDate => addDays(isoDate, -1);
+const dayAfter = isoDate => addDays(isoDate, 1);
+
+async function fetchZone(academicYear, zone) {
   const where = `annee_scolaire="${academicYear}" AND zones="Zone ${zone}"`;
-  const url = `${API_BASE}?limit=${limit}&where=${encodeURIComponent(where)}&order_by=start_date`;
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`HTTP ${res.status} fetching Zone ${zone} for ${academicYear}`);
-  const json = await res.json();
-  return json.results || [];
+  const records = [];
+  // One record per académie and period, more than one page per zone
+  for (let offset = 0, total = 1; offset < total; offset += 100) {
+    const url = `${API_BASE}?limit=100&offset=${offset}&where=${encodeURIComponent(where)}&order_by=start_date`;
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`HTTP ${res.status} fetching Zone ${zone} for ${academicYear}`);
+    const json = await res.json();
+    total = json.total_count;
+    records.push(...json.results);
+  }
+  return records;
 }
 
 function recordsToHolidays(records) {
-  const seen = new Set();
-  const holidays = [];
+  const holidays = new Map();
 
   for (const r of records) {
+    if (r.population === 'Enseignants') continue; // teachers go back a day earlier than pupils
     const desc = r.description?.trim() ?? '';
     const name = VACATION_NAMES[desc] ?? { fr: desc, de: desc, en: desc };
-    const start = apiDateToLocal(r.start_date);
-
-    // end_date from API is "resume date" (first school day), so last free day = end - 1 day
-    const endRaw = new Date(r.end_date);
-    const endOffset = (endRaw.getUTCMonth() >= 2 && endRaw.getUTCMonth() <= 9) ? 2 : 1;
-    const endLocal = new Date(endRaw.getTime() + endOffset * 3600 * 1000);
-    // Subtract one day to get last free day
-    const lastFree = new Date(endLocal.getTime() - 24 * 3600 * 1000);
-    const end = lastFree.toISOString().slice(0, 10);
-
-    // Deduplicate by description+start
-    const key = `${desc}|${start}`;
-    if (seen.has(key)) continue;
-    seen.add(key);
-
     const isPont = desc.toLowerCase().includes('ascension');
-    const isSummer = desc.toLowerCase().includes('été') || desc.toLowerCase().includes('ete');
+    const start = parisDate.format(new Date(r.start_date));
+    const resume = parisDate.format(new Date(r.end_date));
 
-    // Summer end: API gives school resume (Sept 1), use Aug 31 as last free
-    const finalEnd = (start === end && (isSummer || isPont)) ? start : end;
-
-    holidays.push({
-      name,
-      start,
-      end: isSummer ? end : finalEnd,
-      type: isPont ? 'bridge_day' : 'vacation',
-    });
+    const holiday = { name, start, end: dayBefore(resume), type: isPont ? 'bridge_day' : 'vacation' };
+    if (resume === start) {
+      // Single-day record: a one-day bridge, or the last school day before a summer whose end
+      // is not published yet
+      if (isPont) {
+        holiday.end = start;
+      } else {
+        holiday.start = dayAfter(start);
+        holiday.end = `${start.slice(0, 4)}-08-31`;
+        holiday.provisional = true;
+      }
+    }
+    holidays.set(`${desc}|${start}`, holiday);
   }
 
-  // Sort by start date
-  holidays.sort((a, b) => a.start.localeCompare(b.start));
-  return holidays;
+  return [...holidays.values()].sort((a, b) => a.start.localeCompare(b.start));
+}
+
+// Autumn and Christmas breaks last 16 days from the last Saturday on or before the 23rd.
+// Used only while the ministry has not published the next academic year.
+function estimatedBreak(year, month, desc) {
+  const start = new Date(Date.UTC(year, month - 1, 23));
+  while (start.getUTCDay() !== 6) start.setUTCDate(start.getUTCDate() - 1);
+  const end = new Date(start.getTime() + 15 * 86400000);
+  const iso = d => d.toISOString().slice(0, 10);
+  return { name: VACATION_NAMES[desc], start: iso(start), end: iso(end), type: 'vacation', provisional: true };
 }
 
 async function fetchYear(calendarYear) {
@@ -117,8 +122,8 @@ async function fetchYear(calendarYear) {
   for (const zone of zones) {
     // Combine records from both academic years
     const [prevRecords, currRecords] = await Promise.all([
-      fetchZone(prevAcademic, zone).catch(() => []),
-      fetchZone(currAcademic, zone).catch(() => []),
+      fetchZone(prevAcademic, zone),
+      fetchZone(currAcademic, zone),
     ]);
 
     const allRecords = [...prevRecords, ...currRecords];
@@ -133,6 +138,12 @@ async function fetchYear(calendarYear) {
     });
 
     const holidays = recordsToHolidays(relevant);
+    if (currRecords.length === 0) {
+      holidays.push(
+        estimatedBreak(calendarYear, 10, 'Vacances de la Toussaint'),
+        estimatedBreak(calendarYear, 12, 'Vacances de Noël'),
+      );
+    }
     const canton = `Zone-${zone}`;
     entries.push({ canton, year: calendarYear, category: 'school', holidays });
 

@@ -7,9 +7,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -17,10 +18,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -29,9 +31,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -40,9 +43,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -51,9 +55,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -62,9 +67,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -73,9 +79,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -84,9 +91,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -95,9 +103,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -106,9 +115,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -116,10 +126,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -127,10 +138,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -139,9 +163,10 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",
@@ -157,9 +182,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -167,10 +193,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -179,9 +206,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -190,9 +218,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -201,9 +230,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -212,9 +242,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -223,9 +254,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -234,9 +266,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -245,9 +278,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -256,9 +290,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -266,10 +301,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -277,10 +313,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -289,159 +338,10 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
-        },
-        "start": "2026-12-26",
-        "end": "2026-12-26",
-        "type": "public_holiday"
-      }
-    ]
-  },
-  {
-    "canton": "LU",
-    "year": 2026,
-    "category": "worker",
-    "holidays": [
-      {
-        "name": {
-          "pl": "Nowy Rok",
-          "de": "Neujahr",
-          "en": "New Year's Day",
-          "fr": "Nouvel An"
-        },
-        "start": "2026-01-01",
-        "end": "2026-01-01",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
-          "en": "Epiphany",
-          "fr": "Épiphanie"
-        },
-        "start": "2026-01-06",
-        "end": "2026-01-06",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Wielkanoc",
-          "de": "Ostersonntag",
-          "en": "Easter Sunday",
-          "fr": "Pâques"
-        },
-        "start": "2026-04-05",
-        "end": "2026-04-05",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
-          "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
-        },
-        "start": "2026-04-06",
-        "end": "2026-04-06",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
-          "en": "Labour Day",
-          "fr": "Fête du Travail"
-        },
-        "start": "2026-05-01",
-        "end": "2026-05-01",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
-          "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
-        },
-        "start": "2026-05-03",
-        "end": "2026-05-03",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
-          "en": "Whit Sunday",
-          "fr": "Pentecôte"
-        },
-        "start": "2026-05-24",
-        "end": "2026-05-24",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Boże Ciało",
-          "de": "Fronleichnam",
-          "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
-        },
-        "start": "2026-06-04",
-        "end": "2026-06-04",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
-          "en": "Assumption Day",
-          "fr": "Assomption"
-        },
-        "start": "2026-08-15",
-        "end": "2026-08-15",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
-          "en": "All Saints' Day",
-          "fr": "Toussaint"
-        },
-        "start": "2026-11-01",
-        "end": "2026-11-01",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
-          "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
-        },
-        "start": "2026-11-11",
-        "end": "2026-11-11",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
-          "en": "Christmas Day",
-          "fr": "Noël"
-        },
-        "start": "2026-12-25",
-        "end": "2026-12-25",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Drugi dzień Bożego Narodzenia",
           "de": "Zweiter Weihnachtstag",
-          "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",
@@ -457,9 +357,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -467,10 +368,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -479,9 +381,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -490,9 +393,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -501,9 +405,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -512,9 +417,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -523,9 +429,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -534,9 +441,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -545,9 +453,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -556,9 +465,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -566,10 +476,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -577,10 +488,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -589,9 +513,10 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",
@@ -607,9 +532,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -617,10 +543,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -629,9 +556,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -640,9 +568,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -651,9 +580,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -662,9 +592,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -673,9 +604,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -684,9 +616,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -695,9 +628,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -706,9 +640,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -716,10 +651,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -727,10 +663,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -739,9 +688,185 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
+        },
+        "start": "2026-12-26",
+        "end": "2026-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "LU",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "pl": "Nowy Rok",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Święto Trzech Króli",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
+        "start": "2026-04-05",
+        "end": "2026-04-05",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
+        "start": "2026-04-06",
+        "end": "2026-04-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Święto Konstytucji 3 Maja",
+          "en": "Constitution Day",
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
+        },
+        "start": "2026-05-03",
+        "end": "2026-05-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
+        "start": "2026-05-24",
+        "end": "2026-05-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Boże Ciało",
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
+        },
+        "start": "2026-06-04",
+        "end": "2026-06-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wszystkich Świętych",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
+        },
+        "start": "2026-11-01",
+        "end": "2026-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Narodowe Święto Niepodległości",
+          "en": "Independence Day",
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
+        },
+        "start": "2026-11-11",
+        "end": "2026-11-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Drugi dzień Bożego Narodzenia",
+          "en": "Second Day of Christmas",
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",
@@ -757,9 +882,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -767,10 +893,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -779,9 +906,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -790,9 +918,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -801,9 +930,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -812,9 +942,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -823,9 +954,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -834,9 +966,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -845,9 +978,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -856,9 +990,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -866,10 +1001,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -877,10 +1013,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -889,9 +1038,10 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",
@@ -907,9 +1057,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -917,10 +1068,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -929,9 +1081,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -940,9 +1093,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -951,9 +1105,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -962,9 +1117,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -973,9 +1129,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -984,9 +1141,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -995,9 +1153,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -1006,9 +1165,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -1016,10 +1176,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -1027,10 +1188,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -1039,9 +1213,10 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",
@@ -1057,9 +1232,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -1067,10 +1243,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -1079,9 +1256,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -1090,9 +1268,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -1101,9 +1280,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -1112,9 +1292,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -1123,9 +1304,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -1134,9 +1316,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -1145,9 +1328,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -1156,9 +1340,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -1166,10 +1351,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -1177,10 +1363,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -1189,159 +1388,10 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
-        },
-        "start": "2026-12-26",
-        "end": "2026-12-26",
-        "type": "public_holiday"
-      }
-    ]
-  },
-  {
-    "canton": "PK",
-    "year": 2026,
-    "category": "worker",
-    "holidays": [
-      {
-        "name": {
-          "pl": "Nowy Rok",
-          "de": "Neujahr",
-          "en": "New Year's Day",
-          "fr": "Nouvel An"
-        },
-        "start": "2026-01-01",
-        "end": "2026-01-01",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
-          "en": "Epiphany",
-          "fr": "Épiphanie"
-        },
-        "start": "2026-01-06",
-        "end": "2026-01-06",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Wielkanoc",
-          "de": "Ostersonntag",
-          "en": "Easter Sunday",
-          "fr": "Pâques"
-        },
-        "start": "2026-04-05",
-        "end": "2026-04-05",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
-          "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
-        },
-        "start": "2026-04-06",
-        "end": "2026-04-06",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
-          "en": "Labour Day",
-          "fr": "Fête du Travail"
-        },
-        "start": "2026-05-01",
-        "end": "2026-05-01",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
-          "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
-        },
-        "start": "2026-05-03",
-        "end": "2026-05-03",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
-          "en": "Whit Sunday",
-          "fr": "Pentecôte"
-        },
-        "start": "2026-05-24",
-        "end": "2026-05-24",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Boże Ciało",
-          "de": "Fronleichnam",
-          "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
-        },
-        "start": "2026-06-04",
-        "end": "2026-06-04",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
-          "en": "Assumption Day",
-          "fr": "Assomption"
-        },
-        "start": "2026-08-15",
-        "end": "2026-08-15",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
-          "en": "All Saints' Day",
-          "fr": "Toussaint"
-        },
-        "start": "2026-11-01",
-        "end": "2026-11-01",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
-          "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
-        },
-        "start": "2026-11-11",
-        "end": "2026-11-11",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
-          "en": "Christmas Day",
-          "fr": "Noël"
-        },
-        "start": "2026-12-25",
-        "end": "2026-12-25",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Drugi dzień Bożego Narodzenia",
           "de": "Zweiter Weihnachtstag",
-          "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",
@@ -1357,9 +1407,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -1367,10 +1418,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -1379,9 +1431,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -1390,9 +1443,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -1401,9 +1455,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -1412,9 +1467,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -1423,9 +1479,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -1434,9 +1491,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -1445,9 +1503,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -1456,9 +1515,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -1466,10 +1526,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -1477,10 +1538,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -1489,9 +1563,185 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
+        },
+        "start": "2026-12-26",
+        "end": "2026-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "PK",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "pl": "Nowy Rok",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Święto Trzech Króli",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
+        "start": "2026-04-05",
+        "end": "2026-04-05",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
+        "start": "2026-04-06",
+        "end": "2026-04-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Święto Konstytucji 3 Maja",
+          "en": "Constitution Day",
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
+        },
+        "start": "2026-05-03",
+        "end": "2026-05-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
+        "start": "2026-05-24",
+        "end": "2026-05-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Boże Ciało",
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
+        },
+        "start": "2026-06-04",
+        "end": "2026-06-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wszystkich Świętych",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
+        },
+        "start": "2026-11-01",
+        "end": "2026-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Narodowe Święto Niepodległości",
+          "en": "Independence Day",
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
+        },
+        "start": "2026-11-11",
+        "end": "2026-11-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Drugi dzień Bożego Narodzenia",
+          "en": "Second Day of Christmas",
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",
@@ -1507,9 +1757,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -1517,10 +1768,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -1529,9 +1781,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -1540,9 +1793,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -1551,9 +1805,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -1562,9 +1817,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -1573,9 +1829,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -1584,9 +1841,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -1595,9 +1853,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -1606,9 +1865,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -1616,10 +1876,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -1627,10 +1888,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -1639,159 +1913,10 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
-        },
-        "start": "2026-12-26",
-        "end": "2026-12-26",
-        "type": "public_holiday"
-      }
-    ]
-  },
-  {
-    "canton": "SL",
-    "year": 2026,
-    "category": "worker",
-    "holidays": [
-      {
-        "name": {
-          "pl": "Nowy Rok",
-          "de": "Neujahr",
-          "en": "New Year's Day",
-          "fr": "Nouvel An"
-        },
-        "start": "2026-01-01",
-        "end": "2026-01-01",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
-          "en": "Epiphany",
-          "fr": "Épiphanie"
-        },
-        "start": "2026-01-06",
-        "end": "2026-01-06",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Wielkanoc",
-          "de": "Ostersonntag",
-          "en": "Easter Sunday",
-          "fr": "Pâques"
-        },
-        "start": "2026-04-05",
-        "end": "2026-04-05",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
-          "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
-        },
-        "start": "2026-04-06",
-        "end": "2026-04-06",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
-          "en": "Labour Day",
-          "fr": "Fête du Travail"
-        },
-        "start": "2026-05-01",
-        "end": "2026-05-01",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
-          "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
-        },
-        "start": "2026-05-03",
-        "end": "2026-05-03",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
-          "en": "Whit Sunday",
-          "fr": "Pentecôte"
-        },
-        "start": "2026-05-24",
-        "end": "2026-05-24",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Boże Ciało",
-          "de": "Fronleichnam",
-          "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
-        },
-        "start": "2026-06-04",
-        "end": "2026-06-04",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
-          "en": "Assumption Day",
-          "fr": "Assomption"
-        },
-        "start": "2026-08-15",
-        "end": "2026-08-15",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
-          "en": "All Saints' Day",
-          "fr": "Toussaint"
-        },
-        "start": "2026-11-01",
-        "end": "2026-11-01",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
-          "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
-        },
-        "start": "2026-11-11",
-        "end": "2026-11-11",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
-          "en": "Christmas Day",
-          "fr": "Noël"
-        },
-        "start": "2026-12-25",
-        "end": "2026-12-25",
-        "type": "public_holiday"
-      },
-      {
-        "name": {
-          "pl": "Drugi dzień Bożego Narodzenia",
           "de": "Zweiter Weihnachtstag",
-          "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",
@@ -1807,9 +1932,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -1817,10 +1943,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -1829,9 +1956,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -1840,9 +1968,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -1851,9 +1980,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -1862,9 +1992,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -1873,9 +2004,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -1884,9 +2016,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -1895,9 +2028,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -1906,9 +2040,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -1916,10 +2051,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -1927,10 +2063,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -1939,9 +2088,185 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
+        },
+        "start": "2026-12-26",
+        "end": "2026-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "SL",
+    "year": 2026,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "pl": "Nowy Rok",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2026-01-01",
+        "end": "2026-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Święto Trzech Króli",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
+        },
+        "start": "2026-01-06",
+        "end": "2026-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
+        "start": "2026-04-05",
+        "end": "2026-04-05",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
+        "start": "2026-04-06",
+        "end": "2026-04-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2026-05-01",
+        "end": "2026-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Święto Konstytucji 3 Maja",
+          "en": "Constitution Day",
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
+        },
+        "start": "2026-05-03",
+        "end": "2026-05-03",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
+        "start": "2026-05-24",
+        "end": "2026-05-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Boże Ciało",
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
+        },
+        "start": "2026-06-04",
+        "end": "2026-06-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
+        "start": "2026-08-15",
+        "end": "2026-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wszystkich Świętych",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
+        },
+        "start": "2026-11-01",
+        "end": "2026-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Narodowe Święto Niepodległości",
+          "en": "Independence Day",
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
+        },
+        "start": "2026-11-11",
+        "end": "2026-11-11",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pl": "Drugi dzień Bożego Narodzenia",
+          "en": "Second Day of Christmas",
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",
@@ -1957,9 +2282,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -1967,10 +2293,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -1979,9 +2306,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -1990,9 +2318,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -2001,9 +2330,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -2012,9 +2342,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -2023,9 +2354,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -2034,9 +2366,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -2045,9 +2378,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -2056,9 +2390,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -2066,10 +2401,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -2077,10 +2413,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -2089,9 +2438,10 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",
@@ -2107,9 +2457,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -2117,10 +2468,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -2129,9 +2481,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -2140,9 +2493,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -2151,9 +2505,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -2162,9 +2517,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -2173,9 +2529,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -2184,9 +2541,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -2195,9 +2553,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -2206,9 +2565,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -2216,10 +2576,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -2227,10 +2588,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -2239,9 +2613,10 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",
@@ -2257,9 +2632,10 @@
       {
         "name": {
           "pl": "Nowy Rok",
-          "de": "Neujahr",
           "en": "New Year's Day",
-          "fr": "Nouvel An"
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
         },
         "start": "2026-01-01",
         "end": "2026-01-01",
@@ -2267,10 +2643,11 @@
       },
       {
         "name": {
-          "pl": "Trzech Króli",
-          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli",
           "en": "Epiphany",
-          "fr": "Épiphanie"
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "it": "Epifania"
         },
         "start": "2026-01-06",
         "end": "2026-01-06",
@@ -2279,9 +2656,10 @@
       {
         "name": {
           "pl": "Wielkanoc",
-          "de": "Ostersonntag",
           "en": "Easter Sunday",
-          "fr": "Pâques"
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
         },
         "start": "2026-04-05",
         "end": "2026-04-05",
@@ -2290,9 +2668,10 @@
       {
         "name": {
           "pl": "Poniedziałek Wielkanocny",
-          "de": "Ostermontag",
           "en": "Easter Monday",
-          "fr": "Lundi de Pâques"
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
         },
         "start": "2026-04-06",
         "end": "2026-04-06",
@@ -2301,9 +2680,10 @@
       {
         "name": {
           "pl": "Święto Pracy",
-          "de": "Tag der Arbeit",
           "en": "Labour Day",
-          "fr": "Fête du Travail"
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
         },
         "start": "2026-05-01",
         "end": "2026-05-01",
@@ -2312,9 +2692,10 @@
       {
         "name": {
           "pl": "Święto Konstytucji 3 Maja",
-          "de": "Verfassungstag",
           "en": "Constitution Day",
-          "fr": "Jour de la Constitution"
+          "de": "Verfassungstag",
+          "fr": "Jour de la Constitution",
+          "it": "Festa della Costituzione"
         },
         "start": "2026-05-03",
         "end": "2026-05-03",
@@ -2323,9 +2704,10 @@
       {
         "name": {
           "pl": "Zielone Świątki",
-          "de": "Pfingstsonntag",
           "en": "Whit Sunday",
-          "fr": "Pentecôte"
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
         },
         "start": "2026-05-24",
         "end": "2026-05-24",
@@ -2334,9 +2716,10 @@
       {
         "name": {
           "pl": "Boże Ciało",
-          "de": "Fronleichnam",
           "en": "Corpus Christi",
-          "fr": "Fête-Dieu"
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini"
         },
         "start": "2026-06-04",
         "end": "2026-06-04",
@@ -2345,9 +2728,10 @@
       {
         "name": {
           "pl": "Wniebowzięcie NMP",
-          "de": "Mariä Himmelfahrt",
           "en": "Assumption Day",
-          "fr": "Assomption"
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
         },
         "start": "2026-08-15",
         "end": "2026-08-15",
@@ -2356,9 +2740,10 @@
       {
         "name": {
           "pl": "Wszystkich Świętych",
-          "de": "Allerheiligen",
           "en": "All Saints' Day",
-          "fr": "Toussaint"
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti"
         },
         "start": "2026-11-01",
         "end": "2026-11-01",
@@ -2366,10 +2751,11 @@
       },
       {
         "name": {
-          "pl": "Święto Niepodległości",
-          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości",
           "en": "Independence Day",
-          "fr": "Jour de l'Indépendance"
+          "de": "Unabhängigkeitstag",
+          "fr": "Fête de l'Indépendance",
+          "it": "Festa dell'Indipendenza"
         },
         "start": "2026-11-11",
         "end": "2026-11-11",
@@ -2377,10 +2763,23 @@
       },
       {
         "name": {
+          "pl": "Wigilia Bożego Narodzenia",
+          "en": "Christmas Eve",
+          "de": "Heiligabend",
+          "fr": "Veille de Noël",
+          "it": "Vigilia di Natale"
+        },
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
           "pl": "Boże Narodzenie",
-          "de": "Erster Weihnachtstag",
           "en": "Christmas Day",
-          "fr": "Noël"
+          "de": "Erster Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
         },
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -2389,9 +2788,10 @@
       {
         "name": {
           "pl": "Drugi dzień Bożego Narodzenia",
-          "de": "Zweiter Weihnachtstag",
           "en": "Second Day of Christmas",
-          "fr": "Lendemain de Noël"
+          "de": "Zweiter Weihnachtstag",
+          "fr": "Lendemain de Noël",
+          "it": "Santo Stefano"
         },
         "start": "2026-12-26",
         "end": "2026-12-26",

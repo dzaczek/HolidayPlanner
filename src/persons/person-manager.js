@@ -4,6 +4,7 @@ import { addPerson, deletePerson, getAllPersons, updatePerson, getHolidaysForPer
 import { showModal, hideModal } from '../app.js';
 import { showHolidayPicker } from '../holidays/holiday-picker.js';
 import { countTotalDaysOff } from '../holidays/workday-counter.js';
+import { rankMatches } from './gemeinde-search.js';
 import { recordPersonDeletion, markPersonManuallyCleared } from '../sync/tombstone.js';
 
 // 12 pastel colors, mutually contrasting, calendar-friendly
@@ -24,12 +25,13 @@ const PERSON_COLORS = [
 let colorIndex = 0;
 
 function getPersonFlag(canton, country) {
+  if (canton === 'FL') return '<span class="person-flag-emoji" aria-hidden="true">🇱🇮</span>';
   if (country === 'CH' && canton) {
     // Assets in public/ are served from the root. Assets in src/assets need to be handled by Vite.
     // Since we are generating HTML dynamically, we use the root-relative path which Vite handles.
     return `<img class="person-flag" src="/assets/flags/ch/${canton.toUpperCase()}.svg" alt="${canton}" />`;
   }
-  const emoji = { CH: '🇨🇭', DE: '🇩🇪', FR: '🇫🇷', PL: '🇵🇱', SI: '🇸🇮' }[country] ?? '🌍';
+  const emoji = { CH: '🇨🇭', DE: '🇩🇪', FR: '🇫🇷', PL: '🇵🇱', SI: '🇸🇮', ES: '🇪🇸', PT: '🇵🇹', IT: '🇮🇹', HR: '🇭🇷', RS: '🇷🇸' }[country] ?? '🌍';
   return `<span class="person-flag-emoji" aria-hidden="true">${emoji}</span>`;
 }
 
@@ -217,21 +219,9 @@ export async function showPersonModal(year, existingPerson, onChange) {
   logger.debug(`[HCP] Gemeinden loaded for autocomplete: ${gemeinden.length}`);
 
   function renderDropdown(query) {
-    const q = (query || '').toLowerCase().trim();
     dropdown.innerHTML = '';
 
-    let matches;
-    if (!q) {
-      // Show first 20 when empty (so user sees the list exists)
-      matches = gemeinden.slice(0, 20);
-    } else {
-      matches = gemeinden.filter(g =>
-        g.name.toLowerCase().includes(q) ||
-        (g.canton && g.canton.toLowerCase().includes(q)) ||
-        (g.country && g.country.toLowerCase().includes(q)) ||
-        (g.plz && g.plz.some(p => p.startsWith(q)))
-      ).slice(0, 30);
-    }
+    const matches = rankMatches(gemeinden, query || '', 30);
 
     if (matches.length === 0) {
       dropdown.style.display = 'none';
@@ -242,7 +232,7 @@ export async function showPersonModal(year, existingPerson, onChange) {
     for (const g of matches) {
       const li = document.createElement('li');
       const plzStr = g.plz?.length ? g.plz[0] : '';
-      const cantonStr = g.canton || '';
+      const cantonStr = g.canton === g.country ? '' : g.canton || ''; // single-region countries
       const countryStr = g.country || '';
       const regionParts = [cantonStr, countryStr].filter(Boolean).join(', ');
       const regionLabel = regionParts ? ` (${regionParts})` : '';

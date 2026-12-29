@@ -1,4 +1,5 @@
 import { addGemeindenBatch, addTemplatesBatch, isSeeded, clearSeedStores, setSeedVersion, hasTemplatesForYear, clearYearTemplates, SEED_VERSION } from '../store.js';
+import { regionKey } from '../region-key.js';
 import { logger } from '../../utils.js';
 
 // Lazy-load gemeinden (large file, ~2MB) — only loaded during seed
@@ -30,6 +31,31 @@ const countryModules = {
     school: import.meta.glob('./holidays/si/school_*.json'),
     workers: import.meta.glob('./holidays/si/workers_*.json'),
     students: () => import('./holidays/si/students.json').catch(() => ({ default: [] })),
+  },
+  es: {
+    school: import.meta.glob('./holidays/es/school_*.json'),
+    workers: import.meta.glob('./holidays/es/workers_*.json'),
+    students: () => Promise.resolve({ default: [] }),
+  },
+  pt: {
+    school: import.meta.glob('./holidays/pt/school_*.json'),
+    workers: import.meta.glob('./holidays/pt/workers_*.json'),
+    students: () => Promise.resolve({ default: [] }),
+  },
+  it: {
+    school: import.meta.glob('./holidays/it/school_*.json'),
+    workers: import.meta.glob('./holidays/it/workers_*.json'),
+    students: () => Promise.resolve({ default: [] }),
+  },
+  hr: {
+    school: import.meta.glob('./holidays/hr/school_*.json'),
+    workers: import.meta.glob('./holidays/hr/workers_*.json'),
+    students: () => Promise.resolve({ default: [] }),
+  },
+  rs: {
+    school: import.meta.glob('./holidays/rs/school_*.json'),
+    workers: import.meta.glob('./holidays/rs/workers_*.json'),
+    students: () => Promise.resolve({ default: [] }),
   },
   galaxy: {
     school: import.meta.glob('./holidays/galaxy/school_*.json'),
@@ -106,22 +132,22 @@ export async function ensureYearLoaded(year, onProgress) {
     for (const country of COUNTRIES) {
       const mods = countryModules[country];
 
-      // School holidays — stored keyed by canton code (e.g. 'ZH', 'BY', 'MZ')
+      // School holidays — stored keyed by country and region
       if (onProgress) onProgress('school', 20);
       const schoolKey = Object.keys(mods.school).find(k => k.includes(`school_${year}`));
       if (schoolKey) {
         const mod = await mods.school[schoolKey]();
         const entries = mod.default || mod;
-        expandEntries(entries, 'school', '#4CAF50', templates);
+        expandEntries(entries, country, 'school', '#4CAF50', templates);
       }
 
-      // Worker holidays — stored keyed by canton code
+      // Worker holidays — stored keyed by country and region
       if (onProgress) onProgress('worker', 50);
       const workerKey = Object.keys(mods.workers).find(k => k.includes(`workers_${year}`));
       if (workerKey) {
         const mod = await mods.workers[workerKey]();
         const entries = mod.default || mod;
-        expandEntries(entries, 'worker', '#FF9800', templates);
+        expandEntries(entries, country, 'worker', '#FF9800', templates);
       }
 
       // Student holidays — stored keyed by specific gemeinde_id (university)
@@ -163,18 +189,19 @@ export async function ensureYearLoaded(year, onProgress) {
   }
 }
 
-// Store templates keyed by canton code (e.g. 'ZH', 'BY', 'MZ') — not by individual municipality.
+// Store templates keyed by country and region (e.g. 'CH:ZH', 'DE:BY') — not by individual municipality.
 // This reduces template count from ~300K to ~3K entries per year.
-function expandEntries(entries, category, color, out) {
+function expandEntries(entries, country, category, color, out) {
   for (const entry of entries) {
     for (const holiday of entry.holidays) {
       out.push({
         category,
-        gemeinde: entry.canton,
+        gemeinde: regionKey(country, entry.canton, entry.language),
         name: holiday.name,
         startDate: holiday.start,
         endDate: holiday.end,
         type: holiday.type,
+        provisional: holiday.provisional,
         year: entry.year,
         color,
       });

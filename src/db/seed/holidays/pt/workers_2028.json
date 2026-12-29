@@ -1,0 +1,582 @@
+[
+  {
+    "canton": "AC",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "pt": "Ano Novo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Sexta-feira Santa",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2028-04-14",
+        "end": "2028-04-14",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Domingo de Páscoa",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "it": "Domenica di Pasqua",
+          "pl": "Niedziela Wielkanocna"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia da Liberdade",
+          "en": "Freedom Day",
+          "de": "Tag der Freiheit",
+          "fr": "Jour de la Liberté",
+          "it": "Festa della Libertà",
+          "pl": "Dzień Wolności"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia do Trabalhador",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa dei lavoratori",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia da Região Autónoma dos Açores",
+          "en": "Azores Day",
+          "de": "Tag der Azoren",
+          "fr": "Fête des Açores",
+          "it": "Giorno delle Azzorre",
+          "pl": "Dzień Azorów"
+        },
+        "start": "2028-06-05",
+        "end": "2028-06-05",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia de Portugal, de Camões e das Comunidades Portuguesas",
+          "en": "Portugal Day",
+          "de": "Portugal-Tag",
+          "fr": "Fête nationale du Portugal",
+          "it": "Giorno del Portogallo",
+          "pl": "Dzień Portugalii"
+        },
+        "start": "2028-06-10",
+        "end": "2028-06-10",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Corpo de Deus",
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini",
+          "pl": "Boże Ciało"
+        },
+        "start": "2028-06-15",
+        "end": "2028-06-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Assunção de Nossa Senhora",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Implantação da República",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "it": "Festa della Repubblica",
+          "pl": "Dzień Republiki"
+        },
+        "start": "2028-10-05",
+        "end": "2028-10-05",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia de Todos os Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Restauração da Independência",
+          "en": "Restoration of Independence Day",
+          "de": "Tag der Wiederherstellung der Unabhängigkeit",
+          "fr": "Restauration de l'Indépendance",
+          "it": "Restaurazione dell'indipendenza",
+          "pl": "Dzień Przywrócenia Niepodległości"
+        },
+        "start": "2028-12-01",
+        "end": "2028-12-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Imaculada Conceição",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Natal",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "MA",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "pt": "Ano Novo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia da Autonomia da Madeira",
+          "en": "Madeira Autonomy Day",
+          "de": "Tag der Autonomie Madeiras",
+          "fr": "Jour de l'Autonomie de Madère",
+          "it": "Giorno dell'autonomia di Madera",
+          "pl": "Dzień Autonomii Madery"
+        },
+        "start": "2028-04-02",
+        "end": "2028-04-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Sexta-feira Santa",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2028-04-14",
+        "end": "2028-04-14",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Domingo de Páscoa",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "it": "Domenica di Pasqua",
+          "pl": "Niedziela Wielkanocna"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia da Liberdade",
+          "en": "Freedom Day",
+          "de": "Tag der Freiheit",
+          "fr": "Jour de la Liberté",
+          "it": "Festa della Libertà",
+          "pl": "Dzień Wolności"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia do Trabalhador",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa dei lavoratori",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia de Portugal, de Camões e das Comunidades Portuguesas",
+          "en": "Portugal Day",
+          "de": "Portugal-Tag",
+          "fr": "Fête nationale du Portugal",
+          "it": "Giorno del Portogallo",
+          "pl": "Dzień Portugalii"
+        },
+        "start": "2028-06-10",
+        "end": "2028-06-10",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Corpo de Deus",
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini",
+          "pl": "Boże Ciało"
+        },
+        "start": "2028-06-15",
+        "end": "2028-06-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia da Região Autónoma da Madeira",
+          "en": "Madeira Day",
+          "de": "Madeira-Tag",
+          "fr": "Fête de Madère",
+          "it": "Giorno di Madera",
+          "pl": "Dzień Madery"
+        },
+        "start": "2028-07-01",
+        "end": "2028-07-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Assunção de Nossa Senhora",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Implantação da República",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "it": "Festa della Repubblica",
+          "pl": "Dzień Republiki"
+        },
+        "start": "2028-10-05",
+        "end": "2028-10-05",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia de Todos os Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Restauração da Independência",
+          "en": "Restoration of Independence Day",
+          "de": "Tag der Wiederherstellung der Unabhängigkeit",
+          "fr": "Restauration de l'Indépendance",
+          "it": "Restaurazione dell'indipendenza",
+          "pl": "Dzień Przywrócenia Niepodległości"
+        },
+        "start": "2028-12-01",
+        "end": "2028-12-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Imaculada Conceição",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Natal",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Primeira Oitava",
+          "en": "26 December holiday (Primeira Oitava)",
+          "de": "Zweiter Weihnachtstag (Primeira Oitava)",
+          "fr": "Lendemain de Noël (Primeira Oitava)",
+          "it": "Santo Stefano (Primeira Oitava)",
+          "pl": "Drugi dzień Bożego Narodzenia (Primeira Oitava)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "PT",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "pt": "Ano Novo",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Sexta-feira Santa",
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint",
+          "it": "Venerdì santo",
+          "pl": "Wielki Piątek"
+        },
+        "start": "2028-04-14",
+        "end": "2028-04-14",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Domingo de Páscoa",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "it": "Domenica di Pasqua",
+          "pl": "Niedziela Wielkanocna"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia da Liberdade",
+          "en": "Freedom Day",
+          "de": "Tag der Freiheit",
+          "fr": "Jour de la Liberté",
+          "it": "Festa della Libertà",
+          "pl": "Dzień Wolności"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia do Trabalhador",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa dei lavoratori",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia de Portugal, de Camões e das Comunidades Portuguesas",
+          "en": "Portugal Day",
+          "de": "Portugal-Tag",
+          "fr": "Fête nationale du Portugal",
+          "it": "Giorno del Portogallo",
+          "pl": "Dzień Portugalii"
+        },
+        "start": "2028-06-10",
+        "end": "2028-06-10",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Corpo de Deus",
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "fr": "Fête-Dieu",
+          "it": "Corpus Domini",
+          "pl": "Boże Ciało"
+        },
+        "start": "2028-06-15",
+        "end": "2028-06-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Assunção de Nossa Senhora",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Implantação da República",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "it": "Festa della Repubblica",
+          "pl": "Dzień Republiki"
+        },
+        "start": "2028-10-05",
+        "end": "2028-10-05",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Dia de Todos os Santos",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Restauração da Independência",
+          "en": "Restoration of Independence Day",
+          "de": "Tag der Wiederherstellung der Unabhängigkeit",
+          "fr": "Restauration de l'Indépendance",
+          "it": "Restaurazione dell'indipendenza",
+          "pl": "Dzień Przywrócenia Niepodległości"
+        },
+        "start": "2028-12-01",
+        "end": "2028-12-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Imaculada Conceição",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "it": "Immacolata Concezione",
+          "pl": "Niepokalane Poczęcie Najświętszej Maryi Panny"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "pt": "Natal",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      }
+    ]
+  }
+]

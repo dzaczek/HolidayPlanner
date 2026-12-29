@@ -1,0 +1,61 @@
+[
+  {
+    "canton": "HR",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "hr": "Zimski odmor",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2025-12-24",
+        "end": "2026-01-11",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "hr": "Proljetni odmor",
+          "en": "Spring holidays",
+          "de": "Frühlingsferien",
+          "fr": "Vacances de printemps",
+          "it": "Vacanze di primavera",
+          "pl": "Ferie wiosenne"
+        },
+        "start": "2026-03-28",
+        "end": "2026-04-06",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "hr": "Ljetni odmor",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2026-06-13",
+        "end": "2026-09-06",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "hr": "Zimski odmor (prvi dio)",
+          "en": "Winter holidays (part 1)",
+          "de": "Winterferien (Teil 1)",
+          "fr": "Vacances d'hiver (1re partie)",
+          "it": "Vacanze invernali (1ª parte)",
+          "pl": "Ferie zimowe (część 1)"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-06",
+        "type": "vacation"
+      }
+    ]
+  }
+]

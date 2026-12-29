@@ -1,5 +1,81 @@
 [
   {
+    "canton": "AG",
+    "school_type": "Alle Schulen, kant. Daten",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2025-12-20",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "de": "Sportferien",
+          "fr": "Vacances de sport",
+          "it": "Vacanze sportive",
+          "en": "Sport holidays"
+        },
+        "start": "2026-01-24",
+        "end": "2026-02-08",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "de": "Frühlingsferien",
+          "fr": "Vacances de printemps",
+          "it": "Vacanze di primavera",
+          "en": "Spring holidays"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-19",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "en": "Summer holidays"
+        },
+        "start": "2026-07-04",
+        "end": "2026-08-09",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "en": "Autumn holidays"
+        },
+        "start": "2026-09-26",
+        "end": "2026-10-11",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "en": "Christmas holidays"
+        },
+        "start": "2026-12-19",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
     "canton": "AI",
     "school_type": "Alle Schulen",
     "year": 2026,
@@ -216,7 +292,8 @@
         "end": "2027-01-10",
         "type": "vacation"
       }
-    ]
+    ],
+    "language": "fr"
   },
   {
     "canton": "BL",
@@ -1223,6 +1300,17 @@
       },
       {
         "name": {
+          "de": "Pfingstferien",
+          "fr": "Vacances de Pentecôte",
+          "it": "Vacanze di Pentecoste",
+          "en": "Whitsun holidays"
+        },
+        "start": "2026-05-14",
+        "end": "2026-05-25",
+        "type": "vacation"
+      },
+      {
+        "name": {
           "de": "Sommerferien",
           "fr": "Vacances d'été",
           "it": "Vacanze estive",
@@ -1510,7 +1598,7 @@
   },
   {
     "canton": "VS",
-    "school_type": "Oberwallis Tourismusgemeinden",
+    "school_type": "Toutes les écoles",
     "year": 2026,
     "category": "school",
     "holidays": [
@@ -1521,8 +1609,8 @@
           "it": "Vacanze sportive",
           "en": "Sport holidays"
         },
-        "start": "2026-02-28",
-        "end": "2026-03-08",
+        "start": "2026-02-14",
+        "end": "2026-02-22",
         "type": "vacation"
       },
       {
@@ -1532,8 +1620,8 @@
           "it": "Vacanze di primavera",
           "en": "Spring holidays"
         },
-        "start": "2026-05-02",
-        "end": "2026-05-17",
+        "start": "2026-04-03",
+        "end": "2026-04-12",
         "type": "vacation"
       },
       {
@@ -1543,8 +1631,8 @@
           "it": "Vacanze estive",
           "en": "Summer holidays"
         },
-        "start": "2026-07-01",
-        "end": "2026-08-16",
+        "start": "2026-06-27",
+        "end": "2026-08-19",
         "type": "vacation"
       },
       {
@@ -1554,7 +1642,7 @@
           "it": "Vacanze autunnali",
           "en": "Autumn holidays"
         },
-        "start": "2026-10-10",
+        "start": "2026-10-15",
         "end": "2026-10-25",
         "type": "vacation"
       },
@@ -1565,11 +1653,12 @@
           "it": "Vacanze di Natale",
           "en": "Christmas holidays"
         },
-        "start": "2026-12-19",
-        "end": "2027-01-03",
+        "start": "2026-12-24",
+        "end": "2027-01-10",
         "type": "vacation"
       }
-    ]
+    ],
+    "language": "fr"
   },
   {
     "canton": "ZG",
@@ -1671,69 +1760,6 @@
         },
         "start": "2026-10-03",
         "end": "2026-10-18",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Weihnachtsferien",
-          "fr": "Vacances de Noël",
-          "it": "Vacanze di Natale",
-          "en": "Christmas holidays"
-        },
-        "start": "2026-12-19",
-        "end": "2027-01-03",
-        "type": "vacation"
-      }
-    ]
-  },
-  {
-    "canton": "AG",
-    "school_type": "Alle Schulen, kant. Daten",
-    "year": 2026,
-    "category": "school",
-    "holidays": [
-      {
-        "name": {
-          "de": "Sportferien",
-          "fr": "Vacances de sport",
-          "it": "Vacanze sportive",
-          "en": "Sport holidays"
-        },
-        "start": "2026-01-24",
-        "end": "2026-02-08",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Frühlingsferien",
-          "fr": "Vacances de printemps",
-          "it": "Vacanze di primavera",
-          "en": "Spring holidays"
-        },
-        "start": "2026-04-03",
-        "end": "2026-04-19",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Sommerferien",
-          "fr": "Vacances d'été",
-          "it": "Vacanze estive",
-          "en": "Summer holidays"
-        },
-        "start": "2026-07-04",
-        "end": "2026-08-09",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Herbstferien",
-          "fr": "Vacances d'automne",
-          "it": "Vacanze autunnali",
-          "en": "Autumn holidays"
-        },
-        "start": "2026-09-26",
-        "end": "2026-10-11",
         "type": "vacation"
       },
       {

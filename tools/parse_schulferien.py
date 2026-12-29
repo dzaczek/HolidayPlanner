@@ -49,9 +49,32 @@ PERIOD_NAMES = {
         "it": "Vacanze di Natale",
         "en": "Christmas holidays",
     },
+    "whitsun": {
+        "de": "Pfingstferien",
+        "fr": "Vacances de Pentecôte",
+        "it": "Vacanze di Pentecoste",
+        "en": "Whitsun holidays",
+    },
 }
 
-PERIOD_KEYS = ["sport", "spring", "summer", "autumn", "christmas"]
+# Column header (first word) -> period. The PDFs may contain extra empty columns,
+# so columns are located by header text, never by position.
+PERIOD_HEADERS = {
+    "Sport": "sport",
+    "Frühling": "spring",
+    "Sommer": "summer",
+    "Herbst": "autumn",
+    "Weihnachten": "christmas",
+}
+
+# AG: the EDK table only lists the weeks common to all municipalities. Sport and summer
+# holidays come from the cantonal Ferienplan (BKS, see docs/data-sources.md), where the
+# municipalities choose part of the weeks: the usual dates, marked provisional.
+AG_FERIENPLAN = {
+    2026: {"sport": ("2026-01-24", "2026-02-08"), "summer": ("2026-07-04", "2026-08-09")},
+    2027: {"sport": ("2027-01-30", "2027-02-14"), "summer": ("2027-07-03", "2027-08-08")},
+    2028: {"sport": ("2028-01-29", "2028-02-13"), "summer": ("2028-07-08", "2028-08-13")},
+}
 
 # Canton code normalization (strip footnote numbers, handle sub-cantons)
 CANTON_MAP = {
@@ -122,10 +145,8 @@ def parse_date_range(cell: str) -> list[tuple[str | None, str | None]]:
             start = parse_date(dates[0])
             end = parse_date(dates[1])
             results.append((start, end))
-        elif len(dates) == 1:
-            d = parse_date(dates[0])
-            results.append((d, d))
         else:
+            # A single date is a note (e.g. GR: start of the school year), not a period
             results.append((None, None))
 
     return results
@@ -159,71 +180,61 @@ def parse_pdf(pdf_path: str) -> list[dict]:
             return []
 
         table = tables[0]
+        provisional = "provisor" in (table[0][0] or "")
 
-        # Find data rows (skip headers and footnotes)
-        data_start = None
-        for i, row in enumerate(table):
-            if row and row[0] and row[0].strip().startswith("Kanton"):
-                data_start = i + 1
-                break
+        header_idx = next(i for i, row in enumerate(table) if any((c or "").startswith("Weihnachten") for c in row))
+        columns = {}
+        for col, cell in enumerate(table[header_idx]):
+            for header, period in PERIOD_HEADERS.items():
+                if (cell or "").startswith(header):
+                    columns[period] = col
+        if len(columns) != len(PERIOD_HEADERS):
+            raise ValueError(f"{pdf_path}: found only the columns {sorted(columns)}")
 
-        if data_start is None:
-            # Fallback: start at row 3
-            data_start = 3
+        whitsun = {}
+        for canton, start, end in re.findall(
+            r"([A-Z]{2}): Pfingstferien (\d{2}\.\d{2}\.\d{4}) - (\d{2}\.\d{2}\.\d{4})", page.extract_text()
+        ):
+            whitsun[canton] = (parse_date(start), parse_date(end))
 
-        for row in table[data_start:]:
-            if not row or not row[0]:
-                continue
-
-            canton_raw = row[0].strip()
-
-            # Skip footnote rows
-            if canton_raw.startswith(("1 ", "2 ", "©", "Für die")):
-                continue
-            if len(canton_raw) > 10:
-                continue
+        for row in table[header_idx + 1:]:
+            canton_raw = (row[0] or "").strip()
+            if not canton_raw or canton_raw == "Kanton" or len(canton_raw) > 10:
+                continue  # sub-row, second header row or footnotes
 
             canton_codes = clean_canton_code(canton_raw)
-            school_types = (row[1] or "").strip().split("\n") if row[1] else [""]
+            school_types = (row[1] or "").strip().split("\n")
 
-            # Pad school_types to match canton_codes
-            while len(school_types) < len(canton_codes):
-                school_types.append(school_types[-1] if school_types else "")
-
-            # Parse 5 period columns (indices 2-6)
-            period_ranges = []
-            for col_idx in range(2, 7):
-                cell = row[col_idx] if col_idx < len(row) else ""
-                ranges = parse_date_range(cell or "")
-                period_ranges.append(ranges)
-
-            # For each canton/school-type sub-row
+            # One calendar per canton code: the first school type (primary school). A cell can
+            # list more school types than codes; the last code (BE_f, VS_f) is the last line.
             for sub_idx, raw_code in enumerate(canton_codes):
-                canton = CANTON_MAP.get(raw_code, raw_code.rstrip("0123456789"))
-                school = school_types[sub_idx].strip() if sub_idx < len(school_types) else ""
+                canton = CANTON_MAP[raw_code]
+                line = len(school_types) - 1 if sub_idx and sub_idx == len(canton_codes) - 1 else sub_idx
+
+                periods = {}
+                for period, col in columns.items():
+                    ranges = parse_date_range(row[col] or "")
+                    start, end = ranges[min(line, len(ranges) - 1)]
+                    if start and end:
+                        periods[period] = (start, end)
+                if canton in whitsun:
+                    periods["whitsun"] = whitsun[canton]
+                if canton == "AG":
+                    periods.update(AG_FERIENPLAN.get(year, {}))
 
                 holidays = []
-                for period_idx, period_key in enumerate(PERIOD_KEYS):
-                    ranges = period_ranges[period_idx]
-                    range_idx = min(sub_idx, len(ranges) - 1)
-                    start, end = ranges[range_idx]
-
-                    if start and end:
-                        holidays.append({
-                            "name": PERIOD_NAMES[period_key],
-                            "start": start,
-                            "end": end,
-                            "type": "vacation",
-                        })
+                for period, (start, end) in sorted(periods.items(), key=lambda p: p[1]):
+                    holiday = {"name": PERIOD_NAMES[period], "start": start, "end": end, "type": "vacation"}
+                    if provisional or period in AG_FERIENPLAN.get(year, {}) and canton == "AG":
+                        holiday["provisional"] = True
+                    holidays.append(holiday)
 
                 if holidays:
-                    entries.append({
-                        "canton": canton,
-                        "school_type": school,
-                        "year": year,
-                        "category": "school",
-                        "holidays": holidays,
-                    })
+                    entry = {"canton": canton, "school_type": school_types[line].strip(), "year": year,
+                             "category": "school", "holidays": holidays}
+                    if raw_code.endswith("_f"):
+                        entry["language"] = "fr"
+                    entries.append(entry)
 
     print(f"  Extracted {len(entries)} canton/school-type entries with holidays")
     return entries
@@ -347,6 +358,15 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
 
     for year, entries in sorted(by_year.items()):
+        # The Christmas break that started last December also covers the first days of this year
+        previous = by_year.get(year - 1)
+        if previous is None and (out_dir / f"school_{year - 1}.json").exists():
+            previous = json.loads((out_dir / f"school_{year - 1}.json").read_text(encoding="utf-8"))
+        for entry in entries:
+            for prev in previous or []:
+                if (prev["canton"], prev.get("language")) == (entry["canton"], entry.get("language")):
+                    tail = [h for h in prev["holidays"] if h["end"] >= f"{year}-01-01"]
+                    entry["holidays"] = tail + entry["holidays"]
         out_path = out_dir / f"school_{year}.json"
         with open(out_path, "w") as f:
             json.dump(entries, f, ensure_ascii=False, indent=2)

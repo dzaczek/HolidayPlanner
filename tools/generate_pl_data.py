@@ -4,7 +4,7 @@ Generate Polish holiday and municipality data for HCP.
 
 Sources:
 - Public holidays: Dz.U. 1951 nr 4 poz. 18 + amendments (Epiphany since 2011)
-- School holidays: MEN (Ministerstwo Edukacji Narodowej) official calendars
+- School holidays: see tools/calendars/pl.json and tools/build_calendars.py
 - Universities: official semester calendars
 - Municipalities: major Polish cities with PLZ, grouped by voivodeship
 """
@@ -86,6 +86,9 @@ def workers_for_year(year):
          "start": f"{year}-11-01", "end": f"{year}-11-01", "type": "public_holiday"},
         {"name": {"pl": "Święto Niepodległości",       "de": "Unabhängigkeitstag",   "en": "Independence Day",      "fr": "Jour de l'Indépendance"},
          "start": f"{year}-11-11", "end": f"{year}-11-11", "type": "public_holiday"},
+        # Statutory day off since 2025 (Dz.U. 2024 poz. 1965)
+        {"name": {"pl": "Wigilia Bożego Narodzenia",   "de": "Heiligabend",          "en": "Christmas Eve",         "fr": "Veille de Noël"},
+         "start": f"{year}-12-24", "end": f"{year}-12-24", "type": "public_holiday"},
         {"name": {"pl": "Boże Narodzenie",             "de": "Erster Weihnachtstag", "en": "Christmas Day",         "fr": "Noël"},
          "start": f"{year}-12-25", "end": f"{year}-12-25", "type": "public_holiday"},
         {"name": {"pl": "Drugi dzień Bożego Narodzenia","de": "Zweiter Weihnachtstag","en": "Second Day of Christmas","fr": "Lendemain de Noël"},
@@ -104,100 +107,6 @@ def generate_workers(years):
         with open(path, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
         print(f"  workers_{year}.json  ({len(data)} voivodeships × {len(holidays)} holidays)")
-
-# ── School holidays (ferie) ───────────────────────────────────────────────────
-# MEN official zones for ferie zimowe (2-week winter break)
-# Zone assignments rotate yearly. Official data 2025-2028, estimated beyond.
-FERIE_ZIMOWE = {
-    # year: {zone_voivodeships: (start, end)}
-    2025: {
-        frozenset(["KP","LB","MZ","WN"]): ("2025-01-20", "2025-02-02"),
-        frozenset(["DS","LD","OP","ZP"]): ("2025-02-03", "2025-02-16"),
-        frozenset(["LU","PK","PD","SK"]): ("2025-02-10", "2025-02-23"),
-        frozenset(["MA","PM","SL","WP"]): ("2025-02-17", "2025-03-02"),
-    },
-    2026: {
-        frozenset(["DS","LD","OP","ZP"]): ("2026-01-19", "2026-02-01"),
-        frozenset(["LU","MA","PK","SK"]): ("2026-02-02", "2026-02-15"),
-        frozenset(["PD","PM","SL","WP"]): ("2026-02-09", "2026-02-22"),
-        frozenset(["KP","LB","MZ","WN"]): ("2026-02-16", "2026-03-01"),
-    },
-    2027: {
-        frozenset(["LU","MA","PK","SK"]): ("2027-01-18", "2027-01-31"),
-        frozenset(["PD","PM","SL","WP"]): ("2027-02-01", "2027-02-14"),
-        frozenset(["KP","LB","MZ","WN"]): ("2027-02-08", "2027-02-21"),
-        frozenset(["DS","LD","OP","ZP"]): ("2027-02-15", "2027-02-28"),
-    },
-    2028: {
-        frozenset(["PD","PM","SL","WP"]): ("2028-01-17", "2028-01-30"),
-        frozenset(["KP","LB","MZ","WN"]): ("2028-01-31", "2028-02-13"),
-        frozenset(["DS","LD","OP","ZP"]): ("2028-02-07", "2028-02-20"),
-        frozenset(["LU","MA","PK","SK"]): ("2028-02-14", "2028-02-27"),
-    },
-}
-
-def get_ferie_for_voivodeship(year, vwk):
-    zones = FERIE_ZIMOWE.get(year)
-    if not zones:
-        # Estimate: pattern repeats ~every 4 years with slight shift
-        base_year = 2025 + ((year - 2025) % 4)
-        zones = FERIE_ZIMOWE.get(base_year, {})
-    for zone, dates in zones.items():
-        if vwk in zone:
-            return dates
-    # Fallback: mid-February
-    return (f"{year}-02-10", f"{year}-02-23")
-
-def school_holidays_for(year, vwk):
-    e = easter(year)
-    ferie_start, ferie_end = get_ferie_for_voivodeship(year, vwk)
-
-    # Summer break: June 21 – Aug 31 (or Sep 1 if it falls on weekend)
-    summer_start = date(year, 6, 20)
-    # Move to first Friday on or after June 20
-    while summer_start.weekday() != 4:  # 4 = Friday
-        summer_start += timedelta(days=1)
-    summer_start += timedelta(days=1)  # Saturday after last school day
-
-    # But classes finish on Friday and vacation starts Saturday/Monday
-    # Official: vacation starts on Saturday after last class day
-    # Simplification: June 21 as summer start
-    summer_start = date(year, 6, 21)
-    summer_end   = date(year, 8, 31)
-
-    holidays = [
-        # Christmas break (previous year end to Jan 1)
-        {"name": {"pl": "Ferie świąteczne",    "de": "Weihnachtsferien",  "en": "Christmas holidays", "fr": "Vacances de Noël"},
-         "start": f"{year-1}-12-23", "end": f"{year}-01-01", "type": "vacation"},
-        # Winter break (ferie zimowe)
-        {"name": {"pl": "Ferie zimowe",         "de": "Winterferien",      "en": "Winter holidays",    "fr": "Vacances d'hiver"},
-         "start": ferie_start, "end": ferie_end, "type": "vacation"},
-        # Easter break (Holy Thursday → Easter Monday)
-        {"name": {"pl": "Przerwa wielkanocna",  "de": "Osterferien",       "en": "Easter break",       "fr": "Vacances de Pâques"},
-         "start": fmt(add(e, -3)), "end": fmt(add(e, 1)), "type": "vacation"},
-        # Summer break
-        {"name": {"pl": "Wakacje letnie",       "de": "Sommerferien",      "en": "Summer holidays",    "fr": "Grandes vacances"},
-         "start": fmt(summer_start), "end": fmt(summer_end), "type": "vacation"},
-        # Christmas break (current year)
-        {"name": {"pl": "Ferie świąteczne",    "de": "Weihnachtsferien",  "en": "Christmas holidays", "fr": "Vacances de Noël"},
-         "start": f"{year}-12-23", "end": f"{year+1}-01-01", "type": "vacation"},
-    ]
-    return holidays
-
-def generate_school(years):
-    for year in years:
-        data = []
-        for vwk in VOIVODESHIPS:
-            data.append({
-                "canton": vwk,
-                "year": year,
-                "category": "school",
-                "holidays": school_holidays_for(year, vwk),
-            })
-        path = os.path.join(PL_DIR, f"school_{year}.json")
-        with open(path, "w", encoding="utf-8") as f:
-            json.dump(data, f, ensure_ascii=False, indent=2)
-        print(f"  school_{year}.json   ({len(data)} voivodeships)")
 
 # ── University / student holidays ─────────────────────────────────────────────
 UNIVERSITIES = [
@@ -242,7 +151,8 @@ def student_holidays_for_year(year, gemeinde_id):
 def generate_students(years):
     data = []
     for year in years:
-        for gemeinde_id, name, code, vwk in UNIVERSITIES:
+        # One entry per city: several universities share a city and the same calendar
+        for gemeinde_id in dict.fromkeys(u[0] for u in UNIVERSITIES):
             data.append({
                 "gemeinde_id": gemeinde_id,
                 "year": year,
@@ -406,20 +316,17 @@ def generate_gemeinden():
     gemeinden.extend(new_entries)
 
     with open(GEMEINDEN_PATH, "w", encoding="utf-8") as f:
-        json.dump(gemeinden, f, ensure_ascii=False, indent=2)
+        json.dump(gemeinden, f, ensure_ascii=False, separators=(",", ":"))
     print(f"  gemeinden.json  +{len(new_entries)} PL cities (total: {len(gemeinden)})")
 
 # ── Main ──────────────────────────────────────────────────────────────────────
 if __name__ == "__main__":
-    WORKER_YEARS  = list(range(2025, 2036))
-    SCHOOL_YEARS  = list(range(2025, 2029))
+    # 2026-2028 public and all school holidays: tools/calendars/pl.json + build_calendars.py
+    WORKER_YEARS  = [2025, *range(2029, 2036)]
     STUDENT_YEARS = list(range(2025, 2029))
 
     print("Generating workers holidays...")
     generate_workers(WORKER_YEARS)
-
-    print("Generating school holidays...")
-    generate_school(SCHOOL_YEARS)
 
     print("Generating student holidays...")
     generate_students(STUDENT_YEARS)

@@ -1,1153 +1,2627 @@
 [
   {
-    "canton": "OS",
-    "year": 2027,
-    "holidays": [
-      {
-        "name": "Novo leto",
-        "start": "2027-01-01",
-        "end": "2027-01-01",
-        "type": "public"
-      },
-      {
-        "name": "Novo leto",
-        "start": "2027-01-02",
-        "end": "2027-01-02",
-        "type": "public"
-      },
-      {
-        "name": "Prešernov dan",
-        "start": "2027-02-08",
-        "end": "2027-02-08",
-        "type": "public"
-      },
-      {
-        "name": "Velika noč",
-        "start": "2027-03-28",
-        "end": "2027-03-28",
-        "type": "public"
-      },
-      {
-        "name": "Velikonočni ponedeljek",
-        "start": "2027-03-29",
-        "end": "2027-03-29",
-        "type": "public"
-      },
-      {
-        "name": "Dan upora proti okupatorju",
-        "start": "2027-04-27",
-        "end": "2027-04-27",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-01",
-        "end": "2027-05-01",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-02",
-        "end": "2027-05-02",
-        "type": "public"
-      },
-      {
-        "name": "Binkošti",
-        "start": "2027-05-16",
-        "end": "2027-05-16",
-        "type": "public"
-      },
-      {
-        "name": "Dan državnosti",
-        "start": "2027-06-25",
-        "end": "2027-06-25",
-        "type": "public"
-      },
-      {
-        "name": "Marijino vnebovzetje",
-        "start": "2027-08-15",
-        "end": "2027-08-15",
-        "type": "public"
-      },
-      {
-        "name": "Dan reformacije",
-        "start": "2027-10-31",
-        "end": "2027-10-31",
-        "type": "public"
-      },
-      {
-        "name": "Dan spomina na mrtve",
-        "start": "2027-11-01",
-        "end": "2027-11-01",
-        "type": "public"
-      },
-      {
-        "name": "Božič",
-        "start": "2027-12-25",
-        "end": "2027-12-25",
-        "type": "public"
-      },
-      {
-        "name": "Dan samostojnosti in enotnosti",
-        "start": "2027-12-26",
-        "end": "2027-12-26",
-        "type": "public"
-      }
-    ]
-  },
-  {
     "canton": "GO",
     "year": 2027,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
         "start": "2027-01-01",
         "end": "2027-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
         "start": "2027-01-02",
         "end": "2027-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
         "start": "2027-02-08",
         "end": "2027-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
         "start": "2027-03-28",
         "end": "2027-03-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
         "start": "2027-03-29",
         "end": "2027-03-29",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
         "start": "2027-04-27",
         "end": "2027-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
         "start": "2027-05-01",
         "end": "2027-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
         "start": "2027-05-02",
         "end": "2027-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
         "start": "2027-05-16",
         "end": "2027-05-16",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
         "start": "2027-06-25",
         "end": "2027-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
         "start": "2027-08-15",
         "end": "2027-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
         "start": "2027-10-31",
         "end": "2027-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
         "start": "2027-11-01",
         "end": "2027-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
         "start": "2027-12-25",
         "end": "2027-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
         "start": "2027-12-26",
         "end": "2027-12-26",
-        "type": "public"
-      }
-    ]
-  },
-  {
-    "canton": "PD",
-    "year": 2027,
-    "holidays": [
-      {
-        "name": "Novo leto",
-        "start": "2027-01-01",
-        "end": "2027-01-01",
-        "type": "public"
-      },
-      {
-        "name": "Novo leto",
-        "start": "2027-01-02",
-        "end": "2027-01-02",
-        "type": "public"
-      },
-      {
-        "name": "Prešernov dan",
-        "start": "2027-02-08",
-        "end": "2027-02-08",
-        "type": "public"
-      },
-      {
-        "name": "Velika noč",
-        "start": "2027-03-28",
-        "end": "2027-03-28",
-        "type": "public"
-      },
-      {
-        "name": "Velikonočni ponedeljek",
-        "start": "2027-03-29",
-        "end": "2027-03-29",
-        "type": "public"
-      },
-      {
-        "name": "Dan upora proti okupatorju",
-        "start": "2027-04-27",
-        "end": "2027-04-27",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-01",
-        "end": "2027-05-01",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-02",
-        "end": "2027-05-02",
-        "type": "public"
-      },
-      {
-        "name": "Binkošti",
-        "start": "2027-05-16",
-        "end": "2027-05-16",
-        "type": "public"
-      },
-      {
-        "name": "Dan državnosti",
-        "start": "2027-06-25",
-        "end": "2027-06-25",
-        "type": "public"
-      },
-      {
-        "name": "Marijino vnebovzetje",
-        "start": "2027-08-15",
-        "end": "2027-08-15",
-        "type": "public"
-      },
-      {
-        "name": "Dan reformacije",
-        "start": "2027-10-31",
-        "end": "2027-10-31",
-        "type": "public"
-      },
-      {
-        "name": "Dan spomina na mrtve",
-        "start": "2027-11-01",
-        "end": "2027-11-01",
-        "type": "public"
-      },
-      {
-        "name": "Božič",
-        "start": "2027-12-25",
-        "end": "2027-12-25",
-        "type": "public"
-      },
-      {
-        "name": "Dan samostojnosti in enotnosti",
-        "start": "2027-12-26",
-        "end": "2027-12-26",
-        "type": "public"
-      }
-    ]
-  },
-  {
-    "canton": "SA",
-    "year": 2027,
-    "holidays": [
-      {
-        "name": "Novo leto",
-        "start": "2027-01-01",
-        "end": "2027-01-01",
-        "type": "public"
-      },
-      {
-        "name": "Novo leto",
-        "start": "2027-01-02",
-        "end": "2027-01-02",
-        "type": "public"
-      },
-      {
-        "name": "Prešernov dan",
-        "start": "2027-02-08",
-        "end": "2027-02-08",
-        "type": "public"
-      },
-      {
-        "name": "Velika noč",
-        "start": "2027-03-28",
-        "end": "2027-03-28",
-        "type": "public"
-      },
-      {
-        "name": "Velikonočni ponedeljek",
-        "start": "2027-03-29",
-        "end": "2027-03-29",
-        "type": "public"
-      },
-      {
-        "name": "Dan upora proti okupatorju",
-        "start": "2027-04-27",
-        "end": "2027-04-27",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-01",
-        "end": "2027-05-01",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-02",
-        "end": "2027-05-02",
-        "type": "public"
-      },
-      {
-        "name": "Binkošti",
-        "start": "2027-05-16",
-        "end": "2027-05-16",
-        "type": "public"
-      },
-      {
-        "name": "Dan državnosti",
-        "start": "2027-06-25",
-        "end": "2027-06-25",
-        "type": "public"
-      },
-      {
-        "name": "Marijino vnebovzetje",
-        "start": "2027-08-15",
-        "end": "2027-08-15",
-        "type": "public"
-      },
-      {
-        "name": "Dan reformacije",
-        "start": "2027-10-31",
-        "end": "2027-10-31",
-        "type": "public"
-      },
-      {
-        "name": "Dan spomina na mrtve",
-        "start": "2027-11-01",
-        "end": "2027-11-01",
-        "type": "public"
-      },
-      {
-        "name": "Božič",
-        "start": "2027-12-25",
-        "end": "2027-12-25",
-        "type": "public"
-      },
-      {
-        "name": "Dan samostojnosti in enotnosti",
-        "start": "2027-12-26",
-        "end": "2027-12-26",
-        "type": "public"
-      }
-    ]
-  },
-  {
-    "canton": "KO",
-    "year": 2027,
-    "holidays": [
-      {
-        "name": "Novo leto",
-        "start": "2027-01-01",
-        "end": "2027-01-01",
-        "type": "public"
-      },
-      {
-        "name": "Novo leto",
-        "start": "2027-01-02",
-        "end": "2027-01-02",
-        "type": "public"
-      },
-      {
-        "name": "Prešernov dan",
-        "start": "2027-02-08",
-        "end": "2027-02-08",
-        "type": "public"
-      },
-      {
-        "name": "Velika noč",
-        "start": "2027-03-28",
-        "end": "2027-03-28",
-        "type": "public"
-      },
-      {
-        "name": "Velikonočni ponedeljek",
-        "start": "2027-03-29",
-        "end": "2027-03-29",
-        "type": "public"
-      },
-      {
-        "name": "Dan upora proti okupatorju",
-        "start": "2027-04-27",
-        "end": "2027-04-27",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-01",
-        "end": "2027-05-01",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-02",
-        "end": "2027-05-02",
-        "type": "public"
-      },
-      {
-        "name": "Binkošti",
-        "start": "2027-05-16",
-        "end": "2027-05-16",
-        "type": "public"
-      },
-      {
-        "name": "Dan državnosti",
-        "start": "2027-06-25",
-        "end": "2027-06-25",
-        "type": "public"
-      },
-      {
-        "name": "Marijino vnebovzetje",
-        "start": "2027-08-15",
-        "end": "2027-08-15",
-        "type": "public"
-      },
-      {
-        "name": "Dan reformacije",
-        "start": "2027-10-31",
-        "end": "2027-10-31",
-        "type": "public"
-      },
-      {
-        "name": "Dan spomina na mrtve",
-        "start": "2027-11-01",
-        "end": "2027-11-01",
-        "type": "public"
-      },
-      {
-        "name": "Božič",
-        "start": "2027-12-25",
-        "end": "2027-12-25",
-        "type": "public"
-      },
-      {
-        "name": "Dan samostojnosti in enotnosti",
-        "start": "2027-12-26",
-        "end": "2027-12-26",
-        "type": "public"
-      }
-    ]
-  },
-  {
-    "canton": "PO",
-    "year": 2027,
-    "holidays": [
-      {
-        "name": "Novo leto",
-        "start": "2027-01-01",
-        "end": "2027-01-01",
-        "type": "public"
-      },
-      {
-        "name": "Novo leto",
-        "start": "2027-01-02",
-        "end": "2027-01-02",
-        "type": "public"
-      },
-      {
-        "name": "Prešernov dan",
-        "start": "2027-02-08",
-        "end": "2027-02-08",
-        "type": "public"
-      },
-      {
-        "name": "Velika noč",
-        "start": "2027-03-28",
-        "end": "2027-03-28",
-        "type": "public"
-      },
-      {
-        "name": "Velikonočni ponedeljek",
-        "start": "2027-03-29",
-        "end": "2027-03-29",
-        "type": "public"
-      },
-      {
-        "name": "Dan upora proti okupatorju",
-        "start": "2027-04-27",
-        "end": "2027-04-27",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-01",
-        "end": "2027-05-01",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-02",
-        "end": "2027-05-02",
-        "type": "public"
-      },
-      {
-        "name": "Binkošti",
-        "start": "2027-05-16",
-        "end": "2027-05-16",
-        "type": "public"
-      },
-      {
-        "name": "Dan državnosti",
-        "start": "2027-06-25",
-        "end": "2027-06-25",
-        "type": "public"
-      },
-      {
-        "name": "Marijino vnebovzetje",
-        "start": "2027-08-15",
-        "end": "2027-08-15",
-        "type": "public"
-      },
-      {
-        "name": "Dan reformacije",
-        "start": "2027-10-31",
-        "end": "2027-10-31",
-        "type": "public"
-      },
-      {
-        "name": "Dan spomina na mrtve",
-        "start": "2027-11-01",
-        "end": "2027-11-01",
-        "type": "public"
-      },
-      {
-        "name": "Božič",
-        "start": "2027-12-25",
-        "end": "2027-12-25",
-        "type": "public"
-      },
-      {
-        "name": "Dan samostojnosti in enotnosti",
-        "start": "2027-12-26",
-        "end": "2027-12-26",
-        "type": "public"
-      }
-    ]
-  },
-  {
-    "canton": "ZA",
-    "year": 2027,
-    "holidays": [
-      {
-        "name": "Novo leto",
-        "start": "2027-01-01",
-        "end": "2027-01-01",
-        "type": "public"
-      },
-      {
-        "name": "Novo leto",
-        "start": "2027-01-02",
-        "end": "2027-01-02",
-        "type": "public"
-      },
-      {
-        "name": "Prešernov dan",
-        "start": "2027-02-08",
-        "end": "2027-02-08",
-        "type": "public"
-      },
-      {
-        "name": "Velika noč",
-        "start": "2027-03-28",
-        "end": "2027-03-28",
-        "type": "public"
-      },
-      {
-        "name": "Velikonočni ponedeljek",
-        "start": "2027-03-29",
-        "end": "2027-03-29",
-        "type": "public"
-      },
-      {
-        "name": "Dan upora proti okupatorju",
-        "start": "2027-04-27",
-        "end": "2027-04-27",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-01",
-        "end": "2027-05-01",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-02",
-        "end": "2027-05-02",
-        "type": "public"
-      },
-      {
-        "name": "Binkošti",
-        "start": "2027-05-16",
-        "end": "2027-05-16",
-        "type": "public"
-      },
-      {
-        "name": "Dan državnosti",
-        "start": "2027-06-25",
-        "end": "2027-06-25",
-        "type": "public"
-      },
-      {
-        "name": "Marijino vnebovzetje",
-        "start": "2027-08-15",
-        "end": "2027-08-15",
-        "type": "public"
-      },
-      {
-        "name": "Dan reformacije",
-        "start": "2027-10-31",
-        "end": "2027-10-31",
-        "type": "public"
-      },
-      {
-        "name": "Dan spomina na mrtve",
-        "start": "2027-11-01",
-        "end": "2027-11-01",
-        "type": "public"
-      },
-      {
-        "name": "Božič",
-        "start": "2027-12-25",
-        "end": "2027-12-25",
-        "type": "public"
-      },
-      {
-        "name": "Dan samostojnosti in enotnosti",
-        "start": "2027-12-26",
-        "end": "2027-12-26",
-        "type": "public"
-      }
-    ]
-  },
-  {
-    "canton": "PS",
-    "year": 2027,
-    "holidays": [
-      {
-        "name": "Novo leto",
-        "start": "2027-01-01",
-        "end": "2027-01-01",
-        "type": "public"
-      },
-      {
-        "name": "Novo leto",
-        "start": "2027-01-02",
-        "end": "2027-01-02",
-        "type": "public"
-      },
-      {
-        "name": "Prešernov dan",
-        "start": "2027-02-08",
-        "end": "2027-02-08",
-        "type": "public"
-      },
-      {
-        "name": "Velika noč",
-        "start": "2027-03-28",
-        "end": "2027-03-28",
-        "type": "public"
-      },
-      {
-        "name": "Velikonočni ponedeljek",
-        "start": "2027-03-29",
-        "end": "2027-03-29",
-        "type": "public"
-      },
-      {
-        "name": "Dan upora proti okupatorju",
-        "start": "2027-04-27",
-        "end": "2027-04-27",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-01",
-        "end": "2027-05-01",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-02",
-        "end": "2027-05-02",
-        "type": "public"
-      },
-      {
-        "name": "Binkošti",
-        "start": "2027-05-16",
-        "end": "2027-05-16",
-        "type": "public"
-      },
-      {
-        "name": "Dan državnosti",
-        "start": "2027-06-25",
-        "end": "2027-06-25",
-        "type": "public"
-      },
-      {
-        "name": "Marijino vnebovzetje",
-        "start": "2027-08-15",
-        "end": "2027-08-15",
-        "type": "public"
-      },
-      {
-        "name": "Dan reformacije",
-        "start": "2027-10-31",
-        "end": "2027-10-31",
-        "type": "public"
-      },
-      {
-        "name": "Dan spomina na mrtve",
-        "start": "2027-11-01",
-        "end": "2027-11-01",
-        "type": "public"
-      },
-      {
-        "name": "Božič",
-        "start": "2027-12-25",
-        "end": "2027-12-25",
-        "type": "public"
-      },
-      {
-        "name": "Dan samostojnosti in enotnosti",
-        "start": "2027-12-26",
-        "end": "2027-12-26",
-        "type": "public"
-      }
-    ]
-  },
-  {
-    "canton": "JV",
-    "year": 2027,
-    "holidays": [
-      {
-        "name": "Novo leto",
-        "start": "2027-01-01",
-        "end": "2027-01-01",
-        "type": "public"
-      },
-      {
-        "name": "Novo leto",
-        "start": "2027-01-02",
-        "end": "2027-01-02",
-        "type": "public"
-      },
-      {
-        "name": "Prešernov dan",
-        "start": "2027-02-08",
-        "end": "2027-02-08",
-        "type": "public"
-      },
-      {
-        "name": "Velika noč",
-        "start": "2027-03-28",
-        "end": "2027-03-28",
-        "type": "public"
-      },
-      {
-        "name": "Velikonočni ponedeljek",
-        "start": "2027-03-29",
-        "end": "2027-03-29",
-        "type": "public"
-      },
-      {
-        "name": "Dan upora proti okupatorju",
-        "start": "2027-04-27",
-        "end": "2027-04-27",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-01",
-        "end": "2027-05-01",
-        "type": "public"
-      },
-      {
-        "name": "Praznik dela",
-        "start": "2027-05-02",
-        "end": "2027-05-02",
-        "type": "public"
-      },
-      {
-        "name": "Binkošti",
-        "start": "2027-05-16",
-        "end": "2027-05-16",
-        "type": "public"
-      },
-      {
-        "name": "Dan državnosti",
-        "start": "2027-06-25",
-        "end": "2027-06-25",
-        "type": "public"
-      },
-      {
-        "name": "Marijino vnebovzetje",
-        "start": "2027-08-15",
-        "end": "2027-08-15",
-        "type": "public"
-      },
-      {
-        "name": "Dan reformacije",
-        "start": "2027-10-31",
-        "end": "2027-10-31",
-        "type": "public"
-      },
-      {
-        "name": "Dan spomina na mrtve",
-        "start": "2027-11-01",
-        "end": "2027-11-01",
-        "type": "public"
-      },
-      {
-        "name": "Božič",
-        "start": "2027-12-25",
-        "end": "2027-12-25",
-        "type": "public"
-      },
-      {
-        "name": "Dan samostojnosti in enotnosti",
-        "start": "2027-12-26",
-        "end": "2027-12-26",
-        "type": "public"
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "GR",
     "year": 2027,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
         "start": "2027-01-01",
         "end": "2027-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
         "start": "2027-01-02",
         "end": "2027-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
         "start": "2027-02-08",
         "end": "2027-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
         "start": "2027-03-28",
         "end": "2027-03-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
         "start": "2027-03-29",
         "end": "2027-03-29",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
         "start": "2027-04-27",
         "end": "2027-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
         "start": "2027-05-01",
         "end": "2027-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
         "start": "2027-05-02",
         "end": "2027-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
         "start": "2027-05-16",
         "end": "2027-05-16",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
         "start": "2027-06-25",
         "end": "2027-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
         "start": "2027-08-15",
         "end": "2027-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
         "start": "2027-10-31",
         "end": "2027-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
         "start": "2027-11-01",
         "end": "2027-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
         "start": "2027-12-25",
         "end": "2027-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
         "start": "2027-12-26",
         "end": "2027-12-26",
-        "type": "public"
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "JV",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-02",
+        "end": "2027-01-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
+        "start": "2027-02-08",
+        "end": "2027-02-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
+        "start": "2027-03-28",
+        "end": "2027-03-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
+        "start": "2027-04-27",
+        "end": "2027-04-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-02",
+        "end": "2027-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
+        "start": "2027-05-16",
+        "end": "2027-05-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
+        "start": "2027-06-25",
+        "end": "2027-06-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
+        "start": "2027-08-15",
+        "end": "2027-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
+        "start": "2027-10-31",
+        "end": "2027-10-31",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
+        "start": "2027-12-26",
+        "end": "2027-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "JV-W",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-02",
+        "end": "2027-01-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
+        "start": "2027-02-08",
+        "end": "2027-02-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
+        "start": "2027-03-28",
+        "end": "2027-03-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
+        "start": "2027-04-27",
+        "end": "2027-04-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-02",
+        "end": "2027-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
+        "start": "2027-05-16",
+        "end": "2027-05-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
+        "start": "2027-06-25",
+        "end": "2027-06-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
+        "start": "2027-08-15",
+        "end": "2027-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
+        "start": "2027-10-31",
+        "end": "2027-10-31",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
+        "start": "2027-12-26",
+        "end": "2027-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "KO",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-02",
+        "end": "2027-01-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
+        "start": "2027-02-08",
+        "end": "2027-02-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
+        "start": "2027-03-28",
+        "end": "2027-03-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
+        "start": "2027-04-27",
+        "end": "2027-04-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-02",
+        "end": "2027-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
+        "start": "2027-05-16",
+        "end": "2027-05-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
+        "start": "2027-06-25",
+        "end": "2027-06-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
+        "start": "2027-08-15",
+        "end": "2027-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
+        "start": "2027-10-31",
+        "end": "2027-10-31",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
+        "start": "2027-12-26",
+        "end": "2027-12-26",
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "OK",
     "year": 2027,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
         "start": "2027-01-01",
         "end": "2027-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
         "start": "2027-01-02",
         "end": "2027-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
         "start": "2027-02-08",
         "end": "2027-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
         "start": "2027-03-28",
         "end": "2027-03-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
         "start": "2027-03-29",
         "end": "2027-03-29",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
         "start": "2027-04-27",
         "end": "2027-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
         "start": "2027-05-01",
         "end": "2027-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
         "start": "2027-05-02",
         "end": "2027-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
         "start": "2027-05-16",
         "end": "2027-05-16",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
         "start": "2027-06-25",
         "end": "2027-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
         "start": "2027-08-15",
         "end": "2027-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
         "start": "2027-10-31",
         "end": "2027-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
         "start": "2027-11-01",
         "end": "2027-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
         "start": "2027-12-25",
         "end": "2027-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
         "start": "2027-12-26",
         "end": "2027-12-26",
-        "type": "public"
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "OS",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-02",
+        "end": "2027-01-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
+        "start": "2027-02-08",
+        "end": "2027-02-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
+        "start": "2027-03-28",
+        "end": "2027-03-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
+        "start": "2027-04-27",
+        "end": "2027-04-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-02",
+        "end": "2027-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
+        "start": "2027-05-16",
+        "end": "2027-05-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
+        "start": "2027-06-25",
+        "end": "2027-06-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
+        "start": "2027-08-15",
+        "end": "2027-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
+        "start": "2027-10-31",
+        "end": "2027-10-31",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
+        "start": "2027-12-26",
+        "end": "2027-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "PD",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-02",
+        "end": "2027-01-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
+        "start": "2027-02-08",
+        "end": "2027-02-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
+        "start": "2027-03-28",
+        "end": "2027-03-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
+        "start": "2027-04-27",
+        "end": "2027-04-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-02",
+        "end": "2027-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
+        "start": "2027-05-16",
+        "end": "2027-05-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
+        "start": "2027-06-25",
+        "end": "2027-06-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
+        "start": "2027-08-15",
+        "end": "2027-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
+        "start": "2027-10-31",
+        "end": "2027-10-31",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
+        "start": "2027-12-26",
+        "end": "2027-12-26",
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "PN",
     "year": 2027,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
         "start": "2027-01-01",
         "end": "2027-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
         "start": "2027-01-02",
         "end": "2027-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
         "start": "2027-02-08",
         "end": "2027-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
         "start": "2027-03-28",
         "end": "2027-03-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
         "start": "2027-03-29",
         "end": "2027-03-29",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
         "start": "2027-04-27",
         "end": "2027-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
         "start": "2027-05-01",
         "end": "2027-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
         "start": "2027-05-02",
         "end": "2027-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
         "start": "2027-05-16",
         "end": "2027-05-16",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
         "start": "2027-06-25",
         "end": "2027-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
         "start": "2027-08-15",
         "end": "2027-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
         "start": "2027-10-31",
         "end": "2027-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
         "start": "2027-11-01",
         "end": "2027-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
         "start": "2027-12-25",
         "end": "2027-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
         "start": "2027-12-26",
         "end": "2027-12-26",
-        "type": "public"
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "PO",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-02",
+        "end": "2027-01-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
+        "start": "2027-02-08",
+        "end": "2027-02-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
+        "start": "2027-03-28",
+        "end": "2027-03-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
+        "start": "2027-04-27",
+        "end": "2027-04-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-02",
+        "end": "2027-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
+        "start": "2027-05-16",
+        "end": "2027-05-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
+        "start": "2027-06-25",
+        "end": "2027-06-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
+        "start": "2027-08-15",
+        "end": "2027-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
+        "start": "2027-10-31",
+        "end": "2027-10-31",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
+        "start": "2027-12-26",
+        "end": "2027-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "PS",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-02",
+        "end": "2027-01-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
+        "start": "2027-02-08",
+        "end": "2027-02-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
+        "start": "2027-03-28",
+        "end": "2027-03-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
+        "start": "2027-04-27",
+        "end": "2027-04-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-02",
+        "end": "2027-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
+        "start": "2027-05-16",
+        "end": "2027-05-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
+        "start": "2027-06-25",
+        "end": "2027-06-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
+        "start": "2027-08-15",
+        "end": "2027-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
+        "start": "2027-10-31",
+        "end": "2027-10-31",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
+        "start": "2027-12-26",
+        "end": "2027-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "SA",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-02",
+        "end": "2027-01-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
+        "start": "2027-02-08",
+        "end": "2027-02-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
+        "start": "2027-03-28",
+        "end": "2027-03-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
+        "start": "2027-04-27",
+        "end": "2027-04-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-02",
+        "end": "2027-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
+        "start": "2027-05-16",
+        "end": "2027-05-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
+        "start": "2027-06-25",
+        "end": "2027-06-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
+        "start": "2027-08-15",
+        "end": "2027-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
+        "start": "2027-10-31",
+        "end": "2027-10-31",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
+        "start": "2027-12-26",
+        "end": "2027-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "ZA",
+    "year": 2027,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Novo leto",
+          "pl": "Nowy Rok",
+          "en": "New Year",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "it": "Capodanno"
+        },
+        "start": "2027-01-02",
+        "end": "2027-01-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Prešernov dan",
+          "pl": "Dzień Prešerena",
+          "en": "Prešeren Day",
+          "de": "Prešeren-Tag",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren"
+        },
+        "start": "2027-02-08",
+        "end": "2027-02-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velika noč",
+          "pl": "Wielkanoc",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "it": "Pasqua"
+        },
+        "start": "2027-03-28",
+        "end": "2027-03-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "pl": "Poniedziałek Wielkanocny",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo"
+        },
+        "start": "2027-03-29",
+        "end": "2027-03-29",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "pl": "Dzień Oporu przeciw Okupantowi",
+          "en": "Day of Uprising Against Occupation",
+          "de": "Tag des Widerstands gegen die Besatzung",
+          "fr": "Jour de la résistance à l'occupation",
+          "it": "Giornata della resistenza contro l'occupatore"
+        },
+        "start": "2027-04-27",
+        "end": "2027-04-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "pl": "Święto Pracy",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "it": "Festa del lavoro"
+        },
+        "start": "2027-05-02",
+        "end": "2027-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Binkošti",
+          "pl": "Zielone Świątki",
+          "en": "Whit Sunday",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "it": "Pentecoste"
+        },
+        "start": "2027-05-16",
+        "end": "2027-05-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan državnosti",
+          "pl": "Dzień Państwowości",
+          "en": "Statehood Day",
+          "de": "Tag der Staatlichkeit",
+          "fr": "Fête nationale",
+          "it": "Festa della Repubblica slovena"
+        },
+        "start": "2027-06-25",
+        "end": "2027-06-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "pl": "Wniebowzięcie NMP",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "it": "Assunzione di Maria"
+        },
+        "start": "2027-08-15",
+        "end": "2027-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan reformacije",
+          "pl": "Dzień Reformacji",
+          "en": "Reformation Day",
+          "de": "Reformationstag",
+          "fr": "Jour de la Réforme",
+          "it": "Giorno della Riforma"
+        },
+        "start": "2027-10-31",
+        "end": "2027-10-31",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "pl": "Dzień Pamięci o Zmarłych",
+          "en": "Day of Remembrance of the Dead",
+          "de": "Totengedenktag",
+          "fr": "Jour du Souvenir des morts",
+          "it": "Giorno della commemorazione dei defunti"
+        },
+        "start": "2027-11-01",
+        "end": "2027-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Božič",
+          "pl": "Boże Narodzenie",
+          "en": "Christmas Day",
+          "de": "Weihnachtstag",
+          "fr": "Noël",
+          "it": "Natale"
+        },
+        "start": "2027-12-25",
+        "end": "2027-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "pl": "Dzień Niepodległości i Jedności",
+          "en": "Independence and Unity Day",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità"
+        },
+        "start": "2027-12-26",
+        "end": "2027-12-26",
+        "type": "public_holiday"
       }
     ]
   }

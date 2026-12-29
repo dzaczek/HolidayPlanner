@@ -523,24 +523,6 @@
       },
       {
         "name": {
-          "de": "Weihnachtsferien",
-          "en": "Christmas holidays"
-        },
-        "start": "2025-12-22",
-        "end": "2026-01-03",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Winterferien",
-          "en": "Winter holidays"
-        },
-        "start": "2026-02-09",
-        "end": "2026-02-14",
-        "type": "vacation"
-      },
-      {
-        "name": {
           "de": "Winterferien",
           "en": "Winter holidays"
         },
@@ -555,15 +537,6 @@
         },
         "start": "2026-03-30",
         "end": "2026-04-08",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Osterferien",
-          "en": "Easter holidays"
-        },
-        "start": "2026-03-30",
-        "end": "2026-04-10",
         "type": "vacation"
       },
       {
@@ -590,15 +563,6 @@
           "en": "Summer holidays"
         },
         "start": "2026-07-13",
-        "end": "2026-08-29",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Sommerferien",
-          "en": "Summer holidays"
-        },
-        "start": "2026-07-13",
         "end": "2026-08-22",
         "type": "vacation"
       },
@@ -608,15 +572,6 @@
           "en": "Autumn holidays"
         },
         "start": "2026-10-15",
-        "end": "2026-10-24",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Herbstferien",
-          "en": "Autumn holidays"
-        },
-        "start": "2026-10-19",
         "end": "2026-10-24",
         "type": "vacation"
       },
@@ -636,15 +591,6 @@
         },
         "start": "2026-11-27",
         "end": "2026-11-27",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Weihnachtsferien",
-          "en": "Christmas holidays"
-        },
-        "start": "2026-12-19",
-        "end": "2027-01-02",
         "type": "vacation"
       },
       {
@@ -889,24 +835,6 @@
         },
         "start": "2026-07-04",
         "end": "2026-08-15",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Sommerferien",
-          "en": "Summer holidays"
-        },
-        "start": "2026-07-04",
-        "end": "2026-08-08",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Herbstferien",
-          "en": "Autumn holidays"
-        },
-        "start": "2026-10-05",
-        "end": "2026-10-24",
         "type": "vacation"
       },
       {

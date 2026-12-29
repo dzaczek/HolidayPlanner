@@ -1,0 +1,79 @@
+[
+  {
+    "canton": "HR",
+    "year": 2028,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "hr": "Zimski odmor (prvi dio)",
+          "en": "Winter holidays (part 1)",
+          "de": "Winterferien (Teil 1)",
+          "fr": "Vacances d'hiver (1re partie)",
+          "it": "Vacanze invernali (1ª parte)",
+          "pl": "Ferie zimowe (część 1)"
+        },
+        "start": "2027-12-24",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "hr": "Zimski odmor (drugi dio)",
+          "en": "Winter holidays (part 2)",
+          "de": "Winterferien (Teil 2)",
+          "fr": "Vacances d'hiver (2e partie)",
+          "it": "Vacanze invernali (2ª parte)",
+          "pl": "Ferie zimowe (część 2)"
+        },
+        "start": "2028-02-19",
+        "end": "2028-02-27",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "hr": "Proljetni odmor",
+          "en": "Spring holidays",
+          "de": "Frühlingsferien",
+          "fr": "Vacances de printemps",
+          "it": "Vacanze di primavera",
+          "pl": "Ferie wiosenne"
+        },
+        "start": "2028-04-13",
+        "end": "2028-04-23",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "hr": "Ljetni odmor",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2028-06-17",
+        "end": "2028-09-03",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "hr": "Zimski odmor (prvi dio)",
+          "en": "Winter holidays (part 1)",
+          "de": "Winterferien (Teil 1)",
+          "fr": "Vacances d'hiver (1re partie)",
+          "it": "Vacanze invernali (1ª parte)",
+          "pl": "Ferie zimowe (część 1)"
+        },
+        "start": "2028-12-23",
+        "end": "2029-01-07",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  }
+]

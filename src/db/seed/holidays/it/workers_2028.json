@@ -1,0 +1,3437 @@
+[
+  {
+    "canton": "ABR",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "BAS",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "BZ",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì di Pentecoste",
+          "en": "Whit Monday",
+          "de": "Pfingstmontag",
+          "fr": "Lundi de Pentecôte",
+          "pl": "Poniedziałek Zielonych Świątek"
+        },
+        "start": "2028-06-05",
+        "end": "2028-06-05",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CAL",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "CAM",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "EMR",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "FVG",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "LAZ",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "LIG",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "LOM",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "MAR",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "MOL",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "PMN",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "PUG",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "SAR",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "SIC",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "TN",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "TOS",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "UMB",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "VDA",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "VEN",
+    "year": 2028,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "it": "Capodanno",
+          "en": "New Year's Day",
+          "de": "Neujahr",
+          "fr": "Jour de l'An",
+          "pl": "Nowy Rok"
+        },
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Epifania",
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "fr": "Épiphanie",
+          "pl": "Trzech Króli"
+        },
+        "start": "2028-01-06",
+        "end": "2028-01-06",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Pasqua",
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Dimanche de Pâques",
+          "pl": "Wielkanoc"
+        },
+        "start": "2028-04-16",
+        "end": "2028-04-16",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Lunedì dell'Angelo",
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2028-04-17",
+        "end": "2028-04-17",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Liberazione",
+          "en": "Liberation Day",
+          "de": "Tag der Befreiung",
+          "fr": "Fête de la Libération",
+          "pl": "Święto Wyzwolenia"
+        },
+        "start": "2028-04-25",
+        "end": "2028-04-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa del Lavoro",
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du Travail",
+          "pl": "Święto Pracy"
+        },
+        "start": "2028-05-01",
+        "end": "2028-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Festa della Repubblica",
+          "en": "Republic Day",
+          "de": "Tag der Republik",
+          "fr": "Fête de la République",
+          "pl": "Święto Republiki"
+        },
+        "start": "2028-06-02",
+        "end": "2028-06-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ferragosto (Assunzione)",
+          "en": "Assumption Day",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2028-08-15",
+        "end": "2028-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "San Francesco d'Assisi",
+          "en": "St Francis of Assisi",
+          "de": "Heiliger Franz von Assisi",
+          "fr": "Saint François d'Assise",
+          "pl": "Św. Franciszka z Asyżu"
+        },
+        "start": "2028-10-04",
+        "end": "2028-10-04",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Ognissanti",
+          "en": "All Saints' Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2028-11-01",
+        "end": "2028-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Immacolata Concezione",
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception",
+          "pl": "Niepokalane Poczęcie NMP"
+        },
+        "start": "2028-12-08",
+        "end": "2028-12-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Natale",
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2028-12-25",
+        "end": "2028-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "it": "Santo Stefano",
+          "en": "St Stephen's Day",
+          "de": "Stefanstag",
+          "fr": "Saint-Étienne",
+          "pl": "Św. Szczepana (drugi dzień świąt)"
+        },
+        "start": "2028-12-26",
+        "end": "2028-12-26",
+        "type": "public_holiday"
+      }
+    ]
+  }
+]

@@ -2,1152 +2,2626 @@
   {
     "canton": "OS",
     "year": 2034,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-01",
         "end": "2034-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-02",
         "end": "2034-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
         "start": "2034-02-08",
         "end": "2034-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
         "start": "2034-04-09",
         "end": "2034-04-09",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
         "start": "2034-04-10",
         "end": "2034-04-10",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
         "start": "2034-04-27",
         "end": "2034-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-01",
         "end": "2034-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-02",
         "end": "2034-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
         "start": "2034-05-28",
         "end": "2034-05-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
         "start": "2034-06-25",
         "end": "2034-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
         "start": "2034-08-15",
         "end": "2034-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
         "start": "2034-10-31",
         "end": "2034-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
         "start": "2034-11-01",
         "end": "2034-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
         "start": "2034-12-25",
         "end": "2034-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
         "start": "2034-12-26",
         "end": "2034-12-26",
-        "type": "public"
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "GO",
     "year": 2034,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-01",
         "end": "2034-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-02",
         "end": "2034-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
         "start": "2034-02-08",
         "end": "2034-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
         "start": "2034-04-09",
         "end": "2034-04-09",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
         "start": "2034-04-10",
         "end": "2034-04-10",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
         "start": "2034-04-27",
         "end": "2034-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-01",
         "end": "2034-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-02",
         "end": "2034-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
         "start": "2034-05-28",
         "end": "2034-05-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
         "start": "2034-06-25",
         "end": "2034-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
         "start": "2034-08-15",
         "end": "2034-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
         "start": "2034-10-31",
         "end": "2034-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
         "start": "2034-11-01",
         "end": "2034-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
         "start": "2034-12-25",
         "end": "2034-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
         "start": "2034-12-26",
         "end": "2034-12-26",
-        "type": "public"
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "PD",
     "year": 2034,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-01",
         "end": "2034-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-02",
         "end": "2034-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
         "start": "2034-02-08",
         "end": "2034-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
         "start": "2034-04-09",
         "end": "2034-04-09",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
         "start": "2034-04-10",
         "end": "2034-04-10",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
         "start": "2034-04-27",
         "end": "2034-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-01",
         "end": "2034-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-02",
         "end": "2034-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
         "start": "2034-05-28",
         "end": "2034-05-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
         "start": "2034-06-25",
         "end": "2034-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
         "start": "2034-08-15",
         "end": "2034-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
         "start": "2034-10-31",
         "end": "2034-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
         "start": "2034-11-01",
         "end": "2034-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
         "start": "2034-12-25",
         "end": "2034-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
         "start": "2034-12-26",
         "end": "2034-12-26",
-        "type": "public"
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "SA",
     "year": 2034,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-01",
         "end": "2034-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-02",
         "end": "2034-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
         "start": "2034-02-08",
         "end": "2034-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
         "start": "2034-04-09",
         "end": "2034-04-09",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
         "start": "2034-04-10",
         "end": "2034-04-10",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
         "start": "2034-04-27",
         "end": "2034-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-01",
         "end": "2034-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-02",
         "end": "2034-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
         "start": "2034-05-28",
         "end": "2034-05-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
         "start": "2034-06-25",
         "end": "2034-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
         "start": "2034-08-15",
         "end": "2034-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
         "start": "2034-10-31",
         "end": "2034-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
         "start": "2034-11-01",
         "end": "2034-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
         "start": "2034-12-25",
         "end": "2034-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
         "start": "2034-12-26",
         "end": "2034-12-26",
-        "type": "public"
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "KO",
     "year": 2034,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-01",
         "end": "2034-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-02",
         "end": "2034-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
         "start": "2034-02-08",
         "end": "2034-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
         "start": "2034-04-09",
         "end": "2034-04-09",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
         "start": "2034-04-10",
         "end": "2034-04-10",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
         "start": "2034-04-27",
         "end": "2034-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-01",
         "end": "2034-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-02",
         "end": "2034-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
         "start": "2034-05-28",
         "end": "2034-05-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
         "start": "2034-06-25",
         "end": "2034-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
         "start": "2034-08-15",
         "end": "2034-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
         "start": "2034-10-31",
         "end": "2034-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
         "start": "2034-11-01",
         "end": "2034-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
         "start": "2034-12-25",
         "end": "2034-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
         "start": "2034-12-26",
         "end": "2034-12-26",
-        "type": "public"
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "PO",
     "year": 2034,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-01",
         "end": "2034-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-02",
         "end": "2034-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
         "start": "2034-02-08",
         "end": "2034-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
         "start": "2034-04-09",
         "end": "2034-04-09",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
         "start": "2034-04-10",
         "end": "2034-04-10",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
         "start": "2034-04-27",
         "end": "2034-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-01",
         "end": "2034-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-02",
         "end": "2034-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
         "start": "2034-05-28",
         "end": "2034-05-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
         "start": "2034-06-25",
         "end": "2034-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
         "start": "2034-08-15",
         "end": "2034-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
         "start": "2034-10-31",
         "end": "2034-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
         "start": "2034-11-01",
         "end": "2034-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
         "start": "2034-12-25",
         "end": "2034-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
         "start": "2034-12-26",
         "end": "2034-12-26",
-        "type": "public"
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "ZA",
     "year": 2034,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-01",
         "end": "2034-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-02",
         "end": "2034-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
         "start": "2034-02-08",
         "end": "2034-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
         "start": "2034-04-09",
         "end": "2034-04-09",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
         "start": "2034-04-10",
         "end": "2034-04-10",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
         "start": "2034-04-27",
         "end": "2034-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-01",
         "end": "2034-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-02",
         "end": "2034-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
         "start": "2034-05-28",
         "end": "2034-05-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
         "start": "2034-06-25",
         "end": "2034-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
         "start": "2034-08-15",
         "end": "2034-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
         "start": "2034-10-31",
         "end": "2034-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
         "start": "2034-11-01",
         "end": "2034-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
         "start": "2034-12-25",
         "end": "2034-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
         "start": "2034-12-26",
         "end": "2034-12-26",
-        "type": "public"
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "PS",
     "year": 2034,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-01",
         "end": "2034-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-02",
         "end": "2034-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
         "start": "2034-02-08",
         "end": "2034-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
         "start": "2034-04-09",
         "end": "2034-04-09",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
         "start": "2034-04-10",
         "end": "2034-04-10",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
         "start": "2034-04-27",
         "end": "2034-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-01",
         "end": "2034-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-02",
         "end": "2034-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
         "start": "2034-05-28",
         "end": "2034-05-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
         "start": "2034-06-25",
         "end": "2034-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
         "start": "2034-08-15",
         "end": "2034-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
         "start": "2034-10-31",
         "end": "2034-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
         "start": "2034-11-01",
         "end": "2034-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
         "start": "2034-12-25",
         "end": "2034-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
         "start": "2034-12-26",
         "end": "2034-12-26",
-        "type": "public"
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "JV",
     "year": 2034,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-01",
         "end": "2034-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-02",
         "end": "2034-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
         "start": "2034-02-08",
         "end": "2034-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
         "start": "2034-04-09",
         "end": "2034-04-09",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
         "start": "2034-04-10",
         "end": "2034-04-10",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
         "start": "2034-04-27",
         "end": "2034-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-01",
         "end": "2034-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-02",
         "end": "2034-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
         "start": "2034-05-28",
         "end": "2034-05-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
         "start": "2034-06-25",
         "end": "2034-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
         "start": "2034-08-15",
         "end": "2034-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
         "start": "2034-10-31",
         "end": "2034-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
         "start": "2034-11-01",
         "end": "2034-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
         "start": "2034-12-25",
         "end": "2034-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
         "start": "2034-12-26",
         "end": "2034-12-26",
-        "type": "public"
+        "type": "public_holiday"
+      }
+    ]
+  },
+  {
+    "canton": "JV-W",
+    "year": 2034,
+    "category": "worker",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2034-01-01",
+        "end": "2034-01-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
+        "start": "2034-01-02",
+        "end": "2034-01-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
+        "start": "2034-02-08",
+        "end": "2034-02-08",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
+        "start": "2034-04-09",
+        "end": "2034-04-09",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
+        "start": "2034-04-10",
+        "end": "2034-04-10",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
+        "start": "2034-04-27",
+        "end": "2034-04-27",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2034-05-01",
+        "end": "2034-05-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
+        "start": "2034-05-02",
+        "end": "2034-05-02",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
+        "start": "2034-05-28",
+        "end": "2034-05-28",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
+        "start": "2034-06-25",
+        "end": "2034-06-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
+        "start": "2034-08-15",
+        "end": "2034-08-15",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
+        "start": "2034-10-31",
+        "end": "2034-10-31",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
+        "start": "2034-11-01",
+        "end": "2034-11-01",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
+        "start": "2034-12-25",
+        "end": "2034-12-25",
+        "type": "public_holiday"
+      },
+      {
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
+        "start": "2034-12-26",
+        "end": "2034-12-26",
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "GR",
     "year": 2034,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-01",
         "end": "2034-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-02",
         "end": "2034-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
         "start": "2034-02-08",
         "end": "2034-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
         "start": "2034-04-09",
         "end": "2034-04-09",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
         "start": "2034-04-10",
         "end": "2034-04-10",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
         "start": "2034-04-27",
         "end": "2034-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-01",
         "end": "2034-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-02",
         "end": "2034-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
         "start": "2034-05-28",
         "end": "2034-05-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
         "start": "2034-06-25",
         "end": "2034-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
         "start": "2034-08-15",
         "end": "2034-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
         "start": "2034-10-31",
         "end": "2034-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
         "start": "2034-11-01",
         "end": "2034-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
         "start": "2034-12-25",
         "end": "2034-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
         "start": "2034-12-26",
         "end": "2034-12-26",
-        "type": "public"
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "OK",
     "year": 2034,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-01",
         "end": "2034-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-02",
         "end": "2034-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
         "start": "2034-02-08",
         "end": "2034-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
         "start": "2034-04-09",
         "end": "2034-04-09",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
         "start": "2034-04-10",
         "end": "2034-04-10",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
         "start": "2034-04-27",
         "end": "2034-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-01",
         "end": "2034-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-02",
         "end": "2034-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
         "start": "2034-05-28",
         "end": "2034-05-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
         "start": "2034-06-25",
         "end": "2034-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
         "start": "2034-08-15",
         "end": "2034-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
         "start": "2034-10-31",
         "end": "2034-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
         "start": "2034-11-01",
         "end": "2034-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
         "start": "2034-12-25",
         "end": "2034-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
         "start": "2034-12-26",
         "end": "2034-12-26",
-        "type": "public"
+        "type": "public_holiday"
       }
     ]
   },
   {
     "canton": "PN",
     "year": 2034,
+    "category": "worker",
     "holidays": [
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-01",
         "end": "2034-01-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Novo leto",
+        "name": {
+          "sl": "Novo leto",
+          "de": "Neujahr",
+          "en": "New Year's Day",
+          "fr": "Nouvel An",
+          "it": "Capodanno",
+          "pl": "Nowy Rok"
+        },
         "start": "2034-01-02",
         "end": "2034-01-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Prešernov dan",
+        "name": {
+          "sl": "Prešernov dan",
+          "de": "Prešeren-Tag",
+          "en": "Prešeren Day",
+          "fr": "Journée Prešeren",
+          "it": "Giornata di Prešeren",
+          "pl": "Dzień Prešerena"
+        },
         "start": "2034-02-08",
         "end": "2034-02-08",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velika noč",
+        "name": {
+          "sl": "Velika noč",
+          "de": "Ostersonntag",
+          "en": "Easter Sunday",
+          "fr": "Pâques",
+          "it": "Pasqua",
+          "pl": "Wielkanoc"
+        },
         "start": "2034-04-09",
         "end": "2034-04-09",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Velikonočni ponedeljek",
+        "name": {
+          "sl": "Velikonočni ponedeljek",
+          "de": "Ostermontag",
+          "en": "Easter Monday",
+          "fr": "Lundi de Pâques",
+          "it": "Lunedì dell'Angelo",
+          "pl": "Poniedziałek Wielkanocny"
+        },
         "start": "2034-04-10",
         "end": "2034-04-10",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan upora proti okupatorju",
+        "name": {
+          "sl": "Dan upora proti okupatorju",
+          "de": "Tag des Widerstands",
+          "en": "Resistance Day",
+          "fr": "Jour de la Résistance",
+          "it": "Giornata della Resistenza",
+          "pl": "Dzień Oporu"
+        },
         "start": "2034-04-27",
         "end": "2034-04-27",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-01",
         "end": "2034-05-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Praznik dela",
+        "name": {
+          "sl": "Praznik dela",
+          "de": "Tag der Arbeit",
+          "en": "Labour Day",
+          "fr": "Fête du Travail",
+          "it": "Festa del Lavoro",
+          "pl": "Święto Pracy"
+        },
         "start": "2034-05-02",
         "end": "2034-05-02",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Binkošti",
+        "name": {
+          "sl": "Binkošti",
+          "de": "Pfingstsonntag",
+          "en": "Whit Sunday",
+          "fr": "Pentecôte",
+          "it": "Pentecoste",
+          "pl": "Zielone Świątki"
+        },
         "start": "2034-05-28",
         "end": "2034-05-28",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan državnosti",
+        "name": {
+          "sl": "Dan državnosti",
+          "de": "Tag der Staatlichkeit",
+          "en": "Statehood Day",
+          "fr": "Fête nationale",
+          "it": "Festa della Statualità",
+          "pl": "Dzień Państwowości"
+        },
         "start": "2034-06-25",
         "end": "2034-06-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Marijino vnebovzetje",
+        "name": {
+          "sl": "Marijino vnebovzetje",
+          "de": "Mariä Himmelfahrt",
+          "en": "Assumption Day",
+          "fr": "Assomption",
+          "it": "Assunzione",
+          "pl": "Wniebowzięcie NMP"
+        },
         "start": "2034-08-15",
         "end": "2034-08-15",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan reformacije",
+        "name": {
+          "sl": "Dan reformacije",
+          "de": "Reformationstag",
+          "en": "Reformation Day",
+          "fr": "Jour de la Réforme",
+          "it": "Festa della Riforma",
+          "pl": "Dzień Reformacji"
+        },
         "start": "2034-10-31",
         "end": "2034-10-31",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan spomina na mrtve",
+        "name": {
+          "sl": "Dan spomina na mrtve",
+          "de": "Allerheiligen",
+          "en": "All Saints' Day",
+          "fr": "Toussaint",
+          "it": "Ognissanti",
+          "pl": "Wszystkich Świętych"
+        },
         "start": "2034-11-01",
         "end": "2034-11-01",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Božič",
+        "name": {
+          "sl": "Božič",
+          "de": "Weihnachtstag",
+          "en": "Christmas Day",
+          "fr": "Noël",
+          "it": "Natale",
+          "pl": "Boże Narodzenie"
+        },
         "start": "2034-12-25",
         "end": "2034-12-25",
-        "type": "public"
+        "type": "public_holiday"
       },
       {
-        "name": "Dan samostojnosti in enotnosti",
+        "name": {
+          "sl": "Dan samostojnosti in enotnosti",
+          "de": "Tag der Unabhängigkeit und Einheit",
+          "en": "Independence and Unity Day",
+          "fr": "Jour de l'indépendance et de l'unité",
+          "it": "Giornata dell'indipendenza e dell'unità",
+          "pl": "Dzień Niepodległości i Jedności"
+        },
         "start": "2034-12-26",
         "end": "2034-12-26",
-        "type": "public"
+        "type": "public_holiday"
       }
     ]
   }

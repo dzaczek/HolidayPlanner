@@ -97,6 +97,11 @@ def convert_to_hcp_format(api_data, year):
         if not subdivisions:
             continue
 
+        # One calendar per state: skip the North Sea islands (SH) and vocational schools (MV)
+        groups = [g["code"] for g in entry.get("groups") or []]
+        if "Exception" in (entry.get("tags") or []) or (groups and not any(g.endswith("-ABS") for g in groups)):
+            continue
+
         de_name = entry["name"][0]["text"] if entry.get("name") else "?"
         en_name = translate_name(de_name)
 

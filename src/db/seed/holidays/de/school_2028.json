@@ -523,38 +523,11 @@
       },
       {
         "name": {
-          "de": "Winterferien",
-          "en": "Winter holidays"
-        },
-        "start": "2028-02-05",
-        "end": "2028-02-12",
-        "type": "vacation"
-      },
-      {
-        "name": {
           "de": "Schulfrei",
           "en": "Schulfrei"
         },
         "start": "2028-02-18",
         "end": "2028-02-18",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Zusätzlicher Ferientag",
-          "en": "Additional holiday"
-        },
-        "start": "2028-03-09",
-        "end": "2028-03-09",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Zusätzlicher Ferientag",
-          "en": "Additional holiday"
-        },
-        "start": "2028-03-10",
-        "end": "2028-03-10",
         "type": "vacation"
       },
       {
@@ -595,24 +568,6 @@
       },
       {
         "name": {
-          "de": "Sommerferien",
-          "en": "Summer holidays"
-        },
-        "start": "2028-07-17",
-        "end": "2028-09-02",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Zusätzlicher Ferientag",
-          "en": "Additional holiday"
-        },
-        "start": "2028-10-02",
-        "end": "2028-10-02",
-        "type": "vacation"
-      },
-      {
-        "name": {
           "de": "Zusätzlicher Ferientag",
           "en": "Additional holiday"
         },
@@ -636,15 +591,6 @@
         },
         "start": "2028-10-30",
         "end": "2028-10-30",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Weihnachtsferien",
-          "en": "Christmas holidays"
-        },
-        "start": "2028-12-21",
-        "end": "2029-01-02",
         "type": "vacation"
       },
       {
@@ -889,24 +835,6 @@
         },
         "start": "2028-06-24",
         "end": "2028-08-04",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Sommerferien",
-          "en": "Summer holidays"
-        },
-        "start": "2028-06-24",
-        "end": "2028-07-28",
-        "type": "vacation"
-      },
-      {
-        "name": {
-          "de": "Herbstferien",
-          "en": "Autumn holidays"
-        },
-        "start": "2028-10-09",
-        "end": "2028-10-30",
         "type": "vacation"
       },
       {

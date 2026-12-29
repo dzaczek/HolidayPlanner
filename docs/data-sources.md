@@ -8,8 +8,9 @@ All holiday data is derived from official government and institutional sources. 
 |--------|------|-----|----------|
 | **EDK/CDIP Schulferien 2026** | PDF | [edudoc.ch/record/235166/files/Schulferien_2026.pdf](https://edudoc.ch/record/235166/files/Schulferien_2026.pdf) | School holidays for all 26 cantons (2026) |
 | **EDK/CDIP Schulferien 2027** | PDF | [edudoc.ch/record/240657/files/Schulferien_2027.pdf](https://edudoc.ch/record/240657/files/Schulferien_2027.pdf) | School holidays for all 26 cantons (2027) |
+| **EDK/CDIP Schulferien 2028** | PDF | [edudoc.ch/record/245186/files/Schulferien_2028.pdf](https://edudoc.ch/record/245186/files/Schulferien_2028.pdf) | School holidays 2028 (the PDF is marked "provisorisch") |
 | **Kantonal-einheitlicher Ferienplan (BKS)** | PDF | [schulen-aargau.ch/.../bksvs-kantonal-einheitlicher-ferienplan.pdf](https://www.schulen-aargau.ch/media/schulen-aargau/schulorganisation/ressourcen-planung/stunden-ferienplanung/bksvs-kantonal-einheitlicher-ferienplan.pdf) | School holidays for canton Aargau (AG), from the Erziehungsrat Ferienplan |
-| **Kantonale Feiertage** | PDF | [bj.admin.ch/dam/bj/de/data/publiservice/service/zivilprozessrecht/kant-feiertage.pdf](https://www.bj.admin.ch/dam/bj/de/data/publiservice/service/zivilprozessrecht/kant-feiertage.pdf) | Official public holidays per canton (fixed + moveable dates) |
+| **Kantonale Feiertage (SECO)** | PDF | [seco.admin.ch, Anhang Feiertage Schweiz](https://www.seco.admin.ch/dam/de/sd-web/x5LtHPJdNis5/Anhang-Feiertage-Schweiz-Auszug-ArG-ArGV1-5-SECO-SB-2024-DE.pdf) | Cantonal public holidays equated with Sundays (Art. 20a ArG). The former BJ list `kant-feiertage.pdf` is offline |
 | **Universität Zürich Semesterdaten** | Web | [uzh.ch/de/studies/dates](https://www.uzh.ch/de/studies/dates.html) | University semester breaks (students.json) |
 | **swisstopo PLZ/Ortschaften** | Data | [data.geo.admin.ch/ch.swisstopo-vd.ortschaftenverzeichnis_plz](https://data.geo.admin.ch/ch.swisstopo-vd.ortschaftenverzeichnis_plz/) | Municipality database (2123 Gemeinden with BFS number, canton, PLZ, language) |
 
@@ -32,9 +33,26 @@ All sources below are free, require no API key, and have been verified as workin
 | Source | Type | URL | Used for |
 |--------|------|-----|----------|
 | **Service-Public.fr** | Web | [service-public.fr/particuliers/vosdroits/F2405](https://www.service-public.fr/particuliers/vosdroits/F2405) | Public holidays (Jours fériés) |
+| **data.education.gouv.fr** | JSON API | [fr-en-calendrier-scolaire](https://data.education.gouv.fr/explore/dataset/fr-en-calendrier-scolaire/) | School holidays per zone, read by `scripts/fetch-fr-school.js` |
 | **Education.gouv.fr** | Web | [education.gouv.fr/calendrier-scolaire](https://www.education.gouv.fr/calendrier-scolaire) | School holidays per zone (Zone A, B, C) |
 
-Source files in the repository:
+#### Poland, Slovenia, Spain, Portugal, Italy, Croatia, Serbia (2026–2028)
+
+These countries have no reliable API with all regions, so their calendars are kept in
+`tools/calendars/<country>.json`. Every period has its own `source` URL and a `status`:
+
+- `official` — published by the ministry or region, or fixed by law
+- `estimated` — not published yet, derived from the usual pattern. The app marks it "provisional"
+
+`tools/build_calendars.py` validates these files and writes `workers_YYYY.json` and `school_YYYY.json`.
+Known gaps and conflicts between sources are listed under `notes` in each file.
+Municipal and local holidays (ES, PT, IT) are not included.
+
+Places in ES, PT, IT, HR and RS come from [GeoNames](https://www.geonames.org/) (CC BY 4.0), see
+`tools/fetch_geonames_places.py`: all Portuguese concelhos, places over 10 000 inhabitants in ES and IT,
+and over 5 000 in HR and RS. For a smaller town, pick a larger one in the same region.
+
+Source files (not in the repository, download them from the links above):
 ```
 datasource/
 ├── Schulferien_2026.pdf                        # EDK/CDIP school holidays 2026
@@ -45,11 +63,12 @@ datasource/
 
 ### Swiss Cantons (26 cantons, 2025-2035)
 
-Public holidays are computed dynamically (Easter algorithm + fixed dates) and stored as `workers_YYYY.json`. The source table is parsed from `datasource/kant-feiertage.pdf` (Bundesamt für Justiz).
+Public holidays for CH, DE and FR are generated with the Python `holidays` library plus the additions listed in `scripts/gen_workers.py` (cantons FR, SO, GR and Alsace-Moselle).
 
 Generation:
 ```bash
-python3 tools/parse_feiertage.py --years 2025 2026 2027 2028 2029 2030
+pip install holidays python-dateutil
+python3 scripts/gen_workers.py
 ```
 
 ### School Holidays
@@ -57,12 +76,21 @@ python3 tools/parse_feiertage.py --years 2025 2026 2027 2028 2029 2030
 Parsed from official EDK/CDIP PDFs (`datasource/Schulferien_YYYY.pdf`). Canton AG uses data from the official Erziehungsrat Ferienplan (`datasource/bksvs-kantonal-einheitlicher-ferienplan.pdf`).
 
 ```bash
-python3 tools/parse_schulferien.py Schulferien_2026.pdf Schulferien_2027.pdf
+pip install pdfplumber
+python3 tools/parse_schulferien.py Schulferien_2026.pdf Schulferien_2027.pdf Schulferien_2028.pdf
+python3 tools/fetch_de_schulferien.py --years 2026 2027 2028   # DE
+node scripts/fetch-fr-school.js 2026 2027 2028                 # FR
+python3 tools/build_calendars.py                               # all other countries
 ```
+
+Parse consecutive years together: the Christmas break is carried over into the next year's file.
+Bilingual cantons (BE, VS) have a second entry with `"language": "fr"`, used for French-speaking municipalities.
 
 ### Universities
 
 Student holiday data is available per university. Users select their university by name in the municipality field.
+
+Swiss and German universities for 2027 and 2028 are kept with their sources in `tools/calendars/students.json` and written by `python3 tools/build_calendars.py students`. The spring and summer breaks are the official lecture-free periods, so exams can fall into them.
 
 #### Switzerland (20 universities)
 
@@ -129,7 +157,7 @@ src/db/seed/holidays/de/
 
 ### Adding a New Year (existing country)
 
-1. Generate worker holidays: `python3 tools/parse_feiertage.py --years 2036`
+1. Generate worker holidays: extend the year range in `scripts/gen_workers.py` and run it
 2. Parse school holidays: `python3 tools/parse_schulferien.py Schulferien_2036.pdf`
 3. Bump `SEED_VERSION` in `src/db/store.js`
 4. Build and deploy
@@ -189,6 +217,7 @@ Holiday files follow the schema in `src/db/seed/holidays/_schema.json`. Each fil
 ```
 
 - **`canton`** — must match the region code used in `gemeinden.json`
+- **`provisional`** — optional, `true` when the dates are estimated
 - **`type`** — one of: `public_holiday`, `vacation`, `bridge_day`
 - **`name`** — multilingual object; at minimum provide `de` and `en`
 
@@ -231,7 +260,7 @@ If you want public holidays to work for years without seed data, add the country
 #### Step 6: Finalize
 
 1. Bump `SEED_VERSION` in `src/db/store.js`
-2. Bump the matching version in `seedDatabase()` in `src/db/seed/loader.js`
+2. Run `npm test`
 3. `npm run build` and deploy
 
 The autocomplete in the person modal will automatically show the new municipalities as `Name (Region, Country) — PLZ`.

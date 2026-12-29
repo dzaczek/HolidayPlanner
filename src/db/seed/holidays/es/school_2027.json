@@ -1,0 +1,1290 @@
+[
+  {
+    "canton": "AN",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-07",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-20",
+        "end": "2027-03-28",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-23",
+        "end": "2027-09-09",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "AR",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-06",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-25",
+        "end": "2027-04-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-19",
+        "end": "2027-09-07",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "AS",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Carnaval",
+          "en": "Carnival break",
+          "de": "Karnevalsferien",
+          "fr": "Vacances de Carnaval",
+          "it": "Vacanze di Carnevale",
+          "pl": "Ferie karnawałowe"
+        },
+        "start": "2027-02-06",
+        "end": "2027-02-09",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-20",
+        "end": "2027-03-28",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Descanso de mayo",
+          "en": "May break",
+          "de": "Maiferien",
+          "fr": "Vacances de mai",
+          "it": "Vacanze di maggio",
+          "pl": "Przerwa majowa"
+        },
+        "start": "2027-04-30",
+        "end": "2027-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-24",
+        "end": "2027-09-08",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "CB",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Descanso de febrero",
+          "en": "February break",
+          "de": "Februarferien",
+          "fr": "Vacances de février",
+          "it": "Vacanze di febbraio",
+          "pl": "Przerwa lutowa"
+        },
+        "start": "2027-02-10",
+        "end": "2027-02-14",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-20",
+        "end": "2027-03-28",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Descanso de mayo",
+          "en": "May break",
+          "de": "Maiferien",
+          "fr": "Vacances de mai",
+          "it": "Vacanze di maggio",
+          "pl": "Przerwa majowa"
+        },
+        "start": "2027-05-01",
+        "end": "2027-05-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-24",
+        "end": "2027-09-07",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Descanso de otoño",
+          "en": "Autumn break",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Przerwa jesienna"
+        },
+        "start": "2027-10-30",
+        "end": "2027-11-07",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "CE",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-20",
+        "end": "2027-04-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-24",
+        "end": "2027-09-07",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "CL",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Carnaval",
+          "en": "Carnival break",
+          "de": "Karnevalsferien",
+          "fr": "Vacances de Carnaval",
+          "it": "Vacanze di Carnevale",
+          "pl": "Ferie karnawałowe"
+        },
+        "start": "2027-02-06",
+        "end": "2027-02-09",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-20",
+        "end": "2027-03-30",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-25",
+        "end": "2027-09-08",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "CM",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Carnaval",
+          "en": "Carnival break",
+          "de": "Karnevalsferien",
+          "fr": "Vacances de Carnaval",
+          "it": "Vacanze di Carnevale",
+          "pl": "Ferie karnawałowe"
+        },
+        "start": "2027-02-06",
+        "end": "2027-02-09",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-20",
+        "end": "2027-03-29",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-23",
+        "end": "2027-09-07",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "CN",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-20",
+        "end": "2027-03-28",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-23",
+        "end": "2027-09-08",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "CT",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-22",
+        "end": "2027-01-07",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-20",
+        "end": "2027-03-29",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-22",
+        "end": "2027-09-07",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-22",
+        "end": "2028-01-09",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "EX",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-07",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Carnaval",
+          "en": "Carnival break",
+          "de": "Karnevalsferien",
+          "fr": "Vacances de Carnaval",
+          "it": "Vacanze di Carnevale",
+          "pl": "Ferie karnawałowe"
+        },
+        "start": "2027-02-06",
+        "end": "2027-02-09",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-20",
+        "end": "2027-03-29",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-19",
+        "end": "2027-09-09",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "GA",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-22",
+        "end": "2027-01-07",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Carnaval",
+          "en": "Carnival break",
+          "de": "Karnevalsferien",
+          "fr": "Vacances de Carnaval",
+          "it": "Vacanze di Carnevale",
+          "pl": "Ferie karnawałowe"
+        },
+        "start": "2027-02-06",
+        "end": "2027-02-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-19",
+        "end": "2027-03-29",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-22",
+        "end": "2027-09-08",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-22",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "IB",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-06",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-25",
+        "end": "2027-04-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-19",
+        "end": "2027-09-09",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "MC",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-06",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-19",
+        "end": "2027-03-29",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-23",
+        "end": "2027-09-07",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "MD",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Descanso de febrero",
+          "en": "February break",
+          "de": "Februarferien",
+          "fr": "Vacances de février",
+          "it": "Vacanze di febbraio",
+          "pl": "Przerwa lutowa"
+        },
+        "start": "2027-02-12",
+        "end": "2027-02-15",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-19",
+        "end": "2027-03-29",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-19",
+        "end": "2027-09-06",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "ML",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-20",
+        "end": "2027-04-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-24",
+        "end": "2027-09-08",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "NC",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-10",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-25",
+        "end": "2027-04-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-23",
+        "end": "2027-09-05",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "PV",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-06",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-25",
+        "end": "2027-03-29",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-19",
+        "end": "2027-09-06",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-24",
+        "end": "2028-01-06",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "RI",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-23",
+        "end": "2027-01-06",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-25",
+        "end": "2027-04-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-23",
+        "end": "2027-09-08",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-23",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "canton": "VC",
+    "year": 2027,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2026-12-22",
+        "end": "2027-01-06",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Semana Santa",
+          "en": "Easter holidays",
+          "de": "Osterferien",
+          "fr": "Vacances de Pâques",
+          "it": "Vacanze di Pasqua",
+          "pl": "Ferie wielkanocne"
+        },
+        "start": "2027-03-25",
+        "end": "2027-04-05",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "es": "Vacaciones de verano",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2027-06-19",
+        "end": "2027-09-08",
+        "type": "vacation",
+        "provisional": true
+      },
+      {
+        "name": {
+          "es": "Vacaciones de Navidad",
+          "en": "Christmas holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale",
+          "pl": "Ferie bożonarodzeniowe"
+        },
+        "start": "2027-12-22",
+        "end": "2028-01-09",
+        "type": "vacation",
+        "provisional": true
+      }
+    ]
+  }
+]

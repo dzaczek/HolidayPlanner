@@ -1,433 +1,1106 @@
 [
   {
-    "canton": "OS",
-    "year": 2026,
-    "holidays": [
-      {
-        "name": "Zimske počitnice",
-        "start": "2026-02-16",
-        "end": "2026-02-20",
-        "type": "school"
-      },
-      {
-        "name": "Prvomajske počitnice",
-        "start": "2026-04-27",
-        "end": "2026-05-01",
-        "type": "school"
-      },
-      {
-        "name": "Poletne počitnice",
-        "start": "2026-06-26",
-        "end": "2026-08-31",
-        "type": "school"
-      },
-      {
-        "name": "Jesenske počitnice",
-        "start": "2026-10-26",
-        "end": "2026-10-30",
-        "type": "school"
-      },
-      {
-        "name": "Novoletne počitnice",
-        "start": "2026-12-21",
-        "end": "2027-01-01",
-        "type": "school"
-      }
-    ]
-  },
-  {
     "canton": "GO",
     "year": 2026,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
-        "start": "2026-02-16",
-        "end": "2026-02-20",
-        "type": "school"
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
       },
       {
-        "name": "Prvomajske počitnice",
-        "start": "2026-04-27",
-        "end": "2026-05-01",
-        "type": "school"
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-14",
+        "end": "2026-02-22",
+        "type": "vacation"
       },
       {
-        "name": "Poletne počitnice",
-        "start": "2026-06-26",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
         "end": "2026-08-31",
-        "type": "school"
+        "type": "vacation"
       },
       {
-        "name": "Jesenske počitnice",
-        "start": "2026-10-26",
-        "end": "2026-10-30",
-        "type": "school"
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
       },
       {
-        "name": "Novoletne počitnice",
-        "start": "2026-12-21",
-        "end": "2027-01-01",
-        "type": "school"
-      }
-    ]
-  },
-  {
-    "canton": "PD",
-    "year": 2026,
-    "holidays": [
-      {
-        "name": "Zimske počitnice",
-        "start": "2026-02-23",
-        "end": "2026-02-27",
-        "type": "school"
-      },
-      {
-        "name": "Prvomajske počitnice",
-        "start": "2026-04-27",
-        "end": "2026-05-01",
-        "type": "school"
-      },
-      {
-        "name": "Poletne počitnice",
-        "start": "2026-06-26",
-        "end": "2026-08-31",
-        "type": "school"
-      },
-      {
-        "name": "Jesenske počitnice",
-        "start": "2026-10-26",
-        "end": "2026-10-30",
-        "type": "school"
-      },
-      {
-        "name": "Novoletne počitnice",
-        "start": "2026-12-21",
-        "end": "2027-01-01",
-        "type": "school"
-      }
-    ]
-  },
-  {
-    "canton": "SA",
-    "year": 2026,
-    "holidays": [
-      {
-        "name": "Zimske počitnice",
-        "start": "2026-02-23",
-        "end": "2026-02-27",
-        "type": "school"
-      },
-      {
-        "name": "Prvomajske počitnice",
-        "start": "2026-04-27",
-        "end": "2026-05-01",
-        "type": "school"
-      },
-      {
-        "name": "Poletne počitnice",
-        "start": "2026-06-26",
-        "end": "2026-08-31",
-        "type": "school"
-      },
-      {
-        "name": "Jesenske počitnice",
-        "start": "2026-10-26",
-        "end": "2026-10-30",
-        "type": "school"
-      },
-      {
-        "name": "Novoletne počitnice",
-        "start": "2026-12-21",
-        "end": "2027-01-01",
-        "type": "school"
-      }
-    ]
-  },
-  {
-    "canton": "KO",
-    "year": 2026,
-    "holidays": [
-      {
-        "name": "Zimske počitnice",
-        "start": "2026-02-16",
-        "end": "2026-02-20",
-        "type": "school"
-      },
-      {
-        "name": "Prvomajske počitnice",
-        "start": "2026-04-27",
-        "end": "2026-05-01",
-        "type": "school"
-      },
-      {
-        "name": "Poletne počitnice",
-        "start": "2026-06-26",
-        "end": "2026-08-31",
-        "type": "school"
-      },
-      {
-        "name": "Jesenske počitnice",
-        "start": "2026-10-26",
-        "end": "2026-10-30",
-        "type": "school"
-      },
-      {
-        "name": "Novoletne počitnice",
-        "start": "2026-12-21",
-        "end": "2027-01-01",
-        "type": "school"
-      }
-    ]
-  },
-  {
-    "canton": "PO",
-    "year": 2026,
-    "holidays": [
-      {
-        "name": "Zimske počitnice",
-        "start": "2026-02-23",
-        "end": "2026-02-27",
-        "type": "school"
-      },
-      {
-        "name": "Prvomajske počitnice",
-        "start": "2026-04-27",
-        "end": "2026-05-01",
-        "type": "school"
-      },
-      {
-        "name": "Poletne počitnice",
-        "start": "2026-06-26",
-        "end": "2026-08-31",
-        "type": "school"
-      },
-      {
-        "name": "Jesenske počitnice",
-        "start": "2026-10-26",
-        "end": "2026-10-30",
-        "type": "school"
-      },
-      {
-        "name": "Novoletne počitnice",
-        "start": "2026-12-21",
-        "end": "2027-01-01",
-        "type": "school"
-      }
-    ]
-  },
-  {
-    "canton": "ZA",
-    "year": 2026,
-    "holidays": [
-      {
-        "name": "Zimske počitnice",
-        "start": "2026-02-23",
-        "end": "2026-02-27",
-        "type": "school"
-      },
-      {
-        "name": "Prvomajske počitnice",
-        "start": "2026-04-27",
-        "end": "2026-05-01",
-        "type": "school"
-      },
-      {
-        "name": "Poletne počitnice",
-        "start": "2026-06-26",
-        "end": "2026-08-31",
-        "type": "school"
-      },
-      {
-        "name": "Jesenske počitnice",
-        "start": "2026-10-26",
-        "end": "2026-10-30",
-        "type": "school"
-      },
-      {
-        "name": "Novoletne počitnice",
-        "start": "2026-12-21",
-        "end": "2027-01-01",
-        "type": "school"
-      }
-    ]
-  },
-  {
-    "canton": "PS",
-    "year": 2026,
-    "holidays": [
-      {
-        "name": "Zimske počitnice",
-        "start": "2026-02-23",
-        "end": "2026-02-27",
-        "type": "school"
-      },
-      {
-        "name": "Prvomajske počitnice",
-        "start": "2026-04-27",
-        "end": "2026-05-01",
-        "type": "school"
-      },
-      {
-        "name": "Poletne počitnice",
-        "start": "2026-06-26",
-        "end": "2026-08-31",
-        "type": "school"
-      },
-      {
-        "name": "Jesenske počitnice",
-        "start": "2026-10-26",
-        "end": "2026-10-30",
-        "type": "school"
-      },
-      {
-        "name": "Novoletne počitnice",
-        "start": "2026-12-21",
-        "end": "2027-01-01",
-        "type": "school"
-      }
-    ]
-  },
-  {
-    "canton": "JV",
-    "year": 2026,
-    "holidays": [
-      {
-        "name": "Zimske počitnice",
-        "start": "2026-02-23",
-        "end": "2026-02-27",
-        "type": "school"
-      },
-      {
-        "name": "Prvomajske počitnice",
-        "start": "2026-04-27",
-        "end": "2026-05-01",
-        "type": "school"
-      },
-      {
-        "name": "Poletne počitnice",
-        "start": "2026-06-26",
-        "end": "2026-08-31",
-        "type": "school"
-      },
-      {
-        "name": "Jesenske počitnice",
-        "start": "2026-10-26",
-        "end": "2026-10-30",
-        "type": "school"
-      },
-      {
-        "name": "Novoletne počitnice",
-        "start": "2026-12-21",
-        "end": "2027-01-01",
-        "type": "school"
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
       }
     ]
   },
   {
     "canton": "GR",
     "year": 2026,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
-        "start": "2026-02-23",
-        "end": "2026-02-27",
-        "type": "school"
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
       },
       {
-        "name": "Prvomajske počitnice",
-        "start": "2026-04-27",
-        "end": "2026-05-01",
-        "type": "school"
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-14",
+        "end": "2026-02-22",
+        "type": "vacation"
       },
       {
-        "name": "Poletne počitnice",
-        "start": "2026-06-26",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
         "end": "2026-08-31",
-        "type": "school"
+        "type": "vacation"
       },
       {
-        "name": "Jesenske počitnice",
-        "start": "2026-10-26",
-        "end": "2026-10-30",
-        "type": "school"
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
       },
       {
-        "name": "Novoletne počitnice",
-        "start": "2026-12-21",
-        "end": "2027-01-01",
-        "type": "school"
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "JV",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-21",
+        "end": "2026-03-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
+        "end": "2026-08-31",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "JV-W",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-14",
+        "end": "2026-02-22",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
+        "end": "2026-08-31",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "KO",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-21",
+        "end": "2026-03-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
+        "end": "2026-08-31",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
       }
     ]
   },
   {
     "canton": "OK",
     "year": 2026,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
-        "start": "2026-02-23",
-        "end": "2026-02-27",
-        "type": "school"
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
       },
       {
-        "name": "Prvomajske počitnice",
-        "start": "2026-04-27",
-        "end": "2026-05-01",
-        "type": "school"
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-14",
+        "end": "2026-02-22",
+        "type": "vacation"
       },
       {
-        "name": "Poletne počitnice",
-        "start": "2026-06-26",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
         "end": "2026-08-31",
-        "type": "school"
+        "type": "vacation"
       },
       {
-        "name": "Jesenske počitnice",
-        "start": "2026-10-26",
-        "end": "2026-10-30",
-        "type": "school"
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
       },
       {
-        "name": "Novoletne počitnice",
-        "start": "2026-12-21",
-        "end": "2027-01-01",
-        "type": "school"
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "OS",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-14",
+        "end": "2026-02-22",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
+        "end": "2026-08-31",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "PD",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-21",
+        "end": "2026-03-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
+        "end": "2026-08-31",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
       }
     ]
   },
   {
     "canton": "PN",
     "year": 2026,
+    "category": "school",
     "holidays": [
       {
-        "name": "Zimske počitnice",
-        "start": "2026-02-16",
-        "end": "2026-02-20",
-        "type": "school"
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
       },
       {
-        "name": "Prvomajske počitnice",
-        "start": "2026-04-27",
-        "end": "2026-05-01",
-        "type": "school"
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-14",
+        "end": "2026-02-22",
+        "type": "vacation"
       },
       {
-        "name": "Poletne počitnice",
-        "start": "2026-06-26",
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
         "end": "2026-08-31",
-        "type": "school"
+        "type": "vacation"
       },
       {
-        "name": "Jesenske počitnice",
-        "start": "2026-10-26",
-        "end": "2026-10-30",
-        "type": "school"
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
       },
       {
-        "name": "Novoletne počitnice",
-        "start": "2026-12-21",
-        "end": "2027-01-01",
-        "type": "school"
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "PO",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-21",
+        "end": "2026-03-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
+        "end": "2026-08-31",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "PS",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-21",
+        "end": "2026-03-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
+        "end": "2026-08-31",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "SA",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-21",
+        "end": "2026-03-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
+        "end": "2026-08-31",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "ZA",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2025-12-25",
+        "end": "2026-01-04",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Zimske počitnice",
+          "pl": "Ferie zimowe",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali"
+        },
+        "start": "2026-02-14",
+        "end": "2026-02-22",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Prvomajske počitnice",
+          "pl": "Ferie majowe",
+          "en": "May Day holidays",
+          "de": "Maiferien",
+          "fr": "Vacances du 1er mai",
+          "it": "Vacanze di maggio"
+        },
+        "start": "2026-04-25",
+        "end": "2026-05-03",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Poletne počitnice",
+          "pl": "Ferie letnie",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive"
+        },
+        "start": "2026-06-25",
+        "end": "2026-08-31",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Jesenske počitnice",
+          "pl": "Ferie jesienne",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali"
+        },
+        "start": "2026-10-24",
+        "end": "2026-11-01",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sl": "Novoletne počitnice",
+          "pl": "Ferie noworoczne",
+          "en": "Christmas and New Year holidays",
+          "de": "Weihnachtsferien",
+          "fr": "Vacances de Noël",
+          "it": "Vacanze di Natale"
+        },
+        "start": "2026-12-25",
+        "end": "2027-01-03",
+        "type": "vacation"
       }
     ]
   }

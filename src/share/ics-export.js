@@ -1,5 +1,6 @@
 import { getAllPersons, getHolidaysForPerson, getAllLeaves } from '../db/store.js';
 import { getYear } from '../calendar/renderer.js';
+import { getLang } from '../i18n/i18n.js';
 
 function pad(n) {
   return String(n).padStart(2, '0');
@@ -29,7 +30,8 @@ function escapeICS(str) {
 function groupHolidaysIntoRanges(holidays) {
   const byLabel = {};
   for (const h of holidays) {
-    const key = h.label || 'Holiday';
+    const label = typeof h.label === 'object' ? h.label?.[getLang()] || h.label?.de : h.label;
+    const key = label || 'Holiday';
     if (!byLabel[key]) byLabel[key] = [];
     byLabel[key].push(h.date);
   }
@@ -43,7 +45,7 @@ function groupHolidaysIntoRanges(holidays) {
     for (let i = 1; i < sorted.length; i++) {
       const prev = new Date(end + 'T00:00:00');
       const curr = new Date(sorted[i] + 'T00:00:00');
-      const diff = (curr - prev) / 86400000;
+      const diff = Math.round((curr - prev) / 86400000); // 23 or 25 hours when the clocks change
 
       if (diff === 1) {
         end = sorted[i];

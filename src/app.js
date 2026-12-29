@@ -5,14 +5,14 @@ import { buildHolidayMap } from './holidays/holiday-source.js';
 import { showHolidayPicker } from './holidays/holiday-picker.js';
 import { renderLeavesPanel, showLeaveModal, buildLeaveMap } from './leaves/leave-manager.js';
 import { seedDatabase, ensureYearLoaded } from './db/seed/loader.js';
-import { getAllPersons, carryOverPersons, getTemplates, addHolidaysBatch, getHolidaysForPerson, clearAllStores, clearUserStores, setSeedVersion } from './db/store.js';
+import { getAllPersons, carryOverPersons, getTemplatesForPerson, addHolidaysBatch, getHolidaysForPerson, clearAllStores, clearUserStores, setSeedVersion } from './db/store.js';
 import { generateShareURL, importFromURL, applySharedData } from './share/share.js';
 import { showBackupModal, exportBackup } from './share/backup.js';
 import { initTasksManager, renderTaskLists } from './tasks/task-manager.js';
 import { showFamilySyncModal, quickSync, joinFamilySyncCode } from './sync/family-sync.js';
 import { getFamilyCode, getLastSync, markLocalChange, isCalendarDirty } from './sync/cloud-store.js';
 import { exportPDF } from './share/pdf-export.js';
-import { logger } from './utils.js';
+import { logger, expandDates } from './utils.js';
 import { isPersonManuallyCleared, unmarkPersonManuallyCleared } from './sync/tombstone.js';
 
 let calendarContainer;
@@ -346,24 +346,13 @@ async function handlePersonChange(action, person) {
 }
 
 async function autoAssignSinglePerson(person, year) {
-  const cantonKey = person.canton || person.gemeinde;
-  const ownKey = person.category === 'student' ? person.gemeinde : cantonKey;
-  const templates = await getTemplates(person.category, ownKey, year);
-  let extraTemplates = [];
-  if (person.category === 'school' || person.category === 'student') {
-    extraTemplates = await getTemplates('worker', cantonKey, year);
-  }
-  const allTemplates = [...templates, ...extraTemplates];
   const holidays = [];
   const seen = new Set();
-  for (const tmpl of allTemplates) {
-    const start = new Date(tmpl.startDate + 'T00:00:00');
-    const end = new Date(tmpl.endDate + 'T00:00:00');
-    for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
-      const dateStr = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-      if (seen.has(dateStr)) continue;
-      seen.add(dateStr);
-      holidays.push({ personId: person.id, date: dateStr, source: 'menu', label: tmpl.name, year });
+  for (const tmpl of await getTemplatesForPerson(person, year)) {
+    for (const date of expandDates(tmpl.startDate, tmpl.endDate)) {
+      if (seen.has(date)) continue;
+      seen.add(date);
+      holidays.push({ personId: person.id, date, source: 'menu', label: tmpl.name, year });
     }
   }
   if (holidays.length > 0) await addHolidaysBatch(holidays);
@@ -398,43 +387,8 @@ async function autoAssignHolidays(year) {
     // Skip if user manually cleared this person's holidays (don't re-assign)
     if (isPersonManuallyCleared(person.id)) continue;
 
-    // Get templates for person's own category (school/worker: by canton, student: by gemeinde)
-    const cantonKey = person.canton || person.gemeinde;
-    const ownKey = person.category === 'student' ? person.gemeinde : cantonKey;
-    const templates = await getTemplates(person.category, ownKey, year);
-    logger.debug(`[HCP] autoAssign ${person.name} (${person.category}, canton=${cantonKey}): ${templates.length} templates`);
-
-    // School kids and students also get public holidays (worker category, canton-keyed)
-    let extraTemplates = [];
-    if (person.category === 'school' || person.category === 'student') {
-      extraTemplates = await getTemplates('worker', cantonKey, year);
-    }
-
-    const allTemplates = [...templates, ...extraTemplates];
-    const holidays = [];
-    const seen = new Set(); // deduplicate dates
-
-    for (const tmpl of allTemplates) {
-      const start = new Date(tmpl.startDate + 'T00:00:00');
-      const end = new Date(tmpl.endDate + 'T00:00:00');
-      for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
-        const dateStr = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-        if (seen.has(dateStr)) continue;
-        seen.add(dateStr);
-        holidays.push({
-          personId: person.id,
-          date: dateStr,
-          source: 'menu',
-          label: tmpl.name,
-          year,
-        });
-      }
-    }
-
-    if (holidays.length > 0) {
-      await addHolidaysBatch(holidays);
-      assigned++;
-    }
+    await autoAssignSinglePerson(person, year);
+    assigned++;
   }
 
   if (assigned > 0) {

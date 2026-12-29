@@ -1,0 +1,159 @@
+[
+  {
+    "canton": "CS",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "sr": "Zimski raspust",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2025-12-31",
+        "end": "2026-01-18",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sr": "Sretenjski raspust",
+          "en": "Sretenje (February) holidays",
+          "de": "Sretenje-Ferien (Februar)",
+          "fr": "Vacances de Sretenje (février)",
+          "it": "Vacanze di Sretenje (febbraio)",
+          "pl": "Ferie na Sretenje (luty)"
+        },
+        "start": "2026-02-14",
+        "end": "2026-02-22",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sr": "Prolećni raspust",
+          "en": "Spring holidays",
+          "de": "Frühlingsferien",
+          "fr": "Vacances de printemps",
+          "it": "Vacanze di primavera",
+          "pl": "Ferie wiosenne"
+        },
+        "start": "2026-04-10",
+        "end": "2026-04-14",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sr": "Letnji raspust",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2026-06-13",
+        "end": "2026-08-31",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sr": "Jesenji raspust",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
+        "start": "2026-11-11",
+        "end": "2026-11-15",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sr": "Zimski raspust",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2026-12-31",
+        "end": "2027-01-17",
+        "type": "vacation"
+      }
+    ]
+  },
+  {
+    "canton": "VO",
+    "year": 2026,
+    "category": "school",
+    "holidays": [
+      {
+        "name": {
+          "sr": "Zimski raspust",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2025-12-24",
+        "end": "2026-01-11",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sr": "Prolećni raspust",
+          "en": "Spring holidays",
+          "de": "Frühlingsferien",
+          "fr": "Vacances de printemps",
+          "it": "Vacanze di primavera",
+          "pl": "Ferie wiosenne"
+        },
+        "start": "2026-04-03",
+        "end": "2026-04-14",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sr": "Letnji raspust",
+          "en": "Summer holidays",
+          "de": "Sommerferien",
+          "fr": "Vacances d'été",
+          "it": "Vacanze estive",
+          "pl": "Wakacje letnie"
+        },
+        "start": "2026-06-13",
+        "end": "2026-08-31",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sr": "Jesenji raspust",
+          "en": "Autumn holidays",
+          "de": "Herbstferien",
+          "fr": "Vacances d'automne",
+          "it": "Vacanze autunnali",
+          "pl": "Ferie jesienne"
+        },
+        "start": "2026-11-11",
+        "end": "2026-11-15",
+        "type": "vacation"
+      },
+      {
+        "name": {
+          "sr": "Zimski raspust",
+          "en": "Winter holidays",
+          "de": "Winterferien",
+          "fr": "Vacances d'hiver",
+          "it": "Vacanze invernali",
+          "pl": "Ferie zimowe"
+        },
+        "start": "2026-12-24",
+        "end": "2027-01-10",
+        "type": "vacation"
+      }
+    ]
+  }
+]
