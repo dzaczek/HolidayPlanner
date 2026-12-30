@@ -566,7 +566,7 @@ function showAbout() {
     </ol>
 
     <div style="margin-top:16px; padding:12px; background:#f0f9ff; border:1px solid #bae6fd; border-radius:var(--radius);">
-      <p style="font-size:0.85rem; font-weight:600; margin-bottom:6px;">Open Source — MIT License</p>
+      <p style="font-size:0.85rem; font-weight:600; margin-bottom:6px;">Open Source — AGPL-3.0 License</p>
       <p style="font-size:0.8rem; line-height:1.5;">${t('about.opensource')}</p>
       <p style="font-size:0.8rem; line-height:1.5; margin-top:6px; color:#b45309; font-weight:500;">${t('about.bugs')}</p>
     </div>
